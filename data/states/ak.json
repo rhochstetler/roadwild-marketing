@@ -1,6 +1,6 @@
 {
   "state": "AK",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-12-14",
   "sample": false,
   "spots": [
     {
@@ -283,6 +283,15 @@
       "osm": true
     },
     {
+      "name": "Kendesnii Campground",
+      "type": "unknown",
+      "town": "Slana, AK",
+      "town_mi": 7.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
       "name": "Log Cabin Wilderness Campground",
       "type": "rv_park",
       "town": "Mentasta Lake, AK",
@@ -472,7 +481,7 @@
       "osm": true
     },
     {
-      "name": "Hufman’s Haunt Campsite",
+      "name": "Hufman\u2019s Haunt Campsite",
       "type": "unknown",
       "town": "Paxson, AK",
       "town_mi": 9.4,
@@ -481,7 +490,7 @@
       "osm": true
     },
     {
-      "name": "TaK’ ATS’ NA’ Cove Campsite",
+      "name": "TaK\u2019 ATS\u2019 NA\u2019 Cove Campsite",
       "type": "unknown",
       "town": "Paxson, AK",
       "town_mi": 9.4,
@@ -544,7 +553,7 @@
       "osm": true
     },
     {
-      "name": "K’EY Campsite",
+      "name": "K\u2019EY Campsite",
       "type": "unknown",
       "town": "Paxson, AK",
       "town_mi": 15.8,
@@ -742,7 +751,7 @@
       "osm": true
     },
     {
-      "name": "HwTSII K’AE Campsite",
+      "name": "HwTSII K\u2019AE Campsite",
       "type": "unknown",
       "town": "Gakona, AK",
       "town_mi": 20.1,
@@ -3899,6 +3908,537 @@
       "badge": "access_checked",
       "policy": null,
       "osm": false
+    },
+    {
+      "name": "Nooya Lake Shelter Site Lookout/cabin",
+      "type": "free_camp",
+      "town": "Loring, AK",
+      "town_mi": 35.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "El Cap Cabin",
+      "type": "paid_camp",
+      "town": "Whale Pass, AK",
+      "town_mi": 11.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Lake Guerin Shelter Lookout/cabin",
+      "type": "free_camp",
+      "town": "Angoon, AK",
+      "town_mi": 15.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Aspen Flats Fs Cabin",
+      "type": "paid_camp",
+      "town": "Cooper Landing, AK",
+      "town_mi": 9.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Barber Fs Cabin",
+      "type": "paid_camp",
+      "town": "Cooper Landing, AK",
+      "town_mi": 6.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Porcupine Island Camp",
+      "type": "free_camp",
+      "town": "Moose Pass, AK",
+      "town_mi": 8.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Turn Island Beach Campsite",
+      "type": "free_camp",
+      "town": "Wrangell, AK",
+      "town_mi": 12.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Swan Lake Fs Cabin",
+      "type": "paid_camp",
+      "town": "Cooper Landing, AK",
+      "town_mi": 8.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Meadow Creek Cg",
+      "type": "free_camp",
+      "town": "Crown Point, AK",
+      "town_mi": 3.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Cannon Beach Campground",
+      "type": "free_camp",
+      "town": "Yakutat, AK",
+      "town_mi": 6.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Ship Creek Cg",
+      "type": "free_camp",
+      "town": "Crown Point, AK",
+      "town_mi": 6.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Bohemia Basin Shelter Lookout/cabin",
+      "type": "free_camp",
+      "town": "Pelican, AK",
+      "town_mi": 6.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Three Sisters Overlook Campsite",
+      "type": "free_camp",
+      "town": "Wrangell, AK",
+      "town_mi": 14.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Deer Mountain Shelter Site",
+      "type": "paid_camp",
+      "town": "Saxman, AK",
+      "town_mi": 1.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Nemo Campsites Entry & Info Site",
+      "type": "free_camp",
+      "town": "Wrangell, AK",
+      "town_mi": 14.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Windfall Harbor Shelter Lookout/cabin",
+      "type": "free_camp",
+      "town": "Angoon, AK",
+      "town_mi": 28,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Young Lake North Cabin",
+      "type": "paid_camp",
+      "town": "Juneau, AK",
+      "town_mi": 20.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Lake No. 3 Campground",
+      "type": "free_camp",
+      "town": "Thorne Bay, AK",
+      "town_mi": 2.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Big Shaheen Cabin",
+      "type": "paid_camp",
+      "town": "Angoon, AK",
+      "town_mi": 19.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Black Bear Lake Cabin Site",
+      "type": "paid_camp",
+      "town": "Hollis, AK",
+      "town_mi": 6.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Thayer Lake (n) Shelter Lookout/cabin",
+      "type": "free_camp",
+      "town": "Angoon, AK",
+      "town_mi": 17.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "East Florence Cabin",
+      "type": "paid_camp",
+      "town": "Tenakee Springs, AK",
+      "town_mi": 20.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Young Lake South Cabin",
+      "type": "paid_camp",
+      "town": "Juneau, AK",
+      "town_mi": 20.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Yunshookuh Loop Campsite",
+      "type": "free_camp",
+      "town": "Wrangell, AK",
+      "town_mi": 14.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Eagles Nest Campground",
+      "type": "paid_camp",
+      "town": "Thorne Bay, AK",
+      "town_mi": 12.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Davidson Lake Shelter Lookout/cabin",
+      "type": "free_camp",
+      "town": "Angoon, AK",
+      "town_mi": 11.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Gavan Hill Hut",
+      "type": "free_camp",
+      "town": "Sitka, AK",
+      "town_mi": 7.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "One Duck Shelter Site Lookout/cabin",
+      "type": "free_camp",
+      "town": "Hollis, AK",
+      "town_mi": 7.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Polk Inlet Field Camp",
+      "type": "paid_camp",
+      "town": "Hollis, AK",
+      "town_mi": 13.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Hasselborg Lake Shelter Lookout/cabin",
+      "type": "free_camp",
+      "town": "Angoon, AK",
+      "town_mi": 17.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Lake Alexander Shelter Lookout/cabin",
+      "type": "free_camp",
+      "town": "Angoon, AK",
+      "town_mi": 19.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Long Lake Shelter Site",
+      "type": "free_camp",
+      "town": "Wrangell, AK",
+      "town_mi": 7.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Thoms Creek Crossing Campsite",
+      "type": "free_camp",
+      "town": "Wrangell, AK",
+      "town_mi": 5.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Upper Salamander Creek Campsite",
+      "type": "free_camp",
+      "town": "Wrangell, AK",
+      "town_mi": 11.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Lake Alexander Cabin",
+      "type": "paid_camp",
+      "town": "Angoon, AK",
+      "town_mi": 19.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Sawmill Creek",
+      "type": "paid_camp",
+      "town": "Sitka, AK",
+      "town_mi": 10.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Josephine Lake Cabin",
+      "type": "paid_camp",
+      "town": "Hydaburg, AK",
+      "town_mi": 10.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Pinta Cove Shelter Lookout/cabin",
+      "type": "free_camp",
+      "town": "Gustavus, AK",
+      "town_mi": 11.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Anita Bay Overlook Campsite",
+      "type": "free_camp",
+      "town": "Wrangell, AK",
+      "town_mi": 14.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Mitchell Bay Shelter Lookout/cabin",
+      "type": "free_camp",
+      "town": "Angoon, AK",
+      "town_mi": 9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Winstanley Lake Shelter Site",
+      "type": "free_camp",
+      "town": "Saxman, AK",
+      "town_mi": 29.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Mole Harbor Shelter Lookout/cabin",
+      "type": "free_camp",
+      "town": "Angoon, AK",
+      "town_mi": 20.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Lower Salamander Creek Campground",
+      "type": "free_camp",
+      "town": "Wrangell, AK",
+      "town_mi": 12.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Wolf Lake Shelter Site",
+      "type": "free_camp",
+      "town": "Loring, AK",
+      "town_mi": 4.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Punchbowl Lake Shelter Site",
+      "type": "free_camp",
+      "town": "Loring, AK",
+      "town_mi": 34.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Harlequin Lake N/s Cabin Lookout/cabin",
+      "type": "free_camp",
+      "town": "Yakutat, AK",
+      "town_mi": 22.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Hasselborg Creek",
+      "type": "paid_camp",
+      "town": "Angoon, AK",
+      "town_mi": 17.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Pybus Bay Cabin",
+      "type": "paid_camp",
+      "town": "Angoon, AK",
+      "town_mi": 13.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Staney Bridge Campground",
+      "type": "free_camp",
+      "town": "Naukati Bay, AK",
+      "town_mi": 5.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Horseshoe Hole Campground",
+      "type": "free_camp",
+      "town": "Naukati Bay, AK",
+      "town_mi": 4.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Thayer Lake (s) Shelter Lookout/cabin",
+      "type": "free_camp",
+      "town": "Angoon, AK",
+      "town_mi": 10.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Church Bight Cabin",
+      "type": "paid_camp",
+      "town": "Angoon, AK",
+      "town_mi": 20.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Crescent Creek Cg",
+      "type": "paid_camp",
+      "town": "Cooper Landing, AK",
+      "town_mi": 5.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Shoemaker Bay Overlook Shelter Site",
+      "type": "free_camp",
+      "town": "Wrangell, AK",
+      "town_mi": 19.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Admiralty Cove",
+      "type": "paid_camp",
+      "town": "Juneau, AK",
+      "town_mi": 19.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Mendenhall Lake",
+      "type": "paid_camp",
+      "town": "Juneau, AK",
+      "town_mi": 15.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Starrigavan Rec Area - Campsites",
+      "type": "paid_camp",
+      "town": "Sitka, AK",
+      "town_mi": 4.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Ward Lake area site",
+      "type": "paid_camp",
+      "town": "Ketchikan, AK",
+      "town_mi": 3.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Sit Ya Hit",
+      "type": "paid_camp",
+      "town": "Juneau, AK",
+      "town_mi": 14.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
     }
   ],
   "activities": [
@@ -5107,7 +5647,7 @@
       "osm": true
     },
     {
-      "name": "O’er Land and Sea a Beacon Bright",
+      "name": "O\u2019er Land and Sea a Beacon Bright",
       "type": "arts_culture",
       "city": "Anchorage",
       "verified": false,
@@ -5618,7 +6158,7 @@
       "osm": true
     },
     {
-      "name": "Given…by the Great Land",
+      "name": "Given\u2026by the Great Land",
       "type": "arts_culture",
       "city": "Anchorage",
       "verified": false,
@@ -7046,7 +7586,7 @@
       "osm": true
     },
     {
-      "name": "K’alyáan Pole",
+      "name": "K\u2019aly\u00e1an Pole",
       "type": "arts_culture",
       "city": "Sitka",
       "verified": false,
@@ -7060,14 +7600,14 @@
       "osm": true
     },
     {
-      "name": "Haa Léelk’u Ha’s Kaasdahéeni Deiyí Saanaheit Pole Kootéeyaa Pole",
+      "name": "Haa L\u00e9elk\u2019u Ha\u2019s Kaasdah\u00e9eni Deiy\u00ed Saanaheit Pole Koot\u00e9eyaa Pole",
       "type": "arts_culture",
       "city": "Sitka",
       "verified": false,
       "osm": true
     },
     {
-      "name": "Yaadaas Crest Corner Pole—First Twin",
+      "name": "Yaadaas Crest Corner Pole\u2014First Twin",
       "type": "arts_culture",
       "city": "Sitka",
       "verified": false,
@@ -7095,7 +7635,7 @@
       "osm": true
     },
     {
-      "name": "Yaadaas Crest Corner Pole—Second Twin",
+      "name": "Yaadaas Crest Corner Pole\u2014Second Twin",
       "type": "arts_culture",
       "city": "Sitka",
       "verified": false,
@@ -7109,7 +7649,7 @@
       "osm": true
     },
     {
-      "name": "Gaanax.ádi /Raven Crest Pole",
+      "name": "Gaanax.\u00e1di /Raven Crest Pole",
       "type": "arts_culture",
       "city": "Sitka",
       "verified": false,
@@ -7214,7 +7754,7 @@
       "osm": true
     },
     {
-      "name": "Lakich’inei Pole",
+      "name": "Lakich\u2019inei Pole",
       "type": "arts_culture",
       "city": "Sitka",
       "verified": false,
@@ -7312,7 +7852,7 @@
       "osm": true
     },
     {
-      "name": "Yei éek kwa néix",
+      "name": "Yei \u00e9ek kwa n\u00e9ix",
       "type": "arts_culture",
       "city": "Sitka",
       "verified": false,

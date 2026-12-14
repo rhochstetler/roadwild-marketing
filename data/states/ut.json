@@ -1,6 +1,6 @@
 {
   "state": "UT",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-12-14",
   "sample": false,
   "spots": [
     {
@@ -1327,6 +1327,15 @@
       "osm": true
     },
     {
+      "name": "Lone Rock Beach Primitive Camping Area",
+      "type": "unknown",
+      "town": "Greenehaven, AZ",
+      "town_mi": 1.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
       "name": "Swasey's Beach Campground",
       "type": "blm",
       "town": "Green River, UT",
@@ -2326,7 +2335,7 @@
       "osm": true
     },
     {
-      "name": "Hitch‘n‘Post RV Park",
+      "name": "Hitch\u2018n\u2018Post RV Park",
       "type": "rv_park",
       "town": "Kanab, UT",
       "town_mi": 1.1,
@@ -2749,15 +2758,6 @@
       "osm": true
     },
     {
-      "name": "Strawberry Bay Campground",
-      "type": "unknown",
-      "town": "Independence, UT",
-      "town_mi": 17.3,
-      "badge": "agency",
-      "policy": null,
-      "osm": true
-    },
-    {
       "name": "Pony Express RV Resort",
       "type": "rv_park",
       "town": "North Salt Lake, UT",
@@ -2969,7 +2969,7 @@
       "type": "paid_camp",
       "town": "Grantsville, UT",
       "town_mi": 11.3,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -3071,6 +3071,15 @@
       "badge": "listed_business",
       "policy": null,
       "osm": true
+    },
+    {
+      "name": "Vernon Reservoir Campground",
+      "type": "free_camp",
+      "town": "Vernon, UT",
+      "town_mi": 7.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
     },
     {
       "name": "Altamont Group Campground",
@@ -3314,6 +3323,15 @@
       "badge": "listed_business",
       "policy": null,
       "osm": true
+    },
+    {
+      "name": "Timpooneke Campground",
+      "type": "unknown",
+      "town": "Sundance, UT",
+      "town_mi": 3.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
     },
     {
       "name": "Cottonwood RV Park",
@@ -4778,6 +4796,726 @@
       "type": "paid_camp",
       "town": "Scofield, UT",
       "town_mi": 7.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Bullfrog RV & Campground",
+      "type": "unknown",
+      "town": "Halls Crossing, UT",
+      "town_mi": 4.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Farley Canyon Primitive Camping Area",
+      "type": "unknown",
+      "town": "Halls Crossing, UT",
+      "town_mi": 28.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Halls Crossing RV & Campground",
+      "type": "unknown",
+      "town": "Halls Crossing, UT",
+      "town_mi": 2.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Natural Bridges Campground",
+      "type": "unknown",
+      "town": "Blanding, UT",
+      "town_mi": 25.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Primitive campsites at Cathedral Campground",
+      "type": "unknown",
+      "town": "Torrey, UT",
+      "town_mi": 12,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Stanton Creek Primitive Camping Area",
+      "type": "unknown",
+      "town": "Halls Crossing, UT",
+      "town_mi": 2.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "The Needles Campground",
+      "type": "unknown",
+      "town": "Spanish Valley, UT",
+      "town_mi": 30.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Big Water Yurt",
+      "type": "paid_camp",
+      "town": "Summit Park, UT",
+      "town_mi": 5.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Strawberry Bay Campground",
+      "type": "paid_camp",
+      "town": "Independence, UT",
+      "town_mi": 16.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Farnsworth Dispersed",
+      "type": "free_camp",
+      "town": "Salina, UT",
+      "town_mi": 16.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Salina Creek Second Crossing",
+      "type": "free_camp",
+      "town": "Mayfield, UT",
+      "town_mi": 9.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Big Springs - Recreation Site",
+      "type": "free_camp",
+      "town": "Oak City, UT",
+      "town_mi": 4.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Hewinta Guard Station",
+      "type": "paid_camp",
+      "town": "Robertson, WY",
+      "town_mi": 16.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Bear Claw Yurt",
+      "type": "paid_camp",
+      "town": "Oakley, UT",
+      "town_mi": 26.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Big Flat Guard Station",
+      "type": "paid_camp",
+      "town": "Junction, UT",
+      "town_mi": 8.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Cleveland Reservoir Campground",
+      "type": "paid_camp",
+      "town": "Clear Creek, UT",
+      "town_mi": 6.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Mt Terrill Guard Station",
+      "type": "paid_camp",
+      "town": "Glenwood, UT",
+      "town_mi": 16.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "East Fork Yurt",
+      "type": "paid_camp",
+      "town": "Evanston, WY",
+      "town_mi": 26.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Gooseberry Admin Site Cabin Rental",
+      "type": "paid_camp",
+      "town": "Salina, UT",
+      "town_mi": 13.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Mill Creek Guard Station",
+      "type": "paid_camp",
+      "town": "Robertson, WY",
+      "town_mi": 23.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Morrell Cua Dispersed",
+      "type": "free_camp",
+      "town": "Fremont, UT",
+      "town_mi": 11.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Podunk Guard Station",
+      "type": "paid_camp",
+      "town": "Alton, UT",
+      "town_mi": 12.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Lily Lake Yurt",
+      "type": "paid_camp",
+      "town": "Oakley, UT",
+      "town_mi": 26.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Cottonwood Campground",
+      "type": "paid_camp",
+      "town": "Mona, UT",
+      "town_mi": 6.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Horse Canyon Camping Area",
+      "type": "free_camp",
+      "town": "Clear Creek, UT",
+      "town_mi": 10.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Little Rock Campground",
+      "type": "paid_camp",
+      "town": "Clear Creek, UT",
+      "town_mi": 6.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "East Fork Blacks Fork Campground",
+      "type": "paid_camp",
+      "town": "Robertson, WY",
+      "town_mi": 21.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Ridge Yurt",
+      "type": "paid_camp",
+      "town": "Oakley, UT",
+      "town_mi": 26.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Spring Hill",
+      "type": "free_camp",
+      "town": "Sterling, UT",
+      "town_mi": 7.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Jones Corral Guard Station",
+      "type": "paid_camp",
+      "town": "Circleville, UT",
+      "town_mi": 8.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Round Lake Cua Dispersed",
+      "type": "free_camp",
+      "town": "Fremont, UT",
+      "town_mi": 9.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Masons Draw Campground",
+      "type": "paid_camp",
+      "town": "Spanish Valley, UT",
+      "town_mi": 7.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Stillwater Campground",
+      "type": "paid_camp",
+      "town": "Oakley, UT",
+      "town_mi": 24.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Diamond Fork Guard Station",
+      "type": "paid_camp",
+      "town": "Hobble Creek, UT",
+      "town_mi": 9.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Stateline Campground",
+      "type": "paid_camp",
+      "town": "Lonetree, WY",
+      "town_mi": 13.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Lodgepole At Heber Campground",
+      "type": "paid_camp",
+      "town": "Independence, UT",
+      "town_mi": 7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Reservoir",
+      "type": "paid_camp",
+      "town": "Altamont, UT",
+      "town_mi": 15.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Elk Valley Guard Station",
+      "type": "paid_camp",
+      "town": "Garden, UT",
+      "town_mi": 10.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Blackhawk Campground",
+      "type": "paid_camp",
+      "town": "Woodland Hills, UT",
+      "town_mi": 8.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Dalton Springs Campground",
+      "type": "paid_camp",
+      "town": "Monticello, UT",
+      "town_mi": 5.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Bridger Lake Campground",
+      "type": "paid_camp",
+      "town": "Lonetree, WY",
+      "town_mi": 13.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Plantation Flats Camping Area",
+      "type": "free_camp",
+      "town": "Oak City, UT",
+      "town_mi": 6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Mallard Bay Overflow Recreation Site",
+      "type": "paid_camp",
+      "town": "Koosharem, UT",
+      "town_mi": 7.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Fremont River Cua Dispersed",
+      "type": "free_camp",
+      "town": "Torrey, UT",
+      "town_mi": 5.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Smithfield Campground",
+      "type": "paid_camp",
+      "town": "Smithfield, UT",
+      "town_mi": 4.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Stonefly I River Camp",
+      "type": "paid_camp",
+      "town": "Dutch John, UT",
+      "town_mi": 5.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Payson Lakes Guard Station",
+      "type": "paid_camp",
+      "town": "Woodland Hills, UT",
+      "town_mi": 6.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Mill Hollow Guard Station",
+      "type": "paid_camp",
+      "town": "Timber Lakes, UT",
+      "town_mi": 9.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Little Mill Campground",
+      "type": "paid_camp",
+      "town": "Cedar Hills, UT",
+      "town_mi": 4.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Aquarius Guard Station Cabin",
+      "type": "paid_camp",
+      "town": "Teasdale, UT",
+      "town_mi": 8.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Card Guard Station",
+      "type": "paid_camp",
+      "town": "North Logan, UT",
+      "town_mi": 7.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Kingfisher Island",
+      "type": "paid_camp",
+      "town": "Washam, WY",
+      "town_mi": 5.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Blasam Campground",
+      "type": "paid_camp",
+      "town": "Hobble Creek, UT",
+      "town_mi": 5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "China Meadows Campground",
+      "type": "paid_camp",
+      "town": "Lonetree, WY",
+      "town_mi": 15.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Sheep Creek Bay Campground",
+      "type": "paid_camp",
+      "town": "Manila, UT",
+      "town_mi": 5.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Boundary Creek Yurt",
+      "type": "paid_camp",
+      "town": "Oakley, UT",
+      "town_mi": 26.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Paiute Campground",
+      "type": "paid_camp",
+      "town": "Fremont, UT",
+      "town_mi": 11.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Beulah Vista Yurt",
+      "type": "free_camp",
+      "town": "Oakley, UT",
+      "town_mi": 26.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "East Park",
+      "type": "paid_camp",
+      "town": "Flaming Gorge, UT",
+      "town_mi": 8.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Marsh Lake Campground",
+      "type": "paid_camp",
+      "town": "Lonetree, WY",
+      "town_mi": 14.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Granite Flat Campground",
+      "type": "paid_camp",
+      "town": "Alpine, UT",
+      "town_mi": 6.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Sand River Camp",
+      "type": "paid_camp",
+      "town": "Dutch John, UT",
+      "town_mi": 5.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Blue Spruce Campground",
+      "type": "paid_camp",
+      "town": "Boulder, UT",
+      "town_mi": 12.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Hoop Lake Campground",
+      "type": "paid_camp",
+      "town": "Lonetree, WY",
+      "town_mi": 7.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Tony Grove Guard Station",
+      "type": "paid_camp",
+      "town": "Garden, UT",
+      "town_mi": 7.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "River Bend Campground",
+      "type": "paid_camp",
+      "town": "Huntington, UT",
+      "town_mi": 11.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Riverview",
+      "type": "paid_camp",
+      "town": "Altamont, UT",
+      "town_mi": 16.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Ponderosa Campground",
+      "type": "paid_camp",
+      "town": "Mona, UT",
+      "town_mi": 7.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Cowpuncher Guard Station/Rental Cabin",
+      "type": "paid_camp",
+      "town": "Boulder, UT",
+      "town_mi": 12.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Sunset Campground",
+      "type": "paid_camp",
+      "town": "Farmington, UT",
+      "town_mi": 3.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Big Pine Ii River Camp",
+      "type": "paid_camp",
+      "town": "Dutch John, UT",
+      "town_mi": 7.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Zedds Meadow Cua Dispersed",
+      "type": "free_camp",
+      "town": "Torrey, UT",
+      "town_mi": 5.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Jefferson Hunt Campground",
+      "type": "free_camp",
+      "town": "Huntsville, UT",
+      "town_mi": 0.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Right Hand Fork Guard Station",
+      "type": "paid_camp",
+      "town": "North Logan, UT",
+      "town_mi": 8.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Butterfly Lake Campground",
+      "type": "paid_camp",
+      "town": "Samak, UT",
+      "town_mi": 20.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Bridge",
+      "type": "paid_camp",
+      "town": "Altamont, UT",
+      "town_mi": 13.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Castle Rock - Recreation Site",
+      "type": "paid_camp",
+      "town": "Joseph, UT",
+      "town_mi": 8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Coyote Hollow Equestrian Campground",
+      "type": "paid_camp",
+      "town": "Bryce Canyon City, UT",
+      "town_mi": 6.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Sawmill Hollow Campground",
+      "type": "paid_camp",
+      "town": "Hobble Creek, UT",
+      "town_mi": 9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Little Lyman Lake Campground",
+      "type": "paid_camp",
+      "town": "Robertson, WY",
+      "town_mi": 19.6,
       "badge": "agency",
       "policy": null,
       "osm": false
@@ -8341,7 +9079,7 @@
       "osm": true
     },
     {
-      "name": "O’Town Coin Laundry",
+      "name": "O\u2019Town Coin Laundry",
       "type": "laundromat",
       "city": "Salt Lake City",
       "verified": false,
@@ -8999,7 +9737,7 @@
       "osm": true
     },
     {
-      "name": "Utah’s First Fort",
+      "name": "Utah\u2019s First Fort",
       "type": "historic_site",
       "city": "Salt Lake City",
       "verified": false,
@@ -11547,7 +12285,7 @@
       "osm": true
     },
     {
-      "name": "Soónkahni Monument",
+      "name": "So\u00f3nkahni Monument",
       "type": "historic_site",
       "city": "Riverton",
       "verified": false,
@@ -11631,7 +12369,7 @@
       "osm": true
     },
     {
-      "name": "The Browning – Kimball Classic Car Museum",
+      "name": "The Browning \u2013 Kimball Classic Car Museum",
       "type": "museum",
       "city": "Ogden",
       "verified": false,
@@ -12303,7 +13041,7 @@
       "osm": true
     },
     {
-      "name": "el Máte",
+      "name": "el M\u00e1te",
       "type": "farmers_market",
       "city": "Layton",
       "verified": false,
@@ -12723,7 +13461,7 @@
       "osm": true
     },
     {
-      "name": "Adam’s Memorial Theatre",
+      "name": "Adam\u2019s Memorial Theatre",
       "type": "arts_culture",
       "city": "Cedar City",
       "verified": false,
@@ -12863,7 +13601,7 @@
       "osm": true
     },
     {
-      "name": "Summit County Library – Kamas Branch",
+      "name": "Summit County Library \u2013 Kamas Branch",
       "type": "library",
       "city": "Kamas",
       "verified": false,

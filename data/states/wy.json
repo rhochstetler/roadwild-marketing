@@ -1,6 +1,6 @@
 {
   "state": "WY",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-12-14",
   "sample": false,
   "spots": [
     {
@@ -8,7 +8,7 @@
       "type": "paid_camp",
       "town": "Warm River, ID",
       "town_mi": 15.2,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -20,15 +20,6 @@
       "badge": "listed_business",
       "policy": null,
       "osm": true
-    },
-    {
-      "name": "Squirrel Meadows Cabin",
-      "type": "paid_camp",
-      "town": "Warm River, ID",
-      "town_mi": 15.4,
-      "badge": "listed_business",
-      "policy": null,
-      "osm": false
     },
     {
       "name": "North Tongue River Campground",
@@ -391,7 +382,7 @@
       "osm": true
     },
     {
-      "name": "Gardner’s Hole",
+      "name": "Gardner\u2019s Hole",
       "type": "paid_camp",
       "town": "Mammoth, WY",
       "town_mi": 4.6,
@@ -409,7 +400,7 @@
       "osm": true
     },
     {
-      "name": "Soldier’s Corral",
+      "name": "Soldier\u2019s Corral",
       "type": "paid_camp",
       "town": "Mammoth, WY",
       "town_mi": 4.8,
@@ -706,7 +697,7 @@
       "osm": true
     },
     {
-      "name": "Joseph’s Coat Spring",
+      "name": "Joseph\u2019s Coat Spring",
       "type": "paid_camp",
       "town": "Mammoth, WY",
       "town_mi": 24.5,
@@ -1066,7 +1057,7 @@
       "osm": true
     },
     {
-      "name": "River’s Edge",
+      "name": "River\u2019s Edge",
       "type": "paid_camp",
       "town": "Kelly, WY",
       "town_mi": 50,
@@ -2029,6 +2020,15 @@
       "osm": true
     },
     {
+      "name": "Forest Park Campground",
+      "type": "unknown",
+      "town": "Turnerville, WY",
+      "town_mi": 10.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
       "name": "Sitting Bull",
       "type": "unknown",
       "town": "Ten Sleep, WY",
@@ -2378,6 +2378,15 @@
       "badge": "access_checked",
       "policy": null,
       "osm": true
+    },
+    {
+      "name": "Headwaters Campground",
+      "type": "unknown",
+      "town": "Alta, WY",
+      "town_mi": 29.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
     },
     {
       "name": "Camp HOst",
@@ -3532,10 +3541,370 @@
       "osm": false
     },
     {
-      "name": "Cave Falls Campground",
+      "name": "Lizard Creek Campground",
+      "type": "unknown",
+      "town": "Alta, WY",
+      "town_mi": 23.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Sheep Mountain Lookout",
+      "type": "paid_camp",
+      "town": "Buffalo, WY",
+      "town_mi": 17.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Snyder Guard Station",
+      "type": "paid_camp",
+      "town": "Smoot, WY",
+      "town_mi": 21.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Warm Springs Camping Area",
+      "type": "paid_camp",
+      "town": "Dubois, WY",
+      "town_mi": 10,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Squirrel Meadows Guard Station",
       "type": "paid_camp",
       "town": "Warm River, ID",
-      "town_mi": 15.2,
+      "town_mi": 15.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Shell Reservoir Camping Area",
+      "type": "free_camp",
+      "town": "Shell, WY",
+      "town_mi": 18.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Hoback Guard Station",
+      "type": "paid_camp",
+      "town": "Bondurant, WY",
+      "town_mi": 1.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Sherman Guard Station",
+      "type": "paid_camp",
+      "town": "Daniel, WY",
+      "town_mi": 17,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Lost Creek Campground",
+      "type": "paid_camp",
+      "town": "Encampment, WY",
+      "town_mi": 15.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Kelley Guard Station",
+      "type": "paid_camp",
+      "town": "Cokeville, WY",
+      "town_mi": 15,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Aspen Glade Camping Area",
+      "type": "paid_camp",
+      "town": "Atlantic City, WY",
+      "town_mi": 5.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Wood River Campground",
+      "type": "paid_camp",
+      "town": "Meeteetse, WY",
+      "town_mi": 20.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Sheridan Creek",
+      "type": "free_camp",
+      "town": "Dubois, WY",
+      "town_mi": 15,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Spruce Campground",
+      "type": "paid_camp",
+      "town": "Centennial, WY",
+      "town_mi": 1.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Willow Campground",
+      "type": "paid_camp",
+      "town": "Centennial, WY",
+      "town_mi": 1.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Pacific Creek Campground",
+      "type": "paid_camp",
+      "town": "Kelly, WY",
+      "town_mi": 23.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Jack Creek Campground",
+      "type": "paid_camp",
+      "town": "Meeteetse, WY",
+      "town_mi": 24.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Allred Flat Campground",
+      "type": "paid_camp",
+      "town": "Smoot, WY",
+      "town_mi": 9.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Green Creek Camping Area",
+      "type": "free_camp",
+      "town": "Dubois, WY",
+      "town_mi": 14.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Pelton Creek Campground",
+      "type": "paid_camp",
+      "town": "Fox Park, WY",
+      "town_mi": 7.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Ranger Creek Campground",
+      "type": "paid_camp",
+      "town": "Big Horn, WY",
+      "town_mi": 12.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Little Sunlight Campground",
+      "type": "paid_camp",
+      "town": "Cooke City, MT",
+      "town_mi": 26.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Bottle Creek Campground",
+      "type": "paid_camp",
+      "town": "Encampment, WY",
+      "town_mi": 6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Yellow Pine Campground",
+      "type": "paid_camp",
+      "town": "Laramie, WY",
+      "town_mi": 10.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Willow Lake Campground",
+      "type": "paid_camp",
+      "town": "Cora, WY",
+      "town_mi": 5.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Horse Creek Campground",
+      "type": "paid_camp",
+      "town": "Dubois, WY",
+      "town_mi": 8.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Double Cabin Campground",
+      "type": "paid_camp",
+      "town": "Dubois, WY",
+      "town_mi": 18.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "North Fork Campground",
+      "type": "paid_camp",
+      "town": "Centennial, WY",
+      "town_mi": 4.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Six Mile Campground",
+      "type": "paid_camp",
+      "town": "Fox Park, WY",
+      "town_mi": 13,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Brooks Lake Campground",
+      "type": "paid_camp",
+      "town": "Dubois, WY",
+      "town_mi": 22.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Hugh Otte Campground",
+      "type": "paid_camp",
+      "town": "Lander, WY",
+      "town_mi": 9.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Dickinson Creek Campground",
+      "type": "free_camp",
+      "town": "Fort Washakie, WY",
+      "town_mi": 13.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Grannier Meadows",
+      "type": "free_camp",
+      "town": "Atlantic City, WY",
+      "town_mi": 6.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Lake Owen Campground",
+      "type": "paid_camp",
+      "town": "Albany, WY",
+      "town_mi": 3.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Pine Campground",
+      "type": "paid_camp",
+      "town": "Centennial, WY",
+      "town_mi": 1.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "South Brush Creek Campground",
+      "type": "paid_camp",
+      "town": "Ryan Park, WY",
+      "town_mi": 2.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Tie City Campground",
+      "type": "paid_camp",
+      "town": "Laramie, WY",
+      "town_mi": 9.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Campbell Creek Campground",
+      "type": "paid_camp",
+      "town": "Esterbrook, WY",
+      "town_mi": 23.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Jack Creek Campground",
+      "type": "paid_camp",
+      "town": "Encampment, WY",
+      "town_mi": 17.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Moose Flat Campground",
+      "type": "paid_camp",
+      "town": "Bedford, WY",
+      "town_mi": 9.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Deep Creek Campground",
+      "type": "paid_camp",
+      "town": "Arlington, WY",
+      "town_mi": 10.8,
       "badge": "agency",
       "policy": null,
       "osm": false
@@ -4469,14 +4838,14 @@
     {
       "name": "Water",
       "type": "arts_culture",
-      "city": "Fox Farm–College",
+      "city": "Fox Farm\u2013College",
       "verified": false,
       "osm": true
     },
     {
       "name": "Cheyenne Frontier Days Boot",
       "type": "arts_culture",
-      "city": "Fox Farm–College",
+      "city": "Fox Farm\u2013College",
       "verified": false,
       "osm": true
     },
@@ -4616,14 +4985,14 @@
     {
       "name": "Dino",
       "type": "arts_culture",
-      "city": "Fox Farm–College",
+      "city": "Fox Farm\u2013College",
       "verified": false,
       "osm": true
     },
     {
       "name": "Dino",
       "type": "arts_culture",
-      "city": "Fox Farm–College",
+      "city": "Fox Farm\u2013College",
       "verified": false,
       "osm": true
     },
@@ -4798,7 +5167,7 @@
     {
       "name": "Big Boot",
       "type": "arts_culture",
-      "city": "Fox Farm–College",
+      "city": "Fox Farm\u2013College",
       "verified": false,
       "osm": true
     },
@@ -4945,7 +5314,7 @@
     {
       "name": "Big Boot",
       "type": "arts_culture",
-      "city": "Fox Farm–College",
+      "city": "Fox Farm\u2013College",
       "verified": false,
       "osm": true
     },
@@ -5001,7 +5370,7 @@
     {
       "name": "LCCC Ludden Library",
       "type": "library",
-      "city": "Fox Farm–College",
+      "city": "Fox Farm\u2013College",
       "verified": false,
       "osm": true
     },
@@ -5279,7 +5648,7 @@
       "osm": true
     },
     {
-      "name": "Women’s History statue",
+      "name": "Women\u2019s History statue",
       "type": "arts_culture",
       "city": "Laramie",
       "verified": false,
@@ -5839,7 +6208,7 @@
       "osm": true
     },
     {
-      "name": "Buffalo Bill – The Scout",
+      "name": "Buffalo Bill \u2013 The Scout",
       "type": "arts_culture",
       "city": "Cody",
       "verified": false,

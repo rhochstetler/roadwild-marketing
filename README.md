@@ -231,6 +231,7 @@ Each of these is load-bearing, not a style preference.
   every file with that tag and rewrites the set, so a town that drops under the
   threshold does not leave a stale page. A town page includes spots from
   neighbouring states when that town is their nearest one, and says so. Its
-  beta button links `/beta?ref=town-<slug>`, so a signup from it shows in
+  beta button links `/beta?ref=town-<slug>` (state pages: `ref=state-<slug>`,
+  and `ref=state-<slug>-score` on the Boondocking Score button), so a signup shows in
   `BetaSignup.source`. Lowering `TOWN_MIN` adds hundreds of thin pages; treat
   it as a decision, not a tweak.

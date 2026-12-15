@@ -398,7 +398,7 @@ ${byGroup.map(g => `            <a class="glance-item" href="#${g.key}"><span cl
               <h2>How easy is it to park free overnight in ${esc(name)}?</h2>
               <p class="muted">Coming soon: nomads will rate how easy it is to find a free, tolerated place to sleep here. A score shows once at least five people have reported.</p>
             </div>
-            <a class="btn btn-ghost" href="/beta">Join the beta to add yours</a>
+            <a class="btn btn-ghost" href="/beta?ref=state-${slug(name)}-score">Join the beta to add yours</a>
           </div>
         </div>
       </section>
@@ -474,7 +474,7 @@ ${g.examples.map(a => `                <li>${esc(a.name)}${a.city ? ` <span clas
           <div class="cta-band">
             <h2>Get the details in the app</h2>
             <p>Maps, pins, photos, check-ins and reviews from nomads who stayed live in Road Wild. It's in private beta.</p>
-            <a class="btn btn-cta" href="/beta">Request beta access</a>
+            <a class="btn btn-cta" href="/beta?ref=state-${slug(name)}">Request beta access</a>
           </div>
         </div>
       </section>

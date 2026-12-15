@@ -1,8 +1,44 @@
 {
   "state": "VA",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-12-15",
   "sample": false,
   "spots": [
+    {
+      "name": "Otter Creek",
+      "type": "unknown",
+      "town": "Big Island, VA",
+      "town_mi": 3.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Peaks of Otter Campground",
+      "type": "unknown",
+      "town": "Buchanan, VA",
+      "town_mi": 7.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Rocky Knob Campground",
+      "type": "unknown",
+      "town": "Floyd, VA",
+      "town_mi": 5.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Comers Rock Recreation Area",
+      "type": "unknown",
+      "town": "Sugar Grove, VA",
+      "town_mi": 9.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
     {
       "name": "Newport News Park campground - F Loop",
       "type": "paid_camp",
@@ -1340,6 +1376,78 @@
       "type": "paid_camp",
       "town": "Fincastle, VA",
       "town_mi": 9.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Chopawamsic Backcountry Area",
+      "type": "unknown",
+      "town": "Camp Barrett, VA",
+      "town_mi": 3.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "The Colonies RV Travel Park & Country Store",
+      "type": "unknown",
+      "town": "Hampton, VA",
+      "town_mi": 1.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Oronoco Campground",
+      "type": "free_camp",
+      "town": "Buena Vista, VA",
+      "town_mi": 5.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Shaws Fork Equestrian Campground",
+      "type": "free_camp",
+      "town": "McDowell, VA",
+      "town_mi": 6.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Camp Goodwill (Cabin Camp 1)",
+      "type": "unknown",
+      "town": "Montclair, VA",
+      "town_mi": 1.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Camp Mawavi (Cabin Camp 2)",
+      "type": "unknown",
+      "town": "Independent Hill, VA",
+      "town_mi": 4.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Camp Pleasant (Cabin Camp 4)",
+      "type": "unknown",
+      "town": "Montclair, VA",
+      "town_mi": 1.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Camp HappyLand (Cabin Camp 5)",
+      "type": "unknown",
+      "town": "Camp Barrett, VA",
+      "town_mi": 4.2,
       "badge": "agency",
       "policy": null,
       "osm": false
@@ -3930,7 +4038,7 @@
       "osm": true
     },
     {
-      "name": "Winfrey’s Rock",
+      "name": "Winfrey\u2019s Rock",
       "type": "historic_site",
       "city": "Blacksburg",
       "verified": false,
@@ -4196,7 +4304,7 @@
       "osm": true
     },
     {
-      "name": "François Joseph Paul de Grasse",
+      "name": "Fran\u00e7ois Joseph Paul de Grasse",
       "type": "arts_culture",
       "city": "Virginia Beach",
       "verified": false,
@@ -5330,7 +5438,7 @@
       "osm": true
     },
     {
-      "name": "Agricultural and Industrial Scenes – Sketches of Virginia",
+      "name": "Agricultural and Industrial Scenes \u2013 Sketches of Virginia",
       "type": "arts_culture",
       "city": "Arlington",
       "verified": false,
@@ -5519,7 +5627,7 @@
       "osm": true
     },
     {
-      "name": "World’s First Public Passenger Flight",
+      "name": "World\u2019s First Public Passenger Flight",
       "type": "historic_site",
       "city": "Arlington",
       "verified": false,
@@ -5792,7 +5900,7 @@
       "osm": true
     },
     {
-      "name": "Navy – Merchant Marine Memorial",
+      "name": "Navy \u2013 Merchant Marine Memorial",
       "type": "historic_site",
       "city": "Arlington",
       "verified": false,
@@ -6002,7 +6110,7 @@
       "osm": true
     },
     {
-      "name": "Surf ‘N’ Suds Laundromat",
+      "name": "Surf \u2018N\u2019 Suds Laundromat",
       "type": "laundromat",
       "city": "Bailey's Crossroads",
       "verified": false,
@@ -8536,7 +8644,7 @@
       "osm": true
     },
     {
-      "name": "Väsen Brewing Company",
+      "name": "V\u00e4sen Brewing Company",
       "type": "brewery_distillery",
       "city": "Richmond",
       "verified": false,
@@ -8732,7 +8840,7 @@
       "osm": true
     },
     {
-      "name": "Three Notch’d RVA Collab House",
+      "name": "Three Notch\u2019d RVA Collab House",
       "type": "brewery_distillery",
       "city": "Richmond",
       "verified": false,
@@ -12232,7 +12340,7 @@
       "osm": true
     },
     {
-      "name": "Ripley’s Raiders",
+      "name": "Ripley\u2019s Raiders",
       "type": "historic_site",
       "city": "Triangle",
       "verified": false,
@@ -12442,7 +12550,7 @@
       "osm": true
     },
     {
-      "name": "Denig’s Demons",
+      "name": "Denig\u2019s Demons",
       "type": "historic_site",
       "city": "Triangle",
       "verified": false,
@@ -12477,7 +12585,7 @@
       "osm": true
     },
     {
-      "name": "The Boys of ’67",
+      "name": "The Boys of \u201967",
       "type": "historic_site",
       "city": "Triangle",
       "verified": false,
@@ -12547,7 +12655,7 @@
       "osm": true
     },
     {
-      "name": "Lieutenant General Lewis B. “Chesty” Puller",
+      "name": "Lieutenant General Lewis B. \u201cChesty\u201d Puller",
       "type": "historic_site",
       "city": "Triangle",
       "verified": false,

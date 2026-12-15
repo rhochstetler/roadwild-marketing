@@ -1,8 +1,17 @@
 {
   "state": "TN",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-12-15",
   "sample": false,
   "spots": [
+    {
+      "name": "Meriwether Lewis Campground, Milepost 385.9",
+      "type": "unknown",
+      "town": "Hohenwald, TN",
+      "town_mi": 5.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
     {
       "name": "PARKSVILLE LAKE RV CAMPGROUND",
       "type": "paid_camp",
@@ -1066,7 +1075,7 @@
       "osm": true
     },
     {
-      "name": "Mama J’s Cabin & Powder Horn Campground",
+      "name": "Mama J\u2019s Cabin & Powder Horn Campground",
       "type": "rv_park",
       "town": "Lawrenceburg, TN",
       "town_mi": 6.8,
@@ -2081,6 +2090,33 @@
       "badge": "listed_business",
       "policy": null,
       "osm": true
+    },
+    {
+      "name": "Boswell Landing Campground",
+      "type": "paid_camp",
+      "town": "Dover, TN",
+      "town_mi": 10.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Piney Campground",
+      "type": "paid_camp",
+      "town": "Buchanan, TN",
+      "town_mi": 10,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Lost Corral Horse Camp",
+      "type": "paid_camp",
+      "town": "Delano, TN",
+      "town_mi": 1.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
     }
   ],
   "activities": [
@@ -5347,7 +5383,7 @@
       "osm": true
     },
     {
-      "name": "Tienda La Pequeñita Mexican Store",
+      "name": "Tienda La Peque\u00f1ita Mexican Store",
       "type": "farmers_market",
       "city": "Powell",
       "verified": false,

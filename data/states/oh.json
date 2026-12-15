@@ -1,6 +1,6 @@
 {
   "state": "OH",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-12-15",
   "sample": false,
   "spots": [
     {
@@ -1307,6 +1307,15 @@
       "badge": "nomad",
       "policy": "allowed",
       "osm": true
+    },
+    {
+      "name": "Oak Hill Campground",
+      "type": "paid_camp",
+      "town": "Ironton, OH",
+      "town_mi": 6.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
     }
   ],
   "activities": [
@@ -2781,7 +2790,7 @@
       "osm": true
     },
     {
-      "name": "Littleton’s Market",
+      "name": "Littleton\u2019s Market",
       "type": "farmers_market",
       "city": "Upper Arlington",
       "verified": false,
@@ -3628,7 +3637,7 @@
       "osm": true
     },
     {
-      "name": "Hofbräuhaus Columbus",
+      "name": "Hofbr\u00e4uhaus Columbus",
       "type": "brewery_distillery",
       "city": "Grandview Heights",
       "verified": false,
@@ -4090,7 +4099,7 @@
       "osm": true
     },
     {
-      "name": "Hofbräuhaus",
+      "name": "Hofbr\u00e4uhaus",
       "type": "brewery_distillery",
       "city": "Cleveland",
       "verified": false,
@@ -4370,7 +4379,7 @@
       "osm": true
     },
     {
-      "name": "Mindszenty József Statue",
+      "name": "Mindszenty J\u00f3zsef Statue",
       "type": "historic_site",
       "city": "Cleveland",
       "verified": false,
@@ -6141,7 +6150,7 @@
       "osm": true
     },
     {
-      "name": "Children’s Museum of Cleveland",
+      "name": "Children\u2019s Museum of Cleveland",
       "type": "museum",
       "city": "Cleveland",
       "verified": false,
@@ -7184,7 +7193,7 @@
       "osm": true
     },
     {
-      "name": "Duke Energy Children’s Museum",
+      "name": "Duke Energy Children\u2019s Museum",
       "type": "museum",
       "city": "Ludlow",
       "verified": false,
@@ -7254,7 +7263,7 @@
       "osm": true
     },
     {
-      "name": "Laurel–Lincoln World War II Memorial",
+      "name": "Laurel\u2013Lincoln World War II Memorial",
       "type": "historic_site",
       "city": "Cincinnati",
       "verified": false,
@@ -7310,7 +7319,7 @@
       "osm": true
     },
     {
-      "name": "Richardson’s Rocks",
+      "name": "Richardson\u2019s Rocks",
       "type": "arts_culture",
       "city": "Cincinnati",
       "verified": false,
@@ -7415,7 +7424,7 @@
       "osm": true
     },
     {
-      "name": "Veteran’s Monument",
+      "name": "Veteran\u2019s Monument",
       "type": "historic_site",
       "city": "Covington",
       "verified": false,
@@ -7933,7 +7942,7 @@
       "osm": true
     },
     {
-      "name": "The Children’s Theatre of Cincinnati",
+      "name": "The Children\u2019s Theatre of Cincinnati",
       "type": "arts_culture",
       "city": "Fairfax",
       "verified": false,
@@ -8374,7 +8383,7 @@
       "osm": true
     },
     {
-      "name": "John D. “Jay” Carroll III Library",
+      "name": "John D. \u201cJay\u201d Carroll III Library",
       "type": "library",
       "city": "Elmwood Place",
       "verified": false,
@@ -9788,7 +9797,7 @@
       "osm": true
     },
     {
-      "name": "Clayton Bailey’s World Of Wonders",
+      "name": "Clayton Bailey\u2019s World Of Wonders",
       "type": "museum",
       "city": "Akron",
       "verified": false,
@@ -9802,7 +9811,7 @@
       "osm": true
     },
     {
-      "name": "Akron Children’s Museum",
+      "name": "Akron Children\u2019s Museum",
       "type": "museum",
       "city": "Akron",
       "verified": false,
@@ -10383,7 +10392,7 @@
       "osm": true
     },
     {
-      "name": "Dayton Soldiers’ Monument",
+      "name": "Dayton Soldiers\u2019 Monument",
       "type": "arts_culture",
       "city": "Moraine",
       "verified": false,
@@ -10852,7 +10861,7 @@
       "osm": true
     },
     {
-      "name": "Kennedy’s Eternal Flame",
+      "name": "Kennedy\u2019s Eternal Flame",
       "type": "arts_culture",
       "city": "Oakwood",
       "verified": false,
@@ -12371,7 +12380,7 @@
       "osm": true
     },
     {
-      "name": "I’d love to be in Loveland, in a canoe with you!",
+      "name": "I\u2019d love to be in Loveland, in a canoe with you!",
       "type": "arts_culture",
       "city": "Loveland",
       "verified": false,
@@ -12385,14 +12394,14 @@
       "osm": true
     },
     {
-      "name": "Veteran’s Memorial Plaza",
+      "name": "Veteran\u2019s Memorial Plaza",
       "type": "historic_site",
       "city": "Loveland",
       "verified": false,
       "osm": true
     },
     {
-      "name": "Loveland Farmers’ Market",
+      "name": "Loveland Farmers\u2019 Market",
       "type": "farmers_market",
       "city": "Loveland",
       "verified": false,
@@ -12434,7 +12443,7 @@
       "osm": true
     },
     {
-      "name": "The Quilter’s Studio of Loveland",
+      "name": "The Quilter\u2019s Studio of Loveland",
       "type": "arts_culture",
       "city": "Loveland",
       "verified": false,
@@ -12581,7 +12590,7 @@
       "osm": true
     },
     {
-      "name": "Château Laroche",
+      "name": "Ch\u00e2teau Laroche",
       "type": "museum",
       "city": "Loveland",
       "verified": false,

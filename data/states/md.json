@@ -1,8 +1,17 @@
 {
   "state": "MD",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-12-15",
   "sample": false,
   "spots": [
+    {
+      "name": "Antietam Creek Campground",
+      "type": "unknown",
+      "town": "Antietam, MD",
+      "town_mi": 0.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
     {
       "name": "Thurmont Conservation & Sportsman's Club Campground",
       "type": "rv_park",
@@ -130,6 +139,15 @@
       "osm": false
     },
     {
+      "name": "Fifteenmile Creek Campground",
+      "type": "unknown",
+      "town": "Little Orleans, MD",
+      "town_mi": 0.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
       "name": "Adventure Bound Washington DC",
       "type": "paid_camp",
       "town": "Marlboro Meadows, MD",
@@ -229,6 +247,15 @@
       "osm": true
     },
     {
+      "name": "Marble Quarry Hiker-Biker Campsite",
+      "type": "unknown",
+      "town": "Poolesville, MD",
+      "town_mi": 5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
       "name": "Yogi Bear's Jellystone Park",
       "type": "rv_park",
       "town": "Williamsport, MD",
@@ -236,6 +263,15 @@
       "badge": "listed_business",
       "policy": null,
       "osm": true
+    },
+    {
+      "name": "Indian Flats Hiker-Biker Campsite",
+      "type": "unknown",
+      "town": "Barnesville, MD",
+      "town_mi": 4.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
     },
     {
       "name": "Bali Hi RV Park",
@@ -256,6 +292,114 @@
       "osm": true
     },
     {
+      "name": "Calico Rocks Hiker-Biker Campsite",
+      "type": "unknown",
+      "town": "Point of Rocks, MD",
+      "town_mi": 0.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Irons Mountain Hiker-Biker Campsite",
+      "type": "unknown",
+      "town": "Spring Gap, MD",
+      "town_mi": 2.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Pigmans Ferry Hiker-Biker Campsite",
+      "type": "unknown",
+      "town": "Green Spring, WV",
+      "town_mi": 1.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Potomac Forks Hiker-Biker Campsite",
+      "type": "unknown",
+      "town": "Oldtown, MD",
+      "town_mi": 1.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Spring Gap Campground",
+      "type": "unknown",
+      "town": "Spring Gap, MD",
+      "town_mi": 0.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Cacapon Junction Hiker-Biker Campsite",
+      "type": "unknown",
+      "town": "Great Cacapon, WV",
+      "town_mi": 0.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Indigo Neck Hiker-Biker Campsite",
+      "type": "unknown",
+      "town": "Little Orleans, MD",
+      "town_mi": 2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Bald Eagle Island Hiker-Biker Campsite",
+      "type": "unknown",
+      "town": "Point of Rocks, MD",
+      "town_mi": 2.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Huckleberry Hill Hiker-Biker Campsite",
+      "type": "unknown",
+      "town": "Bolivar, WV",
+      "town_mi": 1.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Stickpile Hill Hiker-Biker Campsite",
+      "type": "unknown",
+      "town": "Little Orleans, MD",
+      "town_mi": 3.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Sorrel Ridge Hiker-Biker Campsite",
+      "type": "unknown",
+      "town": "Paw Paw, WV",
+      "town_mi": 2.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Purslane Run Hiker-Biker Campsite",
+      "type": "unknown",
+      "town": "Paw Paw, WV",
+      "town_mi": 0.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
       "name": "Selby's Camp",
       "type": "paid_camp",
       "town": "Dunkirk, MD",
@@ -265,6 +409,42 @@
       "osm": true
     },
     {
+      "name": "Killiansburg Cave Hiker-Biker Campsite",
+      "type": "unknown",
+      "town": "Shepherdstown, WV",
+      "town_mi": 1.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Horseshoe Bend Hiker-Biker Campsite",
+      "type": "unknown",
+      "town": "Mercersville, MD",
+      "town_mi": 1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Big Woods Hiker-Biker Campsite",
+      "type": "unknown",
+      "town": "Mercersville, MD",
+      "town_mi": 1.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Jordan Junction Hiker-Biker Campsite",
+      "type": "unknown",
+      "town": "Pinesburg, MD",
+      "town_mi": 1.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
       "name": "Cumberland Valley Hiker Biker Campsite",
       "type": "unknown",
       "town": "Falling Waters, WV",
@@ -272,6 +452,42 @@
       "badge": "agency",
       "policy": null,
       "osm": true
+    },
+    {
+      "name": "Town Creek Hiker-Biker Campsite",
+      "type": "unknown",
+      "town": "Oldtown, MD",
+      "town_mi": 4.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Devils Alley Hiker-Biker Campsite",
+      "type": "unknown",
+      "town": "Little Orleans, MD",
+      "town_mi": 1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "White Rock Hiker-Biker Campsite",
+      "type": "unknown",
+      "town": "Hancock, MD",
+      "town_mi": 3.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Evitts Creek Hiker-Biker Campsite",
+      "type": "unknown",
+      "town": "Wiley Ford, WV",
+      "town_mi": 1.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
     },
     {
       "name": "Ford Campsite at Stocketts Run",
@@ -290,6 +506,15 @@
       "badge": "listed_business",
       "policy": null,
       "osm": true
+    },
+    {
+      "name": "Leopards Mill Hiker-Biker Campsite",
+      "type": "unknown",
+      "town": "Bath (Berkeley Springs), WV",
+      "town_mi": 2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
     },
     {
       "name": "Take It Easy Campground",
@@ -319,6 +544,15 @@
       "osm": true
     },
     {
+      "name": "Paw Paw Tunnel Campground",
+      "type": "unknown",
+      "town": "Paw Paw, WV",
+      "town_mi": 0.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
       "name": "Glen 1",
       "type": "rv_park",
       "town": "Cecilton, MD",
@@ -346,6 +580,15 @@
       "osm": true
     },
     {
+      "name": "Camp Greentop",
+      "type": "unknown",
+      "town": "Sabillasville, MD",
+      "town_mi": 3.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
       "name": "OWENS CREEK CAMPGROUND",
       "type": "paid_camp",
       "town": "Sabillasville, MD",
@@ -364,13 +607,22 @@
       "osm": true
     },
     {
-      "name": "Ramblin’ Pines Campground",
+      "name": "Ramblin\u2019 Pines Campground",
       "type": "rv_park",
       "town": "Lisbon, MD",
       "town_mi": 2.9,
       "badge": "listed_business",
       "policy": null,
       "osm": true
+    },
+    {
+      "name": "Little Pool Hiker-Biker Campsite",
+      "type": "unknown",
+      "town": "Hancock, MD",
+      "town_mi": 3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
     },
     {
       "name": "Madison Bay Campground, Marina, and Restaurant",
@@ -382,6 +634,15 @@
       "osm": true
     },
     {
+      "name": "Turtle Run Hiker-Biker Campsite",
+      "type": "unknown",
+      "town": "Leesburg, VA",
+      "town_mi": 3.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
       "name": "KOA Kampground",
       "type": "rv_park",
       "town": "Pinesburg, MD",
@@ -389,6 +650,24 @@
       "badge": "listed_business",
       "policy": null,
       "osm": true
+    },
+    {
+      "name": "Chisel Branch Hiker-Biker Campsite",
+      "type": "unknown",
+      "town": "Lansdowne, VA",
+      "town_mi": 1.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Horsepen Branch Hiker-Biker Campsite",
+      "type": "unknown",
+      "town": "Countryside, VA",
+      "town_mi": 1.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
     },
     {
       "name": "Horse Trailer Camp Sites 1 & 2",
@@ -476,6 +755,96 @@
       "type": "paid_camp",
       "town": "Thurmont, MD",
       "town_mi": 2.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Back Country Camping - State Line",
+      "type": "unknown",
+      "town": "Greenbackville, VA",
+      "town_mi": 8.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Bayside Drive-in Campground",
+      "type": "unknown",
+      "town": "Newark, MD",
+      "town_mi": 8.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Cumberland Valley Hiker-Biker Campsite",
+      "type": "unknown",
+      "town": "Falling Waters, WV",
+      "town_mi": 1.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Horse camping",
+      "type": "unknown",
+      "town": "Newark, MD",
+      "town_mi": 8.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Licking Creek Hiker-Biker Campsite",
+      "type": "unknown",
+      "town": "Pecktonville, MD",
+      "town_mi": 1.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Mccoys Ferry Campground",
+      "type": "unknown",
+      "town": "Big Spring, MD",
+      "town_mi": 1.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "North Mountain Hiker-Biker Campsite",
+      "type": "unknown",
+      "town": "Big Spring, MD",
+      "town_mi": 1.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Opequon Junction Hiker-Biker Campsite",
+      "type": "unknown",
+      "town": "Falling Waters, WV",
+      "town_mi": 3.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Swains Lock Hiker-Biker Campsite",
+      "type": "unknown",
+      "town": "Travilah, MD",
+      "town_mi": 2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Greenbelt Park Campground",
+      "type": "unknown",
+      "town": "Berwyn Heights, MD",
+      "town_mi": 1.2,
       "badge": "agency",
       "policy": null,
       "osm": false
@@ -1162,14 +1531,14 @@
       "osm": false
     },
     {
-      "name": "George Washington’s Mount Vernon and Estates",
+      "name": "George Washington\u2019s Mount Vernon and Estates",
       "type": "interpretive_program",
       "city": null,
       "verified": false,
       "osm": false
     },
     {
-      "name": "Explore Washington’s Gristmill and Distillery Buildings",
+      "name": "Explore Washington\u2019s Gristmill and Distillery Buildings",
       "type": "interpretive_program",
       "city": null,
       "verified": false,
@@ -1512,7 +1881,7 @@
       "osm": true
     },
     {
-      "name": "Simón Bolívar",
+      "name": "Sim\u00f3n Bol\u00edvar",
       "type": "historic_site",
       "city": "Baltimore",
       "verified": false,
@@ -1778,7 +2147,7 @@
       "osm": true
     },
     {
-      "name": "National Katyń Memorial",
+      "name": "National Katy\u0144 Memorial",
       "type": "historic_site",
       "city": "Baltimore",
       "verified": false,
@@ -2226,7 +2595,7 @@
       "osm": true
     },
     {
-      "name": "José Martí Monument",
+      "name": "Jos\u00e9 Mart\u00ed Monument",
       "type": "arts_culture",
       "city": "Baltimore",
       "verified": false,
@@ -6013,7 +6382,7 @@
       "osm": true
     },
     {
-      "name": "St. John’s Episcopal Church",
+      "name": "St. John\u2019s Episcopal Church",
       "type": "historic_site",
       "city": "Ellicott City",
       "verified": false,
@@ -8386,7 +8755,7 @@
       "osm": true
     },
     {
-      "name": "Oh it’s you, Welcome!",
+      "name": "Oh it\u2019s you, Welcome!",
       "type": "arts_culture",
       "city": "Friendship Heights Village",
       "verified": false,
@@ -8988,7 +9357,7 @@
       "osm": true
     },
     {
-      "name": "Montgomery Farm Women’s Co-operative Market",
+      "name": "Montgomery Farm Women\u2019s Co-operative Market",
       "type": "farmers_market",
       "city": "Bethesda",
       "verified": false,
@@ -9303,7 +9672,7 @@
       "osm": true
     },
     {
-      "name": "Celebración",
+      "name": "Celebraci\u00f3n",
       "type": "arts_culture",
       "city": "Gaithersburg",
       "verified": false,
@@ -9576,7 +9945,7 @@
       "osm": true
     },
     {
-      "name": "Lavandería La Bendicion",
+      "name": "Lavander\u00eda La Bendicion",
       "type": "laundromat",
       "city": "Middle River",
       "verified": false,
@@ -9863,14 +10232,14 @@
       "osm": true
     },
     {
-      "name": "Ransom’s Brigade",
+      "name": "Ransom\u2019s Brigade",
       "type": "historic_site",
       "city": "Keedysville",
       "verified": false,
       "osm": true
     },
     {
-      "name": "Early’s Brigade",
+      "name": "Early\u2019s Brigade",
       "type": "historic_site",
       "city": "Keedysville",
       "verified": false,
@@ -9989,7 +10358,7 @@
       "osm": true
     },
     {
-      "name": "Anderson’s NC Brigade",
+      "name": "Anderson\u2019s NC Brigade",
       "type": "historic_site",
       "city": "Keedysville",
       "verified": false,
@@ -10024,7 +10393,7 @@
       "osm": true
     },
     {
-      "name": "Hexamer’s New Jersey Battery",
+      "name": "Hexamer\u2019s New Jersey Battery",
       "type": "historic_site",
       "city": "Keedysville",
       "verified": false,

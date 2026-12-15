@@ -1,6 +1,6 @@
 {
   "state": "NC",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-12-15",
   "sample": false,
   "spots": [
     {
@@ -535,6 +535,15 @@
       "osm": true
     },
     {
+      "name": "Tsali Campground",
+      "type": "unknown",
+      "town": "Bryson City, NC",
+      "town_mi": 8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
       "name": "Oak Hollow Campground",
       "type": "rv_park",
       "town": "High Point, NC",
@@ -769,7 +778,7 @@
       "osm": true
     },
     {
-      "name": "Yogi Bear’s Jellystone Park Camp-Resort",
+      "name": "Yogi Bear\u2019s Jellystone Park Camp-Resort",
       "type": "rv_park",
       "town": "Bostic, NC",
       "town_mi": 9.9,
@@ -2675,6 +2684,87 @@
       "badge": "agency",
       "policy": null,
       "osm": false
+    },
+    {
+      "name": "Blue Valley Camp",
+      "type": "free_camp",
+      "town": "Highlands, NC",
+      "town_mi": 3.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Santeetlah Lake Dispersed Camping",
+      "type": "free_camp",
+      "town": "Lake Santeetlah, NC",
+      "town_mi": 1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Davidson River Cg",
+      "type": "paid_camp",
+      "town": "Brevard, NC",
+      "town_mi": 2.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Santeetlah Creek Dispersed Camping",
+      "type": "free_camp",
+      "town": "Lake Santeetlah, NC",
+      "town_mi": 4.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Snowbird Road Dispersed Camping",
+      "type": "free_camp",
+      "town": "Lake Santeetlah, NC",
+      "town_mi": 5.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Balsam Lake Lodge",
+      "type": "paid_camp",
+      "town": "Glenville, NC",
+      "town_mi": 10.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Bristol Fields Horse Camp",
+      "type": "paid_camp",
+      "town": "Hayesville, NC",
+      "town_mi": 4.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Hunters Camp",
+      "type": "free_camp",
+      "town": "Hayesville, NC",
+      "town_mi": 4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Swan Cabin",
+      "type": "paid_camp",
+      "town": "Lake Santeetlah, NC",
+      "town_mi": 7.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
     }
   ],
   "activities": [
@@ -4240,7 +4330,7 @@
       "osm": true
     },
     {
-      "name": "Thánh Giuse",
+      "name": "Th\u00e1nh Giuse",
       "type": "arts_culture",
       "city": "Charlotte",
       "verified": false,
@@ -4632,7 +4722,7 @@
       "osm": true
     },
     {
-      "name": "Santé",
+      "name": "Sant\u00e9",
       "type": "arts_culture",
       "city": "Charlotte",
       "verified": false,
@@ -6200,7 +6290,7 @@
       "osm": true
     },
     {
-      "name": "Installation 1–183",
+      "name": "Installation 1\u2013183",
       "type": "arts_culture",
       "city": "Raleigh",
       "verified": false,
@@ -6669,7 +6759,7 @@
       "osm": true
     },
     {
-      "name": "KŌMANA Brewing Co.",
+      "name": "K\u014cMANA Brewing Co.",
       "type": "brewery_distillery",
       "city": "Cary",
       "verified": false,
@@ -6851,7 +6941,7 @@
       "osm": true
     },
     {
-      "name": "L'île Folie",
+      "name": "L'\u00eele Folie",
       "type": "arts_culture",
       "city": "Cary",
       "verified": false,
@@ -7026,7 +7116,7 @@
       "osm": true
     },
     {
-      "name": "Modern Love: Celebrating Greensboro’s African American Modernist Architects",
+      "name": "Modern Love: Celebrating Greensboro\u2019s African American Modernist Architects",
       "type": "arts_culture",
       "city": "Greensboro",
       "verified": false,
@@ -7152,7 +7242,7 @@
       "osm": true
     },
     {
-      "name": "Spalanzani & Coppélius",
+      "name": "Spalanzani & Copp\u00e9lius",
       "type": "arts_culture",
       "city": "Greensboro",
       "verified": false,
@@ -7957,7 +8047,7 @@
       "osm": true
     },
     {
-      "name": "Tortilleria La Oaxaqueña",
+      "name": "Tortilleria La Oaxaque\u00f1a",
       "type": "farmers_market",
       "city": "Greensboro",
       "verified": false,
@@ -8839,7 +8929,7 @@
       "osm": true
     },
     {
-      "name": "Fascinate-U Children’s Museum",
+      "name": "Fascinate-U Children\u2019s Museum",
       "type": "museum",
       "city": "Fayetteville",
       "verified": false,
@@ -10022,7 +10112,7 @@
       "osm": true
     },
     {
-      "name": "Kituwa;ᎩᏚᏩ",
+      "name": "Kituwa;\u13a9\u13da\u13e9",
       "type": "historic_site",
       "city": "Bryson City",
       "verified": false,
@@ -10157,91 +10247,91 @@
     {
       "name": "Mountain Farm Museum",
       "type": "museum",
-      "city": "Yellowhill;ᎡᎳᏬᏗ",
+      "city": "Yellowhill;\u13a1\u13b3\u13ec\u13d7",
       "verified": false,
       "osm": true
     },
     {
       "name": "Oconaluftee Indian Village",
       "type": "museum",
-      "city": "Yellowhill;ᎡᎳᏬᏗ",
+      "city": "Yellowhill;\u13a1\u13b3\u13ec\u13d7",
       "verified": false,
       "osm": true
     },
     {
       "name": "Rick Youngblood Smoke Shop 2",
       "type": "farmers_market",
-      "city": "Yellowhill;ᎡᎳᏬᏗ",
+      "city": "Yellowhill;\u13a1\u13b3\u13ec\u13d7",
       "verified": false,
       "osm": true
     },
     {
       "name": "Oconaluftee Indian Village",
       "type": "arts_culture",
-      "city": "Yellowhill;ᎡᎳᏬᏗ",
+      "city": "Yellowhill;\u13a1\u13b3\u13ec\u13d7",
       "verified": false,
       "osm": true
     },
     {
       "name": "Selu Statue",
       "type": "arts_culture",
-      "city": "Paint Town;ᎠᏂᏬᏘ",
+      "city": "Paint Town;\u13a0\u13c2\u13ec\u13d8",
       "verified": false,
       "osm": true
     },
     {
       "name": "Washpot Laundry",
       "type": "laundromat",
-      "city": "Paint Town;ᎠᏂᏬᏘ",
+      "city": "Paint Town;\u13a0\u13c2\u13ec\u13d8",
       "verified": false,
       "osm": true
     },
     {
       "name": "Nimrod Jarett Smith",
       "type": "historic_site",
-      "city": "Cherokee;ᏣᎳᎩ",
+      "city": "Cherokee;\u13e3\u13b3\u13a9",
       "verified": false,
       "osm": true
     },
     {
       "name": "Mountainside Theatre",
       "type": "arts_culture",
-      "city": "Yellowhill;ᎡᎳᏬᏗ",
+      "city": "Yellowhill;\u13a1\u13b3\u13ec\u13d7",
       "verified": false,
       "osm": true
     },
     {
       "name": "Museum of the Cherokee Indian",
       "type": "museum",
-      "city": "Yellowhill;ᎡᎳᏬᏗ",
+      "city": "Yellowhill;\u13a1\u13b3\u13ec\u13d7",
       "verified": false,
       "osm": true
     },
     {
       "name": "Harrah's Cherokee Laundry",
       "type": "laundromat",
-      "city": "Paint Town;ᎠᏂᏬᏘ",
+      "city": "Paint Town;\u13a0\u13c2\u13ec\u13d8",
       "verified": false,
       "osm": true
     },
     {
       "name": "Open Air Market",
       "type": "farmers_market",
-      "city": "Cherokee;ᏣᎳᎩ",
+      "city": "Cherokee;\u13e3\u13b3\u13a9",
       "verified": false,
       "osm": true
     },
     {
       "name": "Unto These Hills Outdoor Drama",
       "type": "arts_culture",
-      "city": "Yellowhill;ᎡᎳᏬᏗ",
+      "city": "Yellowhill;\u13a1\u13b3\u13ec\u13d7",
       "verified": false,
       "osm": true
     },
     {
       "name": "Angry Elk Brewing Company",
       "type": "brewery_distillery",
-      "city": "Paint Town;ᎠᏂᏬᏘ",
+      "city": "Paint Town;\u13a0\u13c2\u13ec\u13d8",
       "verified": false,
       "osm": true
     },
@@ -10701,7 +10791,7 @@
       "osm": true
     },
     {
-      "name": "Bob’s Girl Produce",
+      "name": "Bob\u2019s Girl Produce",
       "type": "farmers_market",
       "city": "West Jefferson",
       "verified": false,
@@ -10764,7 +10854,7 @@
       "osm": true
     },
     {
-      "name": "André Michaux",
+      "name": "Andr\u00e9 Michaux",
       "type": "historic_site",
       "city": "Black Mountain",
       "verified": false,

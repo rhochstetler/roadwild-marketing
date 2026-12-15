@@ -1,6 +1,6 @@
 {
   "state": "MN",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-12-15",
   "sample": false,
   "spots": [
     {
@@ -1021,7 +1021,7 @@
       "osm": true
     },
     {
-      "name": "Frame’s Landing Campground",
+      "name": "Frame\u2019s Landing Campground",
       "type": "paid_camp",
       "town": "Nimrod, MN",
       "town_mi": 0.7,
@@ -1030,7 +1030,7 @@
       "osm": true
     },
     {
-      "name": "Bullard’s Bluff Campground",
+      "name": "Bullard\u2019s Bluff Campground",
       "type": "paid_camp",
       "town": "Staples, MN",
       "town_mi": 5.9,
@@ -1349,15 +1349,6 @@
       "type": "paid_camp",
       "town": "New London, MN",
       "town_mi": 4.1,
-      "badge": "listed_business",
-      "policy": null,
-      "osm": true
-    },
-    {
-      "name": "Noma Lake Campground",
-      "type": "paid_camp",
-      "town": "Squaw Lake, MN",
-      "town_mi": 12.1,
       "badge": "listed_business",
       "policy": null,
       "osm": true
@@ -2452,7 +2443,7 @@
       "osm": true
     },
     {
-      "name": "Fury’s Island County Park",
+      "name": "Fury\u2019s Island County Park",
       "type": "paid_camp",
       "town": "Kinbrae, MN",
       "town_mi": 2.3,
@@ -6007,11 +5998,146 @@
       "osm": false
     },
     {
+      "name": "Lower St. Croix District",
+      "type": "unknown",
+      "town": "Scandia, MN",
+      "town_mi": 3.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
       "name": "RV Sites",
       "type": "paid_camp",
       "town": "Madison Lake, MN",
       "town_mi": 1.9,
       "badge": "listed_business",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Wilson Lake Rustic Campground",
+      "type": "free_camp",
+      "town": "Lutsen, MN",
+      "town_mi": 17.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Long Lake Boat Area",
+      "type": "free_camp",
+      "town": "Walker, MN",
+      "town_mi": 1.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Trout Lake Dispersed Campsite (near the golf course)",
+      "type": "free_camp",
+      "town": "Taconite, MN",
+      "town_mi": 13.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "W53 Gut Lake . Dispersed Site",
+      "type": "free_camp",
+      "town": "Whipholt, MN",
+      "town_mi": 3.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Shingobee - NCT W50",
+      "type": "free_camp",
+      "town": "Walker, MN",
+      "town_mi": 4.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Trout Lake Beach Dispersed Campsite",
+      "type": "free_camp",
+      "town": "Taconite, MN",
+      "town_mi": 12.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "W71 Diamond Lake. Dispersed Site",
+      "type": "free_camp",
+      "town": "Whipholt, MN",
+      "town_mi": 4.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Wabana Lake Dispersed Campsite",
+      "type": "free_camp",
+      "town": "Taconite, MN",
+      "town_mi": 10.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "W47 - Old Pines - Nct W47",
+      "type": "free_camp",
+      "town": "Boy River, MN",
+      "town_mi": 6.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Ball Club Lake Camping Area",
+      "type": "free_camp",
+      "town": "Grand Marais, MN",
+      "town_mi": 12.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Harriet Lake Rustic Campground",
+      "type": "free_camp",
+      "town": "Finland, MN",
+      "town_mi": 16.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Hovde Lake Boat Area",
+      "type": "free_camp",
+      "town": "Whipholt, MN",
+      "town_mi": 3.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Noma Lake Dispersed Campground",
+      "type": "paid_camp",
+      "town": "Squaw Lake, MN",
+      "town_mi": 12.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "D55 . Dispersed Camping Site",
+      "type": "free_camp",
+      "town": "Bena, MN",
+      "town_mi": 5.2,
+      "badge": "agency",
       "policy": null,
       "osm": false
     }
@@ -6669,7 +6795,7 @@
       "osm": true
     },
     {
-      "name": "World War Ⅰ Memorial Flagpole",
+      "name": "World War \u2160 Memorial Flagpole",
       "type": "historic_site",
       "city": "Robbinsdale",
       "verified": false,
@@ -7411,7 +7537,7 @@
       "osm": true
     },
     {
-      "name": "Brühaven Craft Company",
+      "name": "Br\u00fchaven Craft Company",
       "type": "brewery_distillery",
       "city": "Minneapolis",
       "verified": false,
@@ -8314,7 +8440,7 @@
       "osm": true
     },
     {
-      "name": "Concetto Spaziale “Natura”",
+      "name": "Concetto Spaziale \u201cNatura\u201d",
       "type": "arts_culture",
       "city": "Minneapolis",
       "verified": false,
@@ -8328,7 +8454,7 @@
       "osm": true
     },
     {
-      "name": "Tombstone for Phùng Vo",
+      "name": "Tombstone for Ph\u00f9ng Vo",
       "type": "arts_culture",
       "city": "Minneapolis",
       "verified": false,
@@ -9028,7 +9154,7 @@
       "osm": true
     },
     {
-      "name": "Los Ancestros/Wicháhuŋkake",
+      "name": "Los Ancestros/Wich\u00e1hu\u014bkake",
       "type": "arts_culture",
       "city": "Minneapolis",
       "verified": false,
@@ -9196,7 +9322,7 @@
       "osm": true
     },
     {
-      "name": "Jäger",
+      "name": "J\u00e4ger",
       "type": "arts_culture",
       "city": "Saint Louis Park",
       "verified": false,
@@ -9448,7 +9574,7 @@
       "osm": true
     },
     {
-      "name": "La Doña Cervecería",
+      "name": "La Do\u00f1a Cervecer\u00eda",
       "type": "brewery_distillery",
       "city": "Minneapolis",
       "verified": false,

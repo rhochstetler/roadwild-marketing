@@ -1,17 +1,8 @@
 {
   "state": "NH",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-12-15",
   "sample": false,
   "spots": [
-    {
-      "name": "Unknown Pond Campsite",
-      "type": "unknown",
-      "town": "Berlin, NH",
-      "town_mi": 6.3,
-      "badge": "agency",
-      "policy": null,
-      "osm": true
-    },
     {
       "name": "Rogers Ledge Campsite",
       "type": "unknown",
@@ -53,15 +44,6 @@
       "type": "paid_camp",
       "town": "Lincoln, NH",
       "town_mi": 4.1,
-      "badge": "access_checked",
-      "policy": null,
-      "osm": true
-    },
-    {
-      "name": "Valley Way Campsite",
-      "type": "unknown",
-      "town": "Gorham, NH",
-      "town_mi": 6,
       "badge": "access_checked",
       "policy": null,
       "osm": true
@@ -638,6 +620,105 @@
       "type": "paid_camp",
       "town": "Keene, NH",
       "town_mi": 4.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Gale River Loop Campsites",
+      "type": "free_camp",
+      "town": "Bethlehem, NH",
+      "town_mi": 4.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Dry River Shelter # 3",
+      "type": "free_camp",
+      "town": "Bartlett, NH",
+      "town_mi": 10.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Camp Penacook Shelter",
+      "type": "free_camp",
+      "town": "Conway, NH",
+      "town_mi": 7.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Mt Cabot Cabin",
+      "type": "free_camp",
+      "town": "Berlin, NH",
+      "town_mi": 6.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Valley Way Tent Platforms",
+      "type": "free_camp",
+      "town": "Gorham, NH",
+      "town_mi": 5.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Jim Liberty Cabin",
+      "type": "free_camp",
+      "town": "Conway, NH",
+      "town_mi": 7.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Rocky Branch Shelter #1",
+      "type": "free_camp",
+      "town": "Bartlett, NH",
+      "town_mi": 5.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Sawyer Pond Shelter & Tent Platforms",
+      "type": "free_camp",
+      "town": "Bartlett, NH",
+      "town_mi": 5.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Unknown Pond Tent Site",
+      "type": "free_camp",
+      "town": "Berlin, NH",
+      "town_mi": 6.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Hermit Lake Complex",
+      "type": "paid_camp",
+      "town": "Gorham, NH",
+      "town_mi": 10.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Smarts Mountain Campsite",
+      "type": "free_camp",
+      "town": "Fairlee, VT",
+      "town_mi": 7.9,
       "badge": "agency",
       "policy": null,
       "osm": false
@@ -3025,7 +3106,7 @@
       "osm": true
     },
     {
-      "name": "Fisherman’s Luck",
+      "name": "Fisherman\u2019s Luck",
       "type": "arts_culture",
       "city": "Portsmouth",
       "verified": false,
@@ -3480,7 +3561,7 @@
       "osm": true
     },
     {
-      "name": "D₂D",
+      "name": "D\u2082D",
       "type": "arts_culture",
       "city": "Hanover",
       "verified": false,

@@ -1,6 +1,6 @@
 {
   "state": "MO",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-12-15",
   "sample": false,
   "spots": [
     {
@@ -389,6 +389,15 @@
       "badge": "agency",
       "policy": null,
       "osm": true
+    },
+    {
+      "name": "Hazel Creek Campground",
+      "type": "unknown",
+      "town": "Viburnum, MO",
+      "town_mi": 10.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
     },
     {
       "name": "MARKHAM SPRINGS",
@@ -1183,6 +1192,69 @@
       "osm": false
     },
     {
+      "name": "Bachers Campground",
+      "type": "unknown",
+      "town": "Montier, MO",
+      "town_mi": 5.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Big Tree Campground",
+      "type": "unknown",
+      "town": "Hunter, MO",
+      "town_mi": 4.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Blue Spring Campground",
+      "type": "unknown",
+      "town": "Mountain View, MO",
+      "town_mi": 5.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Cedar Spring Campground",
+      "type": "unknown",
+      "town": "Hunter, MO",
+      "town_mi": 5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Clubhouse Campground",
+      "type": "unknown",
+      "town": "Hunter, MO",
+      "town_mi": 3.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Grubb Hollow Campground",
+      "type": "unknown",
+      "town": "Hunter, MO",
+      "town_mi": 5.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Log Yard Campground",
+      "type": "unknown",
+      "town": "Van Buren, MO",
+      "town_mi": 9.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
       "name": "Lil Ole Opry Camp Grounds",
       "type": "rv_park",
       "town": "Burfordville, MO",
@@ -1334,6 +1406,114 @@
       "badge": "listed_business",
       "policy": null,
       "osm": true
+    },
+    {
+      "name": "Lazy C Trailhead",
+      "type": "free_camp",
+      "town": "Alton, MO",
+      "town_mi": 10.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Willie Lee",
+      "type": "free_camp",
+      "town": "Theodosia, MO",
+      "town_mi": 10.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Hercules Tower Trailhead",
+      "type": "free_camp",
+      "town": "Taneyville, MO",
+      "town_mi": 9.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Greer Crossing Campground",
+      "type": "paid_camp",
+      "town": "Alton, MO",
+      "town_mi": 7.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Morgan Springs Float Camp",
+      "type": "free_camp",
+      "town": "Warm Springs, AR",
+      "town_mi": 9.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Big Piney Trail Camp",
+      "type": "paid_camp",
+      "town": "Plato, MO",
+      "town_mi": 10.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Stinking Pond Float Camp",
+      "type": "free_camp",
+      "town": "Alton, MO",
+      "town_mi": 8.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Bozemill Float Camp",
+      "type": "free_camp",
+      "town": "Alton, MO",
+      "town_mi": 10.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Deer Leap Campground",
+      "type": "paid_camp",
+      "town": "Doniphan, MO",
+      "town_mi": 5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Wolf Junction",
+      "type": "free_camp",
+      "town": "Theodosia, MO",
+      "town_mi": 10.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Bar-k Horse Camp",
+      "type": "paid_camp",
+      "town": "Taneyville, MO",
+      "town_mi": 8.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Council Bluff (wild Boar) Campground",
+      "type": "paid_camp",
+      "town": "Caledonia, MO",
+      "town_mi": 9.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
     }
   ],
   "activities": [
@@ -1646,7 +1826,7 @@
       "osm": false
     },
     {
-      "name": "Walk Around The Jean Baptiste Vallé Gardens",
+      "name": "Walk Around The Jean Baptiste Vall\u00e9 Gardens",
       "type": "hiking",
       "city": null,
       "verified": false,
@@ -4600,7 +4780,7 @@
       "osm": true
     },
     {
-      "name": "Chouteau’s Church (St. Francis Regis)",
+      "name": "Chouteau\u2019s Church (St. Francis Regis)",
       "type": "historic_site",
       "city": "Kansas City",
       "verified": false,
@@ -8058,7 +8238,7 @@
       "osm": true
     },
     {
-      "name": "Fraîche Wine Group",
+      "name": "Fra\u00eeche Wine Group",
       "type": "brewery_distillery",
       "city": "Saint Louis",
       "verified": false,
@@ -8114,7 +8294,7 @@
       "osm": true
     },
     {
-      "name": "Louis G. “Midge” Berra Monument",
+      "name": "Louis G. \u201cMidge\u201d Berra Monument",
       "type": "historic_site",
       "city": "Richmond Heights",
       "verified": false,
@@ -9010,7 +9190,7 @@
       "osm": true
     },
     {
-      "name": "Honey, Where’s my Metro Pass?",
+      "name": "Honey, Where\u2019s my Metro Pass?",
       "type": "arts_culture",
       "city": "Velda City",
       "verified": false,
@@ -9178,7 +9358,7 @@
       "osm": true
     },
     {
-      "name": "I ♡ STL",
+      "name": "I \u2661 STL",
       "type": "arts_culture",
       "city": "University City",
       "verified": false,
@@ -10804,21 +10984,21 @@
     {
       "name": "KT Laundry",
       "type": "laundromat",
-      "city": "O’Fallon",
+      "city": "O\u2019Fallon",
       "verified": false,
       "osm": true
     },
     {
       "name": "Highlander Center Coin Laundry",
       "type": "laundromat",
-      "city": "O’Fallon",
+      "city": "O\u2019Fallon",
       "verified": false,
       "osm": true
     },
     {
       "name": "Good News Brewing Company & Wood Fired Pizza",
       "type": "brewery_distillery",
-      "city": "O’Fallon",
+      "city": "O\u2019Fallon",
       "verified": false,
       "osm": true
     },
@@ -10846,14 +11026,14 @@
     {
       "name": "Middendorf Kredell Branch Library",
       "type": "library",
-      "city": "O’Fallon",
+      "city": "O\u2019Fallon",
       "verified": false,
       "osm": true
     },
     {
       "name": "Veterans Memorial Walk",
       "type": "historic_site",
-      "city": "O’Fallon",
+      "city": "O\u2019Fallon",
       "verified": false,
       "osm": true
     },
@@ -10881,7 +11061,7 @@
     {
       "name": "Deer Run Branch",
       "type": "library",
-      "city": "O’Fallon",
+      "city": "O\u2019Fallon",
       "verified": false,
       "osm": true
     },
@@ -11124,7 +11304,7 @@
       "osm": true
     },
     {
-      "name": "World’s Largest Fountain Drink Cup",
+      "name": "World\u2019s Largest Fountain Drink Cup",
       "type": "historic_site",
       "city": "Cape Girardeau",
       "verified": false,
@@ -11425,7 +11605,7 @@
       "osm": true
     },
     {
-      "name": "Today’s Quest, Tomorrow’s Destiny",
+      "name": "Today\u2019s Quest, Tomorrow\u2019s Destiny",
       "type": "arts_culture",
       "city": "Warrensburg",
       "verified": false,

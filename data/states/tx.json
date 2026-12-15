@@ -1,6 +1,6 @@
 {
   "state": "TX",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-12-15",
   "sample": false,
   "spots": [
     {
@@ -8,7 +8,7 @@
       "type": "paid_camp",
       "town": "Alanreed, TX",
       "town_mi": 7.5,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -17,7 +17,7 @@
       "type": "paid_camp",
       "town": "Alanreed, TX",
       "town_mi": 7.6,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -224,15 +224,6 @@
       "type": "unknown",
       "town": "Coldspring, TX",
       "town_mi": 2.5,
-      "badge": "agency",
-      "policy": null,
-      "osm": true
-    },
-    {
-      "name": "East Coffee Mill Lake Recreation Area",
-      "type": "unknown",
-      "town": "Honey Grove, TX",
-      "town_mi": 11,
       "badge": "agency",
       "policy": null,
       "osm": true
@@ -1147,6 +1138,15 @@
       "osm": true
     },
     {
+      "name": "Pine Springs Campground",
+      "type": "unknown",
+      "town": "Dell City, TX",
+      "town_mi": 22.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
       "name": "Buffalo 35 RV Park",
       "type": "rv_park",
       "town": "Rockport, TX",
@@ -1365,7 +1365,7 @@
     {
       "name": "Orange Grove RV Park",
       "type": "rv_park",
-      "town": "César Chávez, TX",
+      "town": "C\u00e9sar Ch\u00e1vez, TX",
       "town_mi": 1.2,
       "badge": "listed_business",
       "policy": null,
@@ -5332,7 +5332,7 @@
       "osm": true
     },
     {
-      "name": "LaFitte’s Hideout RV Park",
+      "name": "LaFitte\u2019s Hideout RV Park",
       "type": "rv_park",
       "town": "Port Aransas, TX",
       "town_mi": 1.6,
@@ -6601,7 +6601,7 @@
       "osm": true
     },
     {
-      "name": "Rocking “A” RV Park",
+      "name": "Rocking \u201cA\u201d RV Park",
       "type": "rv_park",
       "town": "Vernon, TX",
       "town_mi": 1.4,
@@ -8032,7 +8032,7 @@
       "osm": true
     },
     {
-      "name": "Journey’s Rv Park",
+      "name": "Journey\u2019s Rv Park",
       "type": "rv_park",
       "town": "Morgan's Point Resort, TX",
       "town_mi": 4.2,
@@ -8243,6 +8243,123 @@
       "type": "paid_camp",
       "town": "Benbrook, TX",
       "town_mi": 1.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Bugbee Canyon",
+      "type": "unknown",
+      "town": "Sanford, TX",
+      "town_mi": 3.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Cedar Canyon Campground",
+      "type": "unknown",
+      "town": "Stinnett, TX",
+      "town_mi": 11.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Frijole Horse Corral Campground",
+      "type": "unknown",
+      "town": "Dell City, TX",
+      "town_mi": 23.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "McBride Canyon and Mullinaw Creek Campgrounds",
+      "type": "unknown",
+      "town": "Fritch, TX",
+      "town_mi": 12.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Plum Creek Campgrounds",
+      "type": "unknown",
+      "town": "Adrian, TX",
+      "town_mi": 18,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Rosita Flats",
+      "type": "unknown",
+      "town": "White Deer, TX",
+      "town_mi": 5.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Sanford Yake Campground",
+      "type": "unknown",
+      "town": "Panhandle, TX",
+      "town_mi": 5.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Shumard Canyon Wilderness Campground",
+      "type": "unknown",
+      "town": "Dell City, TX",
+      "town_mi": 18.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Tejas Wilderness Campground",
+      "type": "unknown",
+      "town": "Dell City, TX",
+      "town_mi": 20.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Piney Creek Horse Camp",
+      "type": "paid_camp",
+      "town": "Kennard, TX",
+      "town_mi": 2.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Coffeemill Campground",
+      "type": "paid_camp",
+      "town": "Honey Grove, TX",
+      "town_mi": 11,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Valley View Campground",
+      "type": "paid_camp",
+      "town": "Alvord, TX",
+      "town_mi": 7.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Townsend Campground",
+      "type": "paid_camp",
+      "town": "Broaddus, TX",
+      "town_mi": 4.2,
       "badge": "agency",
       "policy": null,
       "osm": false
@@ -9013,7 +9130,7 @@
       "osm": false
     },
     {
-      "name": "Discover Palo Alto Battlefield’s Visitor Center",
+      "name": "Discover Palo Alto Battlefield\u2019s Visitor Center",
       "type": "historic_site",
       "city": null,
       "verified": false,
@@ -9447,7 +9564,7 @@
       "osm": true
     },
     {
-      "name": "Ellen Noël Art Museum",
+      "name": "Ellen No\u00ebl Art Museum",
       "type": "museum",
       "city": "Odessa",
       "verified": false,
@@ -11211,7 +11328,7 @@
       "osm": true
     },
     {
-      "name": "Edith and Peter O’Donnell Jr. Athenaeum",
+      "name": "Edith and Peter O\u2019Donnell Jr. Athenaeum",
       "type": "museum",
       "city": "Richardson",
       "verified": false,
@@ -11302,7 +11419,7 @@
       "osm": true
     },
     {
-      "name": "All the World’s a Stage",
+      "name": "All the World\u2019s a Stage",
       "type": "arts_culture",
       "city": "Lubbock",
       "verified": false,
@@ -12898,7 +13015,7 @@
       "osm": true
     },
     {
-      "name": "Passage Inachevé",
+      "name": "Passage Inachev\u00e9",
       "type": "arts_culture",
       "city": "Houston",
       "verified": false,
@@ -13647,7 +13764,7 @@
       "osm": true
     },
     {
-      "name": "Brancusi’s Flower",
+      "name": "Brancusi\u2019s Flower",
       "type": "arts_culture",
       "city": "West University Place",
       "verified": false,
@@ -13717,7 +13834,7 @@
       "osm": true
     },
     {
-      "name": "La Rivière (The River)",
+      "name": "La Rivi\u00e8re (The River)",
       "type": "arts_culture",
       "city": "Houston",
       "verified": false,
@@ -16727,7 +16844,7 @@
       "osm": true
     },
     {
-      "name": "El Barrio del Alacrán",
+      "name": "El Barrio del Alacr\u00e1n",
       "type": "historic_site",
       "city": "Houston",
       "verified": false,
@@ -17518,7 +17635,7 @@
       "osm": true
     },
     {
-      "name": "Lauren’s Garden",
+      "name": "Lauren\u2019s Garden",
       "type": "historic_site",
       "city": "Houston",
       "verified": false,
@@ -19849,7 +19966,7 @@
       "osm": true
     },
     {
-      "name": "John William and María Jesusa Curbelo-Delgado Smith",
+      "name": "John William and Mar\u00eda Jesusa Curbelo-Delgado Smith",
       "type": "historic_site",
       "city": "San Antonio",
       "verified": false,
@@ -19996,7 +20113,7 @@
       "osm": true
     },
     {
-      "name": "Louis Tussaud’s Waxworks",
+      "name": "Louis Tussaud\u2019s Waxworks",
       "type": "museum",
       "city": "San Antonio",
       "verified": false,
@@ -20311,7 +20428,7 @@
       "osm": true
     },
     {
-      "name": "Dorćol Distilling",
+      "name": "Dor\u0107ol Distilling",
       "type": "brewery_distillery",
       "city": "San Antonio",
       "verified": false,
@@ -20472,7 +20589,7 @@
       "osm": true
     },
     {
-      "name": "John Neely Bryan, 1810 – 1877 and Margaret Beeman Bryan, 1825 – 1919",
+      "name": "John Neely Bryan, 1810 \u2013 1877 and Margaret Beeman Bryan, 1825 \u2013 1919",
       "type": "historic_site",
       "city": "Dallas",
       "verified": false,
@@ -21571,7 +21688,7 @@
       "osm": true
     },
     {
-      "name": "Tree of Ténéré",
+      "name": "Tree of T\u00e9n\u00e9r\u00e9",
       "type": "arts_culture",
       "city": "Dallas",
       "verified": false,
@@ -24238,7 +24355,7 @@
       "osm": true
     },
     {
-      "name": "Đài Đức Mẹ",
+      "name": "\u0110\u00e0i \u0110\u1ee9c M\u1eb9",
       "type": "arts_culture",
       "city": "Haltom City",
       "verified": false,
@@ -24420,7 +24537,7 @@
       "osm": true
     },
     {
-      "name": "Nature’s Essence",
+      "name": "Nature\u2019s Essence",
       "type": "arts_culture",
       "city": "Westover Hills",
       "verified": false,
@@ -25183,7 +25300,7 @@
       "osm": true
     },
     {
-      "name": "Casa Mañana",
+      "name": "Casa Ma\u00f1ana",
       "type": "arts_culture",
       "city": "Fort Worth",
       "verified": false,
@@ -25750,7 +25867,7 @@
       "osm": true
     },
     {
-      "name": "Handsome Dan’s",
+      "name": "Handsome Dan\u2019s",
       "type": "brewery_distillery",
       "city": "Austin",
       "verified": false,
@@ -26170,7 +26287,7 @@
       "osm": true
     },
     {
-      "name": "José María Morelos",
+      "name": "Jos\u00e9 Mar\u00eda Morelos",
       "type": "arts_culture",
       "city": "Austin",
       "verified": false,
@@ -26471,7 +26588,7 @@
       "osm": true
     },
     {
-      "name": "Una Canción de Fe y Familia",
+      "name": "Una Canci\u00f3n de Fe y Familia",
       "type": "arts_culture",
       "city": "Austin",
       "verified": false,
@@ -29075,7 +29192,7 @@
       "osm": true
     },
     {
-      "name": "Perry-Castañeda Library Map Collection",
+      "name": "Perry-Casta\u00f1eda Library Map Collection",
       "type": "library",
       "city": "Austin",
       "verified": false,
@@ -29180,7 +29297,7 @@
       "osm": true
     },
     {
-      "name": "Tejedoras del Espíritu",
+      "name": "Tejedoras del Esp\u00edritu",
       "type": "arts_culture",
       "city": "Austin",
       "verified": false,
@@ -29446,7 +29563,7 @@
       "osm": true
     },
     {
-      "name": "Perry-Castañeda Library",
+      "name": "Perry-Casta\u00f1eda Library",
       "type": "library",
       "city": "Austin",
       "verified": false,
@@ -29642,7 +29759,7 @@
       "osm": true
     },
     {
-      "name": "gra̅yduck gallery",
+      "name": "gra\u0305yduck gallery",
       "type": "arts_culture",
       "city": "Austin",
       "verified": false,
@@ -30202,7 +30319,7 @@
       "osm": true
     },
     {
-      "name": "La Peña",
+      "name": "La Pe\u00f1a",
       "type": "arts_culture",
       "city": "Austin",
       "verified": false,
@@ -30279,7 +30396,7 @@
       "osm": true
     },
     {
-      "name": "Juan de Oñate",
+      "name": "Juan de O\u00f1ate",
       "type": "historic_site",
       "city": "El Paso",
       "verified": false,
@@ -30321,7 +30438,7 @@
       "osm": true
     },
     {
-      "name": "Caballo de Bravos de Juárez",
+      "name": "Caballo de Bravos de Ju\u00e1rez",
       "type": "arts_culture",
       "city": "El Paso",
       "verified": false,
@@ -30356,7 +30473,7 @@
       "osm": true
     },
     {
-      "name": "Límite internacional México-EUA",
+      "name": "L\u00edmite internacional M\u00e9xico-EUA",
       "type": "historic_site",
       "city": "El Paso",
       "verified": false,
@@ -30916,7 +31033,7 @@
       "osm": true
     },
     {
-      "name": "José Cisneros Library",
+      "name": "Jos\u00e9 Cisneros Library",
       "type": "library",
       "city": "El Paso",
       "verified": false,
@@ -30965,14 +31082,14 @@
       "osm": true
     },
     {
-      "name": "Salón de la fama del deportista juarense",
+      "name": "Sal\u00f3n de la fama del deportista juarense",
       "type": "museum",
       "city": "El Paso",
       "verified": false,
       "osm": true
     },
     {
-      "name": "Plaza de las víboras",
+      "name": "Plaza de las v\u00edboras",
       "type": "historic_downtown",
       "city": "El Paso",
       "verified": false,
@@ -31056,7 +31173,7 @@
       "osm": true
     },
     {
-      "name": "Biblioavión",
+      "name": "Biblioavi\u00f3n",
       "type": "library",
       "city": "El Paso",
       "verified": false,
@@ -31427,7 +31544,7 @@
       "osm": true
     },
     {
-      "name": "Trần Quốc Tuấn",
+      "name": "Tr\u1ea7n Qu\u1ed1c Tu\u1ea5n",
       "type": "arts_culture",
       "city": "Arlington",
       "verified": false,
@@ -32533,7 +32650,7 @@
       "osm": true
     },
     {
-      "name": "Jovita González de Mireles",
+      "name": "Jovita Gonz\u00e1lez de Mireles",
       "type": "historic_site",
       "city": "Corpus Christi",
       "verified": false,
@@ -34598,7 +34715,7 @@
       "osm": true
     },
     {
-      "name": "Children’s Museum of Brownsville",
+      "name": "Children\u2019s Museum of Brownsville",
       "type": "museum",
       "city": "Cameron Park",
       "verified": false,

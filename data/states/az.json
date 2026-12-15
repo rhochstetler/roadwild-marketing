@@ -1,6 +1,6 @@
 {
   "state": "AZ",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-12-15",
   "sample": false,
   "spots": [
     {
@@ -1973,6 +1973,33 @@
       "badge": "agency",
       "policy": null,
       "osm": false
+    },
+    {
+      "name": "Crescent Moon Ranch Cabin",
+      "type": "paid_camp",
+      "town": "Sedona, AZ",
+      "town_mi": 2.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Frisco Camp",
+      "type": "free_camp",
+      "town": "Clifton, AZ",
+      "town_mi": 14.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Hull Cabin",
+      "type": "paid_camp",
+      "town": "Tusayan, AZ",
+      "town_mi": 5.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
     }
   ],
   "activities": [
@@ -3265,7 +3292,7 @@
       "osm": false
     },
     {
-      "name": "Hike the Anza Trail from Tumacácori to Tubac, AZ",
+      "name": "Hike the Anza Trail from Tumac\u00e1cori to Tubac, AZ",
       "type": "hiking",
       "city": null,
       "verified": false,
@@ -3489,7 +3516,7 @@
       "osm": true
     },
     {
-      "name": "Captain William O’Neill",
+      "name": "Captain William O\u2019Neill",
       "type": "historic_site",
       "city": "Prescott",
       "verified": false,
@@ -3566,7 +3593,7 @@
       "osm": true
     },
     {
-      "name": "Van Gogh’s Ear",
+      "name": "Van Gogh\u2019s Ear",
       "type": "arts_culture",
       "city": "Prescott",
       "verified": false,
@@ -3692,7 +3719,7 @@
       "osm": true
     },
     {
-      "name": "Phoenix Park ‘N Swap",
+      "name": "Phoenix Park \u2018N Swap",
       "type": "farmers_market",
       "city": "Tempe",
       "verified": false,
@@ -4042,7 +4069,7 @@
       "osm": true
     },
     {
-      "name": "An Gorta Mór, the Great Hunger Memorial",
+      "name": "An Gorta M\u00f3r, the Great Hunger Memorial",
       "type": "historic_site",
       "city": "Phoenix",
       "verified": false,
@@ -4231,7 +4258,7 @@
       "osm": true
     },
     {
-      "name": "Leonardo da Vinci’s Window",
+      "name": "Leonardo da Vinci\u2019s Window",
       "type": "arts_culture",
       "city": "Tempe",
       "verified": false,
@@ -4315,7 +4342,7 @@
       "osm": true
     },
     {
-      "name": "Mayors’ Tree",
+      "name": "Mayors\u2019 Tree",
       "type": "historic_site",
       "city": "Phoenix",
       "verified": false,
@@ -4406,7 +4433,7 @@
       "osm": true
     },
     {
-      "name": "Sisāo Gallery",
+      "name": "Sis\u0101o Gallery",
       "type": "arts_culture",
       "city": "Phoenix",
       "verified": false,
@@ -4644,7 +4671,7 @@
       "osm": true
     },
     {
-      "name": "Grandma’s Farm",
+      "name": "Grandma\u2019s Farm",
       "type": "farmers_market",
       "city": "Phoenix",
       "verified": false,
@@ -6016,7 +6043,7 @@
       "osm": true
     },
     {
-      "name": "G’s Horn",
+      "name": "G\u2019s Horn",
       "type": "arts_culture",
       "city": "Tucson",
       "verified": false,
@@ -6107,7 +6134,7 @@
       "osm": true
     },
     {
-      "name": "Children’s Museum Oro Valley",
+      "name": "Children\u2019s Museum Oro Valley",
       "type": "museum",
       "city": "Tucson",
       "verified": false,
@@ -6884,7 +6911,7 @@
       "osm": true
     },
     {
-      "name": "Pete’s Place",
+      "name": "Pete\u2019s Place",
       "type": "arts_culture",
       "city": "Mesa",
       "verified": false,
@@ -7017,7 +7044,7 @@
       "osm": true
     },
     {
-      "name": "Bearly Fishin’",
+      "name": "Bearly Fishin\u2019",
       "type": "arts_culture",
       "city": "Mesa",
       "verified": false,
@@ -8312,7 +8339,7 @@
       "osm": true
     },
     {
-      "name": "BrüCo Taproom",
+      "name": "Br\u00fcCo Taproom",
       "type": "brewery_distillery",
       "city": "Gilbert",
       "verified": false,
@@ -9145,7 +9172,7 @@
       "osm": true
     },
     {
-      "name": "Carré d’artistes",
+      "name": "Carr\u00e9 d\u2019artistes",
       "type": "arts_culture",
       "city": "Sedona",
       "verified": false,

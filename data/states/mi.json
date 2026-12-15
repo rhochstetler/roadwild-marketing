@@ -1,6 +1,6 @@
 {
   "state": "MI",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-12-15",
   "sample": false,
   "spots": [
     {
@@ -413,7 +413,7 @@
       "type": "paid_camp",
       "town": "Wedgewood, MI",
       "town_mi": 2.7,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -814,6 +814,24 @@
       "osm": true
     },
     {
+      "name": "Hurricane River Campground",
+      "type": "unknown",
+      "town": "Grand Marais, MI",
+      "town_mi": 9.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Au Sable East Individual Backpacking Sites",
+      "type": "unknown",
+      "town": "Grand Marais, MI",
+      "town_mi": 8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
       "name": "Jensen's RV Park & Motel",
       "type": "rv_park",
       "town": "South Haven, MI",
@@ -958,6 +976,15 @@
       "osm": true
     },
     {
+      "name": "Rock Harbor Campground",
+      "type": "unknown",
+      "town": "Eagle Harbor, MI",
+      "town_mi": 50.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
       "name": "Larry's RV Park & Cabins",
       "type": "rv_park",
       "town": "Newberry, MI",
@@ -1098,6 +1125,15 @@
       "town": "Glen Arbor, MI",
       "town_mi": 9.5,
       "badge": "access_checked",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Government Landing",
+      "type": "free_camp",
+      "town": "Wellston, MI",
+      "town_mi": 4.9,
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -2632,6 +2668,15 @@
       "osm": false
     },
     {
+      "name": "Twinwood Lake",
+      "type": "unknown",
+      "town": "Newaygo, MI",
+      "town_mi": 4.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
       "name": "Little Switzerland Resort and Campground",
       "type": "rv_park",
       "town": "Newaygo, MI",
@@ -3946,7 +3991,7 @@
       "osm": true
     },
     {
-      "name": "Ski-kwe zaag’igan State Forest Campground",
+      "name": "Ski-kwe zaag\u2019igan State Forest Campground",
       "type": "paid_camp",
       "town": "Republic, MI",
       "town_mi": 8.9,
@@ -5141,6 +5186,384 @@
       "badge": "agency",
       "policy": null,
       "osm": false
+    },
+    {
+      "name": "Bay Campground - South Manitou Island",
+      "type": "unknown",
+      "town": "Glen Arbor, MI",
+      "town_mi": 10.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Benchmark Individual Backpacking Sites",
+      "type": "unknown",
+      "town": "Grand Marais, MI",
+      "town_mi": 11.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Chapel Individual Backpacking Sites",
+      "type": "unknown",
+      "town": "Munising, MI",
+      "town_mi": 11.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Coves Individual Backpacking Sites",
+      "type": "unknown",
+      "town": "Munising, MI",
+      "town_mi": 15.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Grand Sable Lake Boat-In Site",
+      "type": "unknown",
+      "town": "Grand Marais, MI",
+      "town_mi": 3.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Popple Campground - South Manitou Island",
+      "type": "unknown",
+      "town": "Glen Arbor, MI",
+      "town_mi": 12.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Potato Patch Individual Backpacking Sites",
+      "type": "unknown",
+      "town": "Munising, MI",
+      "town_mi": 6.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Village Campground - North Manitou Island",
+      "type": "unknown",
+      "town": "Leland, MI",
+      "town_mi": 13,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Weather Station Campground - South Manitou Island",
+      "type": "unknown",
+      "town": "Glen Arbor, MI",
+      "town_mi": 9.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "White Pine Backcountry Campground",
+      "type": "unknown",
+      "town": "Empire, MI",
+      "town_mi": 5.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Driftwood Campsite On Grand Island",
+      "type": "paid_camp",
+      "town": "Munising, MI",
+      "town_mi": 4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Ewing Point Campsite",
+      "type": "paid_camp",
+      "town": "Munising, MI",
+      "town_mi": 14.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Hemlock Campsite On Grand Island",
+      "type": "paid_camp",
+      "town": "Munising, MI",
+      "town_mi": 5.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Search Bay Dispersed Camping Area",
+      "type": "free_camp",
+      "town": "Mackinac Island, MI",
+      "town_mi": 10.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Sawkaw Lake Campsites",
+      "type": "free_camp",
+      "town": "Baldwin, MI",
+      "town_mi": 9.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Little Dune 2 Campsite On Grand Island",
+      "type": "paid_camp",
+      "town": "Munising, MI",
+      "town_mi": 3.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Whelan Lake Campsites",
+      "type": "free_camp",
+      "town": "Custer, MI",
+      "town_mi": 4.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Gull Point Campsite On Grand Island",
+      "type": "paid_camp",
+      "town": "Munising, MI",
+      "town_mi": 9.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Government Island",
+      "type": "free_camp",
+      "town": "Mackinac Island, MI",
+      "town_mi": 16.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Channel Marker Campsite On Grand Island",
+      "type": "paid_camp",
+      "town": "Munising, MI",
+      "town_mi": 3.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Loon Call Campsite On Grand Island",
+      "type": "paid_camp",
+      "town": "Munising, MI",
+      "town_mi": 3.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Au Sable River Backcountry Campsites",
+      "type": "paid_camp",
+      "town": "Sand Lake, MI",
+      "town_mi": 7.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Condon Lake Backcountry Campsites",
+      "type": "free_camp",
+      "town": "Baldwin, MI",
+      "town_mi": 9.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Preservation Point Campsite On Grand Is",
+      "type": "paid_camp",
+      "town": "Munising, MI",
+      "town_mi": 9.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Upper Manistee River Backcountry Campsit",
+      "type": "paid_camp",
+      "town": "Wellston, MI",
+      "town_mi": 5.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Hoist Lakes Backcountry Campsites",
+      "type": "free_camp",
+      "town": "Hubbard Lake, MI",
+      "town_mi": 16.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Bear Island Backcountry Campsites",
+      "type": "free_camp",
+      "town": "Mio, MI",
+      "town_mi": 12.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "River Road Horse Trail Camp",
+      "type": "free_camp",
+      "town": "Sand Lake, MI",
+      "town_mi": 10.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Meadows Orv Campground",
+      "type": "paid_camp",
+      "town": "Mio, MI",
+      "town_mi": 10.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Muskrat Point Campsite On Grand Island",
+      "type": "free_camp",
+      "town": "Munising, MI",
+      "town_mi": 2.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Lake Ottawa Campground",
+      "type": "paid_camp",
+      "town": "Iron River, MI",
+      "town_mi": 6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Imp Lake Camp",
+      "type": "paid_camp",
+      "town": "Watersmeet, MI",
+      "town_mi": 8.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Marion Lake Campground",
+      "type": "paid_camp",
+      "town": "Watersmeet, MI",
+      "town_mi": 6.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Toms Lake Cabin",
+      "type": "paid_camp",
+      "town": "Munising, MI",
+      "town_mi": 19,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Camp Seven Lake Recreation Area",
+      "type": "paid_camp",
+      "town": "Manistique, MI",
+      "town_mi": 15.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Jackpine Lake Campsites",
+      "type": "paid_camp",
+      "town": "Manistique, MI",
+      "town_mi": 16.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Lake Nineteen Campsite",
+      "type": "paid_camp",
+      "town": "Manistique, MI",
+      "town_mi": 18.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Council Lake Campsites",
+      "type": "paid_camp",
+      "town": "Munising, MI",
+      "town_mi": 13.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Reid Lake Backcountry Campsites",
+      "type": "free_camp",
+      "town": "Lincoln, MI",
+      "town_mi": 12.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Luzerne Horse Trail Campground",
+      "type": "free_camp",
+      "town": "Mio, MI",
+      "town_mi": 8.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Mckeever Cabin",
+      "type": "paid_camp",
+      "town": "Munising, MI",
+      "town_mi": 15,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Bass Lake Campsite",
+      "type": "paid_camp",
+      "town": "Manistique, MI",
+      "town_mi": 17.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
     }
   ],
   "activities": [
@@ -5936,7 +6359,7 @@
       "osm": true
     },
     {
-      "name": "Jean François Hamtramck Monument",
+      "name": "Jean Fran\u00e7ois Hamtramck Monument",
       "type": "historic_site",
       "city": "Hamtramck",
       "verified": false,
@@ -6244,7 +6667,7 @@
       "osm": true
     },
     {
-      "name": "Children’s Temperance Fountian",
+      "name": "Children\u2019s Temperance Fountian",
       "type": "arts_culture",
       "city": "Detroit",
       "verified": false,
@@ -6335,7 +6758,7 @@
       "osm": true
     },
     {
-      "name": "N’Namdi",
+      "name": "N\u2019Namdi",
       "type": "arts_culture",
       "city": "Detroit",
       "verified": false,
@@ -7014,7 +7437,7 @@
       "osm": true
     },
     {
-      "name": "Detroit Children’s Museum",
+      "name": "Detroit Children\u2019s Museum",
       "type": "museum",
       "city": "Hamtramck",
       "verified": false,
@@ -7609,7 +8032,7 @@
       "osm": true
     },
     {
-      "name": "I, you, she or he…",
+      "name": "I, you, she or he\u2026",
       "type": "arts_culture",
       "city": "East Grand Rapids",
       "verified": false,
@@ -7854,7 +8277,7 @@
       "osm": true
     },
     {
-      "name": "Galileo’s Wedge",
+      "name": "Galileo\u2019s Wedge",
       "type": "arts_culture",
       "city": "East Grand Rapids",
       "verified": false,
@@ -9093,7 +9516,7 @@
       "osm": true
     },
     {
-      "name": "Michigan’s Interurbans",
+      "name": "Michigan\u2019s Interurbans",
       "type": "historic_site",
       "city": "Ypsilanti",
       "verified": false,
@@ -9121,7 +9544,7 @@
       "osm": true
     },
     {
-      "name": "Godfoy’s on the Pottawatomi Trail",
+      "name": "Godfoy\u2019s on the Pottawatomi Trail",
       "type": "historic_site",
       "city": "Ypsilanti",
       "verified": false,
@@ -9324,7 +9747,7 @@
       "osm": true
     },
     {
-      "name": "Professors’ Monument",
+      "name": "Professors\u2019 Monument",
       "type": "historic_site",
       "city": "Ann Arbor",
       "verified": false,
@@ -9933,7 +10356,7 @@
       "osm": true
     },
     {
-      "name": "Newton’s Cube",
+      "name": "Newton\u2019s Cube",
       "type": "arts_culture",
       "city": "Lansing",
       "verified": false,
@@ -11550,7 +11973,7 @@
       "osm": true
     },
     {
-      "name": "Gonzo’s BiggDogg Brewing",
+      "name": "Gonzo\u2019s BiggDogg Brewing",
       "type": "brewery_distillery",
       "city": "Kalamazoo",
       "verified": false,
@@ -13440,7 +13863,7 @@
       "osm": true
     },
     {
-      "name": "Bière de Mac Brew Works",
+      "name": "Bi\u00e8re de Mac Brew Works",
       "type": "brewery_distillery",
       "city": "Mackinaw City",
       "verified": false,

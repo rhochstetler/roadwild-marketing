@@ -1,6 +1,6 @@
 {
   "state": "CA",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-12-15",
   "sample": false,
   "spots": [
     {
@@ -3415,7 +3415,7 @@
       "osm": false
     },
     {
-      "name": "East Fork Campground – Inyo National Forest (CA)",
+      "name": "East Fork Campground \u2013 Inyo National Forest (CA)",
       "type": "paid_camp",
       "town": "Swall Meadows, CA",
       "town_mi": 4.4,
@@ -6693,7 +6693,7 @@
     {
       "name": "Sycamore Flat Campground",
       "type": "paid_camp",
-      "town": "Piñon Hills, CA",
+      "town": "Pi\u00f1on Hills, CA",
       "town_mi": 11.6,
       "badge": "agency",
       "policy": null,
@@ -9089,6 +9089,123 @@
       "type": "unknown",
       "town": "Wilsonia, CA",
       "town_mi": 15.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Poison Springs",
+      "type": "free_camp",
+      "town": "Belden, CA",
+      "town_mi": 8.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Yellow Creek",
+      "type": "free_camp",
+      "town": "Caribou, CA",
+      "town_mi": 5.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Gaither Camp",
+      "type": "free_camp",
+      "town": "Butte Meadows, CA",
+      "town_mi": 8.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Willow Lake",
+      "type": "free_camp",
+      "town": "Warner Valley, CA",
+      "town_mi": 0.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Long Point",
+      "type": "free_camp",
+      "town": "Paynes Creek, CA",
+      "town_mi": 12.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "North Fork",
+      "type": "free_camp",
+      "town": "Warner Valley, CA",
+      "town_mi": 4.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Black Oak Grove",
+      "type": "free_camp",
+      "town": "Paynes Creek, CA",
+      "town_mi": 11.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Pine Knot CG",
+      "type": "paid_camp",
+      "town": "Big Bear Lake, CA",
+      "town_mi": 0.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "South Fork Cg",
+      "type": "paid_camp",
+      "town": "Big Bear City, CA",
+      "town_mi": 6.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Cold Springs",
+      "type": "free_camp",
+      "town": "Butte Meadows, CA",
+      "town_mi": 7.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Upper Deer Creek",
+      "type": "free_camp",
+      "town": "Butte Meadows, CA",
+      "town_mi": 6.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Middle Ridge",
+      "type": "free_camp",
+      "town": "Paynes Creek, CA",
+      "town_mi": 8.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Big Pine Flat CG",
+      "type": "paid_camp",
+      "town": "Twentynine Palms, CA",
+      "town_mi": 12.3,
       "badge": "agency",
       "policy": null,
       "osm": false
@@ -11973,7 +12090,7 @@
       "osm": false
     },
     {
-      "name": "Hike the Sky–Bear Valley Loop",
+      "name": "Hike the Sky\u2013Bear Valley Loop",
       "type": "hiking",
       "city": null,
       "verified": false,
@@ -12939,7 +13056,7 @@
       "osm": true
     },
     {
-      "name": "Lafitte’s Anchor",
+      "name": "Lafitte\u2019s Anchor",
       "type": "historic_site",
       "city": "Anaheim",
       "verified": false,
@@ -13044,7 +13161,7 @@
       "osm": true
     },
     {
-      "name": "Tangaroa•Ru",
+      "name": "Tangaroa\u2022Ru",
       "type": "arts_culture",
       "city": "Anaheim",
       "verified": false,
@@ -13156,7 +13273,7 @@
       "osm": true
     },
     {
-      "name": "Aeroméxico Flight 498 & Piper PA-28 (08.31.1986)",
+      "name": "Aerom\u00e9xico Flight 498 & Piper PA-28 (08.31.1986)",
       "type": "historic_site",
       "city": "Cerritos",
       "verified": false,
@@ -13947,7 +14064,7 @@
       "osm": true
     },
     {
-      "name": "Filemón",
+      "name": "Filem\u00f3n",
       "type": "arts_culture",
       "city": "Buena Park",
       "verified": false,
@@ -15137,14 +15254,14 @@
       "osm": true
     },
     {
-      "name": "Sons of San José",
+      "name": "Sons of San Jos\u00e9",
       "type": "historic_site",
       "city": "San Jose",
       "verified": false,
       "osm": true
     },
     {
-      "name": "Downtown San Jose Farmers’ Market",
+      "name": "Downtown San Jose Farmers\u2019 Market",
       "type": "farmers_market",
       "city": "San Jose",
       "verified": false,
@@ -15235,7 +15352,7 @@
       "osm": true
     },
     {
-      "name": "De Anza’ Laundromat",
+      "name": "De Anza\u2019 Laundromat",
       "type": "laundromat",
       "city": "Cupertino",
       "verified": false,
@@ -15298,7 +15415,7 @@
       "osm": true
     },
     {
-      "name": "Site of World’s First Broadcasting Station",
+      "name": "Site of World\u2019s First Broadcasting Station",
       "type": "historic_site",
       "city": "San Jose",
       "verified": false,
@@ -15326,7 +15443,7 @@
       "osm": true
     },
     {
-      "name": "Open San José",
+      "name": "Open San Jos\u00e9",
       "type": "coworking",
       "city": "San Jose",
       "verified": false,
@@ -15438,7 +15555,7 @@
       "osm": true
     },
     {
-      "name": "Hapa’s Brewing Company",
+      "name": "Hapa\u2019s Brewing Company",
       "type": "brewery_distillery",
       "city": "San Jose",
       "verified": false,
@@ -15508,7 +15625,7 @@
       "osm": true
     },
     {
-      "name": "Trần Hưng Đạo",
+      "name": "Tr\u1ea7n H\u01b0ng \u0110\u1ea1o",
       "type": "historic_site",
       "city": "San Jose",
       "verified": false,
@@ -15550,7 +15667,7 @@
       "osm": true
     },
     {
-      "name": "Luis María Peralta Adobe",
+      "name": "Luis Mar\u00eda Peralta Adobe",
       "type": "historic_site",
       "city": "San Jose",
       "verified": false,
@@ -15711,7 +15828,7 @@
       "osm": true
     },
     {
-      "name": "Japantown Certified Farmer’s Market",
+      "name": "Japantown Certified Farmer\u2019s Market",
       "type": "farmers_market",
       "city": "San Jose",
       "verified": false,
@@ -15970,7 +16087,7 @@
       "osm": true
     },
     {
-      "name": "Tully Wash n’ Dry",
+      "name": "Tully Wash n\u2019 Dry",
       "type": "laundromat",
       "city": "San Jose",
       "verified": false,
@@ -15984,7 +16101,7 @@
       "osm": true
     },
     {
-      "name": "Phật",
+      "name": "Ph\u1eadt",
       "type": "arts_culture",
       "city": "San Jose",
       "verified": false,
@@ -16019,7 +16136,7 @@
       "osm": true
     },
     {
-      "name": "Lucy’s Wash and Fold",
+      "name": "Lucy\u2019s Wash and Fold",
       "type": "laundromat",
       "city": "Campbell",
       "verified": false,
@@ -16033,7 +16150,7 @@
       "osm": true
     },
     {
-      "name": "Daisy’s Launderland",
+      "name": "Daisy\u2019s Launderland",
       "type": "laundromat",
       "city": "Santa Clara",
       "verified": false,
@@ -16180,7 +16297,7 @@
       "osm": true
     },
     {
-      "name": "Pal’s Laundromat",
+      "name": "Pal\u2019s Laundromat",
       "type": "laundromat",
       "city": "San Jose",
       "verified": false,
@@ -16432,14 +16549,14 @@
       "osm": true
     },
     {
-      "name": "San José Museum of Art",
+      "name": "San Jos\u00e9 Museum of Art",
       "type": "arts_culture",
       "city": "San Jose",
       "verified": false,
       "osm": true
     },
     {
-      "name": "Children’s Discovery Museum",
+      "name": "Children\u2019s Discovery Museum",
       "type": "science_center",
       "city": "San Jose",
       "verified": false,
@@ -16558,7 +16675,7 @@
       "osm": true
     },
     {
-      "name": "Institute of Contemporary Art San José",
+      "name": "Institute of Contemporary Art San Jos\u00e9",
       "type": "arts_culture",
       "city": "San Jose",
       "verified": false,
@@ -16579,7 +16696,7 @@
       "osm": true
     },
     {
-      "name": "Portuguese Band of San José;Banda Portuguesa de São José",
+      "name": "Portuguese Band of San Jos\u00e9;Banda Portuguesa de S\u00e3o Jos\u00e9",
       "type": "live_music",
       "city": "San Jose",
       "verified": false,
@@ -16873,7 +16990,7 @@
       "osm": true
     },
     {
-      "name": "East San José Carnegie Branch Library",
+      "name": "East San Jos\u00e9 Carnegie Branch Library",
       "type": "library",
       "city": "San Jose",
       "verified": false,
@@ -16929,7 +17046,7 @@
       "osm": true
     },
     {
-      "name": "SpinCycle Wash N’ Dry",
+      "name": "SpinCycle Wash N\u2019 Dry",
       "type": "laundromat",
       "city": "San Jose",
       "verified": false,
@@ -16978,7 +17095,7 @@
       "osm": true
     },
     {
-      "name": "San José Semaphore",
+      "name": "San Jos\u00e9 Semaphore",
       "type": "arts_culture",
       "city": "San Jose",
       "verified": false,
@@ -17258,14 +17375,14 @@
       "osm": true
     },
     {
-      "name": "El Callejón del Beso",
+      "name": "El Callej\u00f3n del Beso",
       "type": "arts_culture",
       "city": "San Jose",
       "verified": false,
       "osm": true
     },
     {
-      "name": "Earnest “Ernie” Renzel, Junior",
+      "name": "Earnest \u201cErnie\u201d Renzel, Junior",
       "type": "arts_culture",
       "city": "Santa Clara",
       "verified": false,
@@ -17286,7 +17403,7 @@
       "osm": true
     },
     {
-      "name": "Works/San José",
+      "name": "Works/San Jos\u00e9",
       "type": "arts_culture",
       "city": "San Jose",
       "verified": false,
@@ -17335,7 +17452,7 @@
       "osm": true
     },
     {
-      "name": "Đức Mẹ La Vang",
+      "name": "\u0110\u1ee9c M\u1eb9 La Vang",
       "type": "arts_culture",
       "city": "San Jose",
       "verified": false,
@@ -17377,7 +17494,7 @@
       "osm": true
     },
     {
-      "name": "John Heinlen (1815–1903)",
+      "name": "John Heinlen (1815\u20131903)",
       "type": "historic_site",
       "city": "San Jose",
       "verified": false,
@@ -17391,28 +17508,28 @@
       "osm": true
     },
     {
-      "name": "Coming to America;定居在美國",
+      "name": "Coming to America;\u5b9a\u5c45\u5728\u7f8e\u570b",
       "type": "historic_site",
       "city": "San Jose",
       "verified": false,
       "osm": true
     },
     {
-      "name": "After Heinlenville;海因倫鎮消失後",
+      "name": "After Heinlenville;\u6d77\u56e0\u502b\u93ae\u6d88\u5931\u5f8c",
       "type": "historic_site",
       "city": "San Jose",
       "verified": false,
       "osm": true
     },
     {
-      "name": "一步一腳印;Each Step Leaves a Legacy",
+      "name": "\u4e00\u6b65\u4e00\u8173\u5370;Each Step Leaves a Legacy",
       "type": "historic_site",
       "city": "San Jose",
       "verified": false,
       "osm": true
     },
     {
-      "name": "廣東省;Guangdong Province",
+      "name": "\u5ee3\u6771\u7701;Guangdong Province",
       "type": "historic_site",
       "city": "San Jose",
       "verified": false,
@@ -17426,84 +17543,84 @@
       "osm": true
     },
     {
-      "name": "孖結街唐人埠1866–1870 First Market Street Chinatown",
+      "name": "\u5b56\u7d50\u8857\u5510\u4eba\u57e01866\u20131870 First Market Street Chinatown",
       "type": "historic_site",
       "city": "San Jose",
       "verified": false,
       "osm": true
     },
     {
-      "name": "灣街唐人埠1870–1872 Vine Street Chinatown",
+      "name": "\u7063\u8857\u5510\u4eba\u57e01870\u20131872 Vine Street Chinatown",
       "type": "historic_site",
       "city": "San Jose",
       "verified": false,
       "osm": true
     },
     {
-      "name": "子結街唐人埠1872–1887 Market Street Chinatown",
+      "name": "\u5b50\u7d50\u8857\u5510\u4eba\u57e01872\u20131887 Market Street Chinatown",
       "type": "historic_site",
       "city": "San Jose",
       "verified": false,
       "osm": true
     },
     {
-      "name": "木屋唐人埠1887–1902 Woolen Mill Chinatown",
+      "name": "\u6728\u5c4b\u5510\u4eba\u57e01887\u20131902 Woolen Mill Chinatown",
       "type": "historic_site",
       "city": "San Jose",
       "verified": false,
       "osm": true
     },
     {
-      "name": "六街唐人埠1887–1931 Sixth Street Chinatown;Heinlenville",
+      "name": "\u516d\u8857\u5510\u4eba\u57e01887\u20131931 Sixth Street Chinatown;Heinlenville",
       "type": "historic_site",
       "city": "San Jose",
       "verified": false,
       "osm": true
     },
     {
-      "name": "散那些;“San-Doy-Say”;唐人埠;“Tong Yun Fow”",
+      "name": "\u6563\u90a3\u4e9b;\u201cSan-Doy-Say\u201d;\u5510\u4eba\u57e0;\u201cTong Yun Fow\u201d",
       "type": "historic_site",
       "city": "San Jose",
       "verified": false,
       "osm": true
     },
     {
-      "name": "五聖宮;“Ng Shing Gung”;Temple of the Five Gods",
+      "name": "\u4e94\u8056\u5bae;\u201cNg Shing Gung\u201d;Temple of the Five Gods",
       "type": "historic_site",
       "city": "San Jose",
       "verified": false,
       "osm": true
     },
     {
-      "name": "The Geary Act of 1892;1892吉里法案",
+      "name": "The Geary Act of 1892;1892\u5409\u91cc\u6cd5\u6848",
       "type": "historic_site",
       "city": "San Jose",
       "verified": false,
       "osm": true
     },
     {
-      "name": "John Heinlen & The Heinlen Family Company;約翰·海因倫及其家族",
+      "name": "John Heinlen & The Heinlen Family Company;\u7d04\u7ff0\u00b7\u6d77\u56e0\u502b\u53ca\u5176\u5bb6\u65cf",
       "type": "historic_site",
       "city": "San Jose",
       "verified": false,
       "osm": true
     },
     {
-      "name": "San José’s Chinatowns;聖荷西唐人埠",
+      "name": "San Jos\u00e9\u2019s Chinatowns;\u8056\u8377\u897f\u5510\u4eba\u57e0",
       "type": "historic_site",
       "city": "San Jose",
       "verified": false,
       "osm": true
     },
     {
-      "name": "Ng Shing Gung;五聖宮",
+      "name": "Ng Shing Gung;\u4e94\u8056\u5bae",
       "type": "historic_site",
       "city": "San Jose",
       "verified": false,
       "osm": true
     },
     {
-      "name": "Life in Heinlenville;海因倫鎮里的生活",
+      "name": "Life in Heinlenville;\u6d77\u56e0\u502b\u93ae\u91cc\u7684\u751f\u6d3b",
       "type": "historic_site",
       "city": "San Jose",
       "verified": false,
@@ -17566,7 +17683,7 @@
       "osm": true
     },
     {
-      "name": "Xin Cảm Ơn Nước Mỹ;Thank You America",
+      "name": "Xin C\u1ea3m \u01a0n N\u01b0\u1edbc M\u1ef9;Thank You America",
       "type": "arts_culture",
       "city": "San Jose",
       "verified": false,
@@ -17608,7 +17725,7 @@
       "osm": true
     },
     {
-      "name": "Henry’s Hi-Life",
+      "name": "Henry\u2019s Hi-Life",
       "type": "historic_site",
       "city": "San Jose",
       "verified": false,
@@ -17811,7 +17928,7 @@
       "osm": true
     },
     {
-      "name": "Roberto Adobe & Suñol House",
+      "name": "Roberto Adobe & Su\u00f1ol House",
       "type": "museum",
       "city": "San Jose",
       "verified": false,
@@ -17832,7 +17949,7 @@
       "osm": true
     },
     {
-      "name": "César E. Chávez Monument",
+      "name": "C\u00e9sar E. Ch\u00e1vez Monument",
       "type": "historic_site",
       "city": "San Jose",
       "verified": false,
@@ -17860,7 +17977,7 @@
       "osm": true
     },
     {
-      "name": "Tony Di Maggio’s",
+      "name": "Tony Di Maggio\u2019s",
       "type": "arts_culture",
       "city": "San Jose",
       "verified": false,
@@ -17874,7 +17991,7 @@
       "osm": true
     },
     {
-      "name": "Hart’s Dog Park",
+      "name": "Hart\u2019s Dog Park",
       "type": "arts_culture",
       "city": "San Jose",
       "verified": false,
@@ -17937,7 +18054,7 @@
       "osm": true
     },
     {
-      "name": "A History of San José, California’s “First” City",
+      "name": "A History of San Jos\u00e9, California\u2019s \u201cFirst\u201d City",
       "type": "arts_culture",
       "city": "Santa Clara",
       "verified": false,
@@ -18147,7 +18264,7 @@
       "osm": true
     },
     {
-      "name": "San José",
+      "name": "San Jos\u00e9",
       "type": "arts_culture",
       "city": "San Jose",
       "verified": false,
@@ -19183,7 +19300,7 @@
       "osm": true
     },
     {
-      "name": "Négociant Winery",
+      "name": "N\u00e9gociant Winery",
       "type": "brewery_distillery",
       "city": "San Diego",
       "verified": false,
@@ -19596,7 +19713,7 @@
       "osm": true
     },
     {
-      "name": "Négociant Winery",
+      "name": "N\u00e9gociant Winery",
       "type": "brewery_distillery",
       "city": "San Diego",
       "verified": false,
@@ -20233,7 +20350,7 @@
       "osm": true
     },
     {
-      "name": "Mutt’Tipi—People of the Earth",
+      "name": "Mutt\u2019Tipi\u2014People of the Earth",
       "type": "arts_culture",
       "city": "Imperial Beach",
       "verified": false,
@@ -21143,7 +21260,7 @@
       "osm": true
     },
     {
-      "name": "Jose Rizal (1861–1896)",
+      "name": "Jose Rizal (1861\u20131896)",
       "type": "historic_site",
       "city": "Carson",
       "verified": false,
@@ -21682,7 +21799,7 @@
       "osm": true
     },
     {
-      "name": "José Rizal",
+      "name": "Jos\u00e9 Rizal",
       "type": "historic_site",
       "city": "Carson",
       "verified": false,
@@ -21990,7 +22107,7 @@
       "osm": true
     },
     {
-      "name": "Unità Club",
+      "name": "Unit\u00e0 Club",
       "type": "coworking",
       "city": "Manhattan Beach",
       "verified": false,
@@ -22627,7 +22744,7 @@
       "osm": true
     },
     {
-      "name": "Paul Villaseñor Branch Library",
+      "name": "Paul Villase\u00f1or Branch Library",
       "type": "library",
       "city": "Colton",
       "verified": false,
@@ -24748,7 +24865,7 @@
       "osm": true
     },
     {
-      "name": "América Tropical Interpretative Center",
+      "name": "Am\u00e9rica Tropical Interpretative Center",
       "type": "museum",
       "city": "Los Angeles",
       "verified": false,
@@ -25161,7 +25278,7 @@
       "osm": true
     },
     {
-      "name": "Portolá Trail 1769",
+      "name": "Portol\u00e1 Trail 1769",
       "type": "historic_site",
       "city": "West Hollywood",
       "verified": false,
@@ -25504,14 +25621,14 @@
       "osm": true
     },
     {
-      "name": "อัปสรสีห์ - Apsonsi",
+      "name": "\u0e2d\u0e31\u0e1b\u0e2a\u0e23\u0e2a\u0e35\u0e2b\u0e4c - Apsonsi",
       "type": "arts_culture",
       "city": "Los Angeles Eco Village",
       "verified": false,
       "osm": true
     },
     {
-      "name": "อัปสรสีห์ - Apsonsi",
+      "name": "\u0e2d\u0e31\u0e1b\u0e2a\u0e23\u0e2a\u0e35\u0e2b\u0e4c - Apsonsi",
       "type": "arts_culture",
       "city": "Los Angeles Eco Village",
       "verified": false,
@@ -25546,7 +25663,7 @@
       "osm": true
     },
     {
-      "name": "Lavandería Catalina",
+      "name": "Lavander\u00eda Catalina",
       "type": "laundromat",
       "city": "Los Angeles Eco Village",
       "verified": false,
@@ -25973,14 +26090,14 @@
       "osm": true
     },
     {
-      "name": "Simply Lavandería",
+      "name": "Simply Lavander\u00eda",
       "type": "laundromat",
       "city": "Los Angeles",
       "verified": false,
       "osm": true
     },
     {
-      "name": "Lavandería Mishka",
+      "name": "Lavander\u00eda Mishka",
       "type": "laundromat",
       "city": "Los Angeles",
       "verified": false,
@@ -26428,7 +26545,7 @@
       "osm": true
     },
     {
-      "name": "W.M. Keck Foundation Children’s Amphitheatre",
+      "name": "W.M. Keck Foundation Children\u2019s Amphitheatre",
       "type": "arts_culture",
       "city": "Los Angeles",
       "verified": false,
@@ -26631,7 +26748,7 @@
       "osm": true
     },
     {
-      "name": "Walt Disney’s Carolwood Barn",
+      "name": "Walt Disney\u2019s Carolwood Barn",
       "type": "museum",
       "city": "Glendale",
       "verified": false,
@@ -27345,21 +27462,21 @@
       "osm": true
     },
     {
-      "name": "José Martí",
+      "name": "Jos\u00e9 Mart\u00ed",
       "type": "arts_culture",
       "city": "Los Angeles Eco Village",
       "verified": false,
       "osm": true
     },
     {
-      "name": "América Tropical",
+      "name": "Am\u00e9rica Tropical",
       "type": "arts_culture",
       "city": "Los Angeles",
       "verified": false,
       "osm": true
     },
     {
-      "name": "Monseñor Óscar Arnulfo Romero Square",
+      "name": "Monse\u00f1or \u00d3scar Arnulfo Romero Square",
       "type": "historic_downtown",
       "city": "Los Angeles Eco Village",
       "verified": false,
@@ -27457,14 +27574,14 @@
       "osm": true
     },
     {
-      "name": "Plaza José Martí",
+      "name": "Plaza Jos\u00e9 Mart\u00ed",
       "type": "historic_downtown",
       "city": "Los Angeles Eco Village",
       "verified": false,
       "osm": true
     },
     {
-      "name": "Harbor–Santa Monica Freeway Interchange",
+      "name": "Harbor\u2013Santa Monica Freeway Interchange",
       "type": "historic_site",
       "city": "Los Angeles",
       "verified": false,
@@ -27681,7 +27798,7 @@
       "osm": true
     },
     {
-      "name": "Veteran’s Memorial",
+      "name": "Veteran\u2019s Memorial",
       "type": "arts_culture",
       "city": "San Diego",
       "verified": false,
@@ -27751,7 +27868,7 @@
       "osm": true
     },
     {
-      "name": "João Rodrigues Cabrilho 1542",
+      "name": "Jo\u00e3o Rodrigues Cabrilho 1542",
       "type": "historic_site",
       "city": "Coronado",
       "verified": false,
@@ -27793,7 +27910,7 @@
       "osm": true
     },
     {
-      "name": "Cañon Street Laundry",
+      "name": "Ca\u00f1on Street Laundry",
       "type": "laundromat",
       "city": "Coronado",
       "verified": false,
@@ -28136,7 +28253,7 @@
       "osm": true
     },
     {
-      "name": "Musée Mécanique",
+      "name": "Mus\u00e9e M\u00e9canique",
       "type": "museum",
       "city": "San Francisco",
       "verified": false,
@@ -29137,7 +29254,7 @@
       "osm": true
     },
     {
-      "name": "Un-Scripted Theater Company®",
+      "name": "Un-Scripted Theater Company\u00ae",
       "type": "arts_culture",
       "city": "San Francisco",
       "verified": false,
@@ -29291,14 +29408,14 @@
       "osm": true
     },
     {
-      "name": "Jack London Square – Oakland Farmers Market",
+      "name": "Jack London Square \u2013 Oakland Farmers Market",
       "type": "farmers_market",
       "city": "Oakland",
       "verified": false,
       "osm": true
     },
     {
-      "name": "Penguin’s Prayer",
+      "name": "Penguin\u2019s Prayer",
       "type": "arts_culture",
       "city": "Broadmoor",
       "verified": false,
@@ -30173,7 +30290,7 @@
       "osm": true
     },
     {
-      "name": "Costaños Canyon Raccoon",
+      "name": "Costa\u00f1os Canyon Raccoon",
       "type": "historic_site",
       "city": "Brisbane",
       "verified": false,
@@ -30481,7 +30598,7 @@
       "osm": true
     },
     {
-      "name": "“Playland Revisited”, Ray Beldner 1996",
+      "name": "\u201cPlayland Revisited\u201d, Ray Beldner 1996",
       "type": "arts_culture",
       "city": "San Francisco",
       "verified": false,
@@ -30509,14 +30626,14 @@
       "osm": true
     },
     {
-      "name": "The Vintage Vase (La Poème de la Vigne)",
+      "name": "The Vintage Vase (La Po\u00e8me de la Vigne)",
       "type": "arts_culture",
       "city": "San Francisco",
       "verified": false,
       "osm": true
     },
     {
-      "name": "Neptune’s Daughter",
+      "name": "Neptune\u2019s Daughter",
       "type": "arts_culture",
       "city": "San Francisco",
       "verified": false,
@@ -30544,7 +30661,7 @@
       "osm": true
     },
     {
-      "name": "Salesforce Park Children’s Reading Room",
+      "name": "Salesforce Park Children\u2019s Reading Room",
       "type": "library",
       "city": "San Francisco",
       "verified": false,
@@ -30670,7 +30787,7 @@
       "osm": true
     },
     {
-      "name": "Schooner Parallel “Blown To Atoms” 1887",
+      "name": "Schooner Parallel \u201cBlown To Atoms\u201d 1887",
       "type": "historic_site",
       "city": "Sausalito",
       "verified": false,
@@ -30838,7 +30955,7 @@
       "osm": true
     },
     {
-      "name": "Laundré",
+      "name": "Laundr\u00e9",
       "type": "laundromat",
       "city": "San Francisco",
       "verified": false,
@@ -31013,7 +31130,7 @@
       "osm": true
     },
     {
-      "name": "Dotha’s Juke Joint",
+      "name": "Dotha\u2019s Juke Joint",
       "type": "live_music",
       "city": "Oakland",
       "verified": false,
@@ -31496,7 +31613,7 @@
       "osm": true
     },
     {
-      "name": "Mr. Foggy’s Neighborhood",
+      "name": "Mr. Foggy\u2019s Neighborhood",
       "type": "arts_culture",
       "city": "San Francisco",
       "verified": false,
@@ -32126,7 +32243,7 @@
       "osm": true
     },
     {
-      "name": "Théâtre du LFSF",
+      "name": "Th\u00e9\u00e2tre du LFSF",
       "type": "arts_culture",
       "city": "Broadmoor",
       "verified": false,
@@ -32532,7 +32649,7 @@
       "osm": true
     },
     {
-      "name": "La Maternité",
+      "name": "La Maternit\u00e9",
       "type": "arts_culture",
       "city": "San Francisco",
       "verified": false,
@@ -32574,7 +32691,7 @@
       "osm": true
     },
     {
-      "name": "California’s 1st municipal greenhouse 1879",
+      "name": "California\u2019s 1st municipal greenhouse 1879",
       "type": "historic_site",
       "city": "San Francisco",
       "verified": false,
@@ -32896,7 +33013,7 @@
       "osm": true
     },
     {
-      "name": "J’s Laundry",
+      "name": "J\u2019s Laundry",
       "type": "laundromat",
       "city": "San Francisco",
       "verified": false,
@@ -32917,7 +33034,7 @@
       "osm": true
     },
     {
-      "name": "Acción Latina",
+      "name": "Acci\u00f3n Latina",
       "type": "arts_culture",
       "city": "San Francisco",
       "verified": false,
@@ -33085,7 +33202,7 @@
       "osm": true
     },
     {
-      "name": "“Connect the Dots”: 40th anniversary, 1968 student-strike",
+      "name": "\u201cConnect the Dots\u201d: 40th anniversary, 1968 student-strike",
       "type": "historic_site",
       "city": "Broadmoor",
       "verified": false,
@@ -33148,7 +33265,7 @@
       "osm": true
     },
     {
-      "name": "Let’s Build From Here",
+      "name": "Let\u2019s Build From Here",
       "type": "arts_culture",
       "city": "San Francisco",
       "verified": false,
@@ -33519,7 +33636,7 @@
       "osm": true
     },
     {
-      "name": "Ladies’ Seaman’s Friend Society Monument",
+      "name": "Ladies\u2019 Seaman\u2019s Friend Society Monument",
       "type": "historic_site",
       "city": "San Francisco",
       "verified": false,
@@ -33680,7 +33797,7 @@
       "osm": true
     },
     {
-      "name": "“San Francisco Life”, Lucien Lebaudt (WPA 1936)",
+      "name": "\u201cSan Francisco Life\u201d, Lucien Lebaudt (WPA 1936)",
       "type": "arts_culture",
       "city": "Broadmoor",
       "verified": false,
@@ -34261,7 +34378,7 @@
       "osm": true
     },
     {
-      "name": "19th Century English Seaman’s Version of the 23rd Psalm",
+      "name": "19th Century English Seaman\u2019s Version of the 23rd Psalm",
       "type": "historic_site",
       "city": "San Francisco",
       "verified": false,
@@ -34366,7 +34483,7 @@
       "osm": true
     },
     {
-      "name": "La Chiffonnière",
+      "name": "La Chiffonni\u00e8re",
       "type": "arts_culture",
       "city": "San Francisco",
       "verified": false,
@@ -34625,7 +34742,7 @@
       "osm": true
     },
     {
-      "name": "Hālau Makana Polynesian Cultural Arts Center",
+      "name": "H\u0101lau Makana Polynesian Cultural Arts Center",
       "type": "arts_culture",
       "city": "Oakland",
       "verified": false,
@@ -34863,7 +34980,7 @@
       "osm": true
     },
     {
-      "name": "Original Presidio’s Northwest Corner",
+      "name": "Original Presidio\u2019s Northwest Corner",
       "type": "historic_site",
       "city": "San Francisco",
       "verified": false,
@@ -34891,14 +35008,14 @@
       "osm": true
     },
     {
-      "name": "Adah’s Stairway",
+      "name": "Adah\u2019s Stairway",
       "type": "historic_site",
       "city": "San Francisco",
       "verified": false,
       "osm": true
     },
     {
-      "name": "Pony Express’ western headquarters",
+      "name": "Pony Express\u2019 western headquarters",
       "type": "historic_site",
       "city": "San Francisco",
       "verified": false,
@@ -35899,7 +36016,7 @@
       "osm": true
     },
     {
-      "name": "Ruth Asawa’s San Francisco Fountain",
+      "name": "Ruth Asawa\u2019s San Francisco Fountain",
       "type": "arts_culture",
       "city": "San Francisco",
       "verified": false,
@@ -36032,7 +36149,7 @@
       "osm": true
     },
     {
-      "name": "Jeanne d’Arc",
+      "name": "Jeanne d\u2019Arc",
       "type": "arts_culture",
       "city": "San Francisco",
       "verified": false,
@@ -38405,7 +38522,7 @@
       "osm": true
     },
     {
-      "name": "Juan Rodríguez Cabrillo",
+      "name": "Juan Rodr\u00edguez Cabrillo",
       "type": "arts_culture",
       "city": "Harbor Hills",
       "verified": false,
@@ -39392,7 +39509,7 @@
       "osm": true
     },
     {
-      "name": "Site of José Domingo Peralta Adobe",
+      "name": "Site of Jos\u00e9 Domingo Peralta Adobe",
       "type": "historic_site",
       "city": "Albany",
       "verified": false,
@@ -39490,7 +39607,7 @@
       "osm": true
     },
     {
-      "name": "Grand Lake – Oakland Farmers Market",
+      "name": "Grand Lake \u2013 Oakland Farmers Market",
       "type": "farmers_market",
       "city": "Piedmont",
       "verified": false,
@@ -39826,7 +39943,7 @@
       "osm": true
     },
     {
-      "name": "César E. Chávez Branch Oakland Public Library",
+      "name": "C\u00e9sar E. Ch\u00e1vez Branch Oakland Public Library",
       "type": "library",
       "city": "Alameda",
       "verified": false,
@@ -39938,7 +40055,7 @@
       "osm": true
     },
     {
-      "name": "‘Lectric Washouse",
+      "name": "\u2018Lectric Washouse",
       "type": "laundromat",
       "city": "Emeryville",
       "verified": false,
@@ -40344,7 +40461,7 @@
       "osm": true
     },
     {
-      "name": "Badè Museum of Biblical Archaeology",
+      "name": "Bad\u00e8 Museum of Biblical Archaeology",
       "type": "museum",
       "city": "Berkeley",
       "verified": false,
@@ -40589,7 +40706,7 @@
       "osm": true
     },
     {
-      "name": "Dapper’s Rest",
+      "name": "Dapper\u2019s Rest",
       "type": "historic_site",
       "city": "Canyon",
       "verified": false,
@@ -40904,7 +41021,7 @@
       "osm": true
     },
     {
-      "name": "“Mother and Daughter” Burchell's Zebras, Kenya, Africa",
+      "name": "\u201cMother and Daughter\u201d Burchell's Zebras, Kenya, Africa",
       "type": "arts_culture",
       "city": "Berkeley",
       "verified": false,
@@ -41135,7 +41252,7 @@
       "osm": true
     },
     {
-      "name": "Örly Museum of Hungarian Culture",
+      "name": "\u00d6rly Museum of Hungarian Culture",
       "type": "museum",
       "city": "Berkeley",
       "verified": false,
@@ -41408,7 +41525,7 @@
       "osm": true
     },
     {
-      "name": "Jeannik Méquet Littlefield Concert Hall",
+      "name": "Jeannik M\u00e9quet Littlefield Concert Hall",
       "type": "arts_culture",
       "city": "Alameda",
       "verified": false,
@@ -41933,7 +42050,7 @@
       "osm": true
     },
     {
-      "name": "Montclair Village Farmers’ Market",
+      "name": "Montclair Village Farmers\u2019 Market",
       "type": "farmers_market",
       "city": "Piedmont",
       "verified": false,
@@ -42010,7 +42127,7 @@
       "osm": true
     },
     {
-      "name": "Bowen’s Whiskey",
+      "name": "Bowen\u2019s Whiskey",
       "type": "brewery_distillery",
       "city": "Bakersfield",
       "verified": false,
@@ -42073,7 +42190,7 @@
       "osm": true
     },
     {
-      "name": "Doré Theatre and Todd Madigan Art Gallery",
+      "name": "Dor\u00e9 Theatre and Todd Madigan Art Gallery",
       "type": "arts_culture",
       "city": "Bakersfield",
       "verified": false,
@@ -42143,7 +42260,7 @@
       "osm": true
     },
     {
-      "name": "Viện Bảo Tàng Lịch Sử Quân Lực Việt Nam Cộng Hòa",
+      "name": "Vi\u1ec7n B\u1ea3o T\u00e0ng L\u1ecbch S\u1eed Qu\u00e2n L\u1ef1c Vi\u1ec7t Nam C\u1ed9ng H\u00f2a",
       "type": "museum",
       "city": "Westminster",
       "verified": false,
@@ -42164,7 +42281,7 @@
       "osm": true
     },
     {
-      "name": "Trần Hưng Đạo",
+      "name": "Tr\u1ea7n H\u01b0ng \u0110\u1ea1o",
       "type": "historic_site",
       "city": "Westminster",
       "verified": false,
@@ -42290,7 +42407,7 @@
       "osm": true
     },
     {
-      "name": "Trung tâm Kim hoàn",
+      "name": "Trung t\u00e2m Kim ho\u00e0n",
       "type": "farmers_market",
       "city": "Westminster",
       "verified": false,
@@ -42402,7 +42519,7 @@
       "osm": true
     },
     {
-      "name": "César Chávez",
+      "name": "C\u00e9sar Ch\u00e1vez",
       "type": "arts_culture",
       "city": "Villa Park",
       "verified": false,
@@ -42521,7 +42638,7 @@
       "osm": true
     },
     {
-      "name": "Vázquez Promenade",
+      "name": "V\u00e1zquez Promenade",
       "type": "historic_site",
       "city": "Villa Park",
       "verified": false,
@@ -42773,7 +42890,7 @@
       "osm": true
     },
     {
-      "name": "Lucy’s Laundry",
+      "name": "Lucy\u2019s Laundry",
       "type": "laundromat",
       "city": "Costa Mesa",
       "verified": false,
@@ -42843,7 +42960,7 @@
       "osm": true
     },
     {
-      "name": "I ♥ OCC Sign",
+      "name": "I \u2665 OCC Sign",
       "type": "arts_culture",
       "city": "Costa Mesa",
       "verified": false,

@@ -1,6 +1,6 @@
 {
   "state": "ND",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-12-15",
   "sample": false,
   "spots": [
     {
@@ -409,15 +409,6 @@
       "osm": true
     },
     {
-      "name": "CCC Campground",
-      "type": "paid_camp",
-      "town": "Watford City, ND",
-      "town_mi": 14.9,
-      "badge": "listed_business",
-      "policy": null,
-      "osm": true
-    },
-    {
       "name": "Bennett Campground",
       "type": "paid_camp",
       "town": "Watford City, ND",
@@ -593,6 +584,24 @@
       "type": "paid_camp",
       "town": "Watford City, ND",
       "town_mi": 14.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Whitetail Campground",
+      "type": "free_camp",
+      "town": "Belfield, ND",
+      "town_mi": 22.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "CCC Campground",
+      "type": "paid_camp",
+      "town": "Watford City, ND",
+      "town_mi": 14.9,
       "badge": "agency",
       "policy": null,
       "osm": false

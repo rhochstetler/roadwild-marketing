@@ -1,6 +1,6 @@
 {
   "state": "AL",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-12-15",
   "sample": false,
   "spots": [
     {
@@ -656,6 +656,24 @@
       "type": "paid_camp",
       "town": "Brookwood, AL",
       "town_mi": 14,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Gunter Hill Campground",
+      "type": "unknown",
+      "town": "Prattville, AL",
+      "town_mi": 6.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Paul Grist State Park",
+      "type": "unknown",
+      "town": "Valley Grande, AL",
+      "town_mi": 7.5,
       "badge": "agency",
       "policy": null,
       "osm": false
@@ -1334,6 +1352,33 @@
       "badge": "policy",
       "policy": "allowed",
       "osm": true
+    },
+    {
+      "name": "Lake Chinnabee Recreation Area",
+      "type": "paid_camp",
+      "town": "Munford, AL",
+      "town_mi": 6.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Owl Creek Horse Camp",
+      "type": "paid_camp",
+      "town": "Addison, AL",
+      "town_mi": 9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Clear Creek Campground",
+      "type": "paid_camp",
+      "town": "Arley, AL",
+      "town_mi": 5.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
     }
   ],
   "activities": [
@@ -2108,7 +2153,7 @@
       "osm": true
     },
     {
-      "name": "Decil’s Fountain",
+      "name": "Decil\u2019s Fountain",
       "type": "historic_site",
       "city": "Birmingham",
       "verified": false,
@@ -3235,7 +3280,7 @@
       "osm": true
     },
     {
-      "name": "Condé-Charlotte Museum House",
+      "name": "Cond\u00e9-Charlotte Museum House",
       "type": "museum",
       "city": "Mobile",
       "verified": false,
@@ -5125,7 +5170,7 @@
       "osm": true
     },
     {
-      "name": "World’s Largest Chair",
+      "name": "World\u2019s Largest Chair",
       "type": "arts_culture",
       "city": "Anniston",
       "verified": false,

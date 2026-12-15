@@ -1,6 +1,6 @@
 {
   "state": "AR",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-12-15",
   "sample": false,
   "spots": [
     {
@@ -472,6 +472,15 @@
       "osm": true
     },
     {
+      "name": "Tyler Bend Campground",
+      "type": "unknown",
+      "town": "Gilbert, AR",
+      "town_mi": 2.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
       "name": "BUFFALO POINT",
       "type": "paid_camp",
       "town": "Buffalo City, AR",
@@ -931,10 +940,379 @@
       "osm": false
     },
     {
+      "name": "Carver Campground",
+      "type": "unknown",
+      "town": "Mount Judea, AR",
+      "town_mi": 4.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "South Maumee",
+      "type": "unknown",
+      "town": "Gilbert, AR",
+      "town_mi": 5.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Spring Creek Campground",
+      "type": "unknown",
+      "town": "Gilbert, AR",
+      "town_mi": 7.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
       "name": "BUCK CREEK (MO)",
       "type": "paid_camp",
       "town": "Diamond City, AR",
       "town_mi": 6.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Bayou Bluff Campground",
+      "type": "paid_camp",
+      "town": "Hector, AR",
+      "town_mi": 4.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Wolf Pen Campground",
+      "type": "paid_camp",
+      "town": "Oark, AR",
+      "town_mi": 3.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Maple Flat Cg",
+      "type": "paid_camp",
+      "town": "LaGrange, AR",
+      "town_mi": 4.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Gunner Pool Campground",
+      "type": "paid_camp",
+      "town": "Fifty-Six, AR",
+      "town_mi": 2.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Bear Creek Equestrian Camp",
+      "type": "free_camp",
+      "town": "Hot Springs Village, AR",
+      "town_mi": 14,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Jack Creek Campground",
+      "type": "free_camp",
+      "town": "Booneville, AR",
+      "town_mi": 8.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Storm Creek Lake Cg",
+      "type": "paid_camp",
+      "town": "Helena-West Helena, AR",
+      "town_mi": 4.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Haw Creek Falls Campground",
+      "type": "paid_camp",
+      "town": "Deer, AR",
+      "town_mi": 10.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Redding Campground",
+      "type": "paid_camp",
+      "town": "St. Paul, AR",
+      "town_mi": 10,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "South Fourche",
+      "type": "paid_camp",
+      "town": "Aplin, AR",
+      "town_mi": 9.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Lone Pine Cg",
+      "type": "paid_camp",
+      "town": "LaGrange, AR",
+      "town_mi": 4.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Deer Tower",
+      "type": "free_camp",
+      "town": "Deer, AR",
+      "town_mi": 1.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Little Pines Campground",
+      "type": "paid_camp",
+      "town": "Waldron, AR",
+      "town_mi": 10.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Long Pool Recreation Area",
+      "type": "paid_camp",
+      "town": "Hagarville, AR",
+      "town_mi": 9.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Spring Lake Campground",
+      "type": "paid_camp",
+      "town": "Belleville, AR",
+      "town_mi": 4.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Horsehead Lake Recreation Area",
+      "type": "paid_camp",
+      "town": "Coal Hill, AR",
+      "town_mi": 8.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Shady Lake Campground",
+      "type": "paid_camp",
+      "town": "Board Camp, AR",
+      "town_mi": 12,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Charlton Campground",
+      "type": "paid_camp",
+      "town": "Crystal Springs, AR",
+      "town_mi": 2.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Shores Lake Campground",
+      "type": "paid_camp",
+      "town": "Mountainburg, AR",
+      "town_mi": 11.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Sorghum Hollow",
+      "type": "paid_camp",
+      "town": "New Blaine, AR",
+      "town_mi": 3.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "CRANFIELD PARK",
+      "type": "paid_camp",
+      "town": "Gamaliel, AR",
+      "town_mi": 5.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "CRICKET CREEK",
+      "type": "paid_camp",
+      "town": "Blue Eye, MO",
+      "town_mi": 4.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "HENDERSON PARK",
+      "type": "paid_camp",
+      "town": "Henderson, AR",
+      "town_mi": 0.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Horseshoe Bend (Beaver Lake)",
+      "type": "paid_camp",
+      "town": "Prairie Creek, AR",
+      "town_mi": 3.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "JEFFERSON RIDGE",
+      "type": "paid_camp",
+      "town": "Dierks, AR",
+      "town_mi": 6.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "LEAD HILL",
+      "type": "paid_camp",
+      "town": "Diamond City, AR",
+      "town_mi": 1.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "LOST BRIDGE NORTH",
+      "type": "paid_camp",
+      "town": "Lost Bridge Village, AR",
+      "town_mi": 1.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "OUTLET AREA",
+      "type": "paid_camp",
+      "town": "Blue Mountain, AR",
+      "town_mi": 4.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "PENDLETON BEND",
+      "type": "paid_camp",
+      "town": "Watson, AR",
+      "town_mi": 8.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "PINEY BAY",
+      "type": "paid_camp",
+      "town": "Knoxville, AR",
+      "town_mi": 3.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "RISING STAR",
+      "type": "paid_camp",
+      "town": "Grady, AR",
+      "town_mi": 7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "SHOAL BAY",
+      "type": "paid_camp",
+      "town": "New Blaine, AR",
+      "town_mi": 1.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "TUCKER HOLLOW PARK",
+      "type": "paid_camp",
+      "town": "Diamond City, AR",
+      "town_mi": 5.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "WILBUR D. MILLS",
+      "type": "paid_camp",
+      "town": "Watson, AR",
+      "town_mi": 6.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "DAM SITE RIVER (BEAVER LAKE)",
+      "type": "paid_camp",
+      "town": "Lost Bridge Village, AR",
+      "town_mi": 4.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "LOST BRIDGE SOUTH",
+      "type": "paid_camp",
+      "town": "Lost Bridge Village, AR",
+      "town_mi": 0.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "WAR EAGLE CAMPGROUND",
+      "type": "paid_camp",
+      "town": "Springdale, AR",
+      "town_mi": 8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "ROCKY BRANCH CAMPGROUND",
+      "type": "paid_camp",
+      "town": "Lost Bridge Village, AR",
+      "town_mi": 4,
       "badge": "agency",
       "policy": null,
       "osm": false
@@ -3182,7 +3560,7 @@
       "osm": true
     },
     {
-      "name": "Michelle’s Laundry and Dry Cleaning",
+      "name": "Michelle\u2019s Laundry and Dry Cleaning",
       "type": "laundromat",
       "city": "Arkoma",
       "verified": false,
@@ -3861,7 +4239,7 @@
       "osm": true
     },
     {
-      "name": "Helen’s Amphitheater",
+      "name": "Helen\u2019s Amphitheater",
       "type": "arts_culture",
       "city": "Bentonville",
       "verified": false,
@@ -4701,7 +5079,7 @@
       "osm": true
     },
     {
-      "name": "Action at Whitney’s Lane",
+      "name": "Action at Whitney\u2019s Lane",
       "type": "historic_site",
       "city": "Searcy",
       "verified": false,
@@ -4841,7 +5219,7 @@
       "osm": true
     },
     {
-      "name": "Devil’s Backbone Road Cut—Geology",
+      "name": "Devil\u2019s Backbone Road Cut\u2014Geology",
       "type": "historic_site",
       "city": "Marshall",
       "verified": false,

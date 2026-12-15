@@ -1,6 +1,6 @@
 {
   "state": "VT",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-12-15",
   "sample": false,
   "spots": [
     {
@@ -17,7 +17,7 @@
       "type": "paid_camp",
       "town": "Weston, VT",
       "town_mi": 4.4,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -49,7 +49,7 @@
       "osm": true
     },
     {
-      "name": "Campbell’s Bay Campground",
+      "name": "Campbell\u2019s Bay Campground",
       "type": "rv_park",
       "town": "Highgate Springs, VT",
       "town_mi": 3.3,
@@ -380,6 +380,60 @@
       "badge": "listed_business",
       "policy": null,
       "osm": true
+    },
+    {
+      "name": "Bingo Brook Campground",
+      "type": "free_camp",
+      "town": "Rochester, VT",
+      "town_mi": 5.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Silver Lake Campground",
+      "type": "paid_camp",
+      "town": "East Middlebury, VT",
+      "town_mi": 6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Stratton View Shelter & Tent Area",
+      "type": "free_camp",
+      "town": "Stratton Mountain, VT",
+      "town_mi": 3.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Skyline Lodge & Tent Area",
+      "type": "paid_camp",
+      "town": "South Lincoln, VT",
+      "town_mi": 5.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Stratton Pond Recreation Area",
+      "type": "paid_camp",
+      "town": "Stratton Mountain, VT",
+      "town_mi": 3.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Griffith Lake Tent Area",
+      "type": "free_camp",
+      "town": "Danby, VT",
+      "town_mi": 3.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
     }
   ],
   "activities": [
@@ -804,7 +858,7 @@
       "osm": true
     },
     {
-      "name": "Strömkarlen (River Troll)",
+      "name": "Str\u00f6mkarlen (River Troll)",
       "type": "arts_culture",
       "city": "Shelburne",
       "verified": false,
@@ -1777,7 +1831,7 @@
       "osm": true
     },
     {
-      "name": "D₂D",
+      "name": "D\u2082D",
       "type": "arts_culture",
       "city": "Hanover",
       "verified": false,
@@ -2036,7 +2090,7 @@
       "osm": true
     },
     {
-      "name": "Veteran’s Memorial",
+      "name": "Veteran\u2019s Memorial",
       "type": "historic_site",
       "city": "Swanton",
       "verified": false,

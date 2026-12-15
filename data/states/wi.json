@@ -1,8 +1,17 @@
 {
   "state": "WI",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-12-15",
   "sample": false,
   "spots": [
+    {
+      "name": "Namekagon District",
+      "type": "unknown",
+      "town": "Trego, WI",
+      "town_mi": 0.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
     {
       "name": "VFW Campground",
       "type": "paid_camp",
@@ -841,7 +850,7 @@
       "osm": true
     },
     {
-      "name": "Devil’s Lake State Park Campgrounds",
+      "name": "Devil\u2019s Lake State Park Campgrounds",
       "type": "paid_camp",
       "town": "Baraboo, WI",
       "town_mi": 2.7,
@@ -2443,6 +2452,15 @@
       "osm": false
     },
     {
+      "name": "Middle St. Croix",
+      "type": "unknown",
+      "town": "Grantsburg, WI",
+      "town_mi": 5.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
       "name": "Northland Camping and RV Park",
       "type": "paid_camp",
       "town": "Superior, WI",
@@ -2461,7 +2479,7 @@
       "osm": true
     },
     {
-      "name": "Annie’s Campground",
+      "name": "Annie\u2019s Campground",
       "type": "rv_park",
       "town": "Tilleda, WI",
       "town_mi": 2.2,
@@ -2828,6 +2846,15 @@
       "badge": "listed_business",
       "policy": null,
       "osm": true
+    },
+    {
+      "name": "Sailor Lake",
+      "type": "paid_camp",
+      "town": "Park Falls, WI",
+      "town_mi": 10.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
     }
   ],
   "activities": [
@@ -4596,7 +4623,7 @@
       "osm": true
     },
     {
-      "name": "Both / And — Tolerance / Innovation",
+      "name": "Both / And \u2014 Tolerance / Innovation",
       "type": "arts_culture",
       "city": "Madison",
       "verified": false,
@@ -5716,7 +5743,7 @@
       "osm": true
     },
     {
-      "name": "William Grossman & Co. Coﬀee and Tea Mill",
+      "name": "William Grossman & Co. Co\ufb00ee and Tea Mill",
       "type": "historic_site",
       "city": "Milwaukee",
       "verified": false,
@@ -6451,7 +6478,7 @@
       "osm": true
     },
     {
-      "name": "Marshall Building;Hoﬀmann & Sons Co. Grocers",
+      "name": "Marshall Building;Ho\ufb00mann & Sons Co. Grocers",
       "type": "historic_site",
       "city": "Milwaukee",
       "verified": false,
@@ -7396,7 +7423,7 @@
       "osm": true
     },
     {
-      "name": "Life’s Garden",
+      "name": "Life\u2019s Garden",
       "type": "arts_culture",
       "city": "Milwaukee",
       "verified": false,
@@ -7445,7 +7472,7 @@
       "osm": true
     },
     {
-      "name": "America’s Black Holocaust Museum",
+      "name": "America\u2019s Black Holocaust Museum",
       "type": "museum",
       "city": "Milwaukee",
       "verified": false,
@@ -7585,7 +7612,7 @@
       "osm": true
     },
     {
-      "name": "Wisconsin Soldiers’ Home",
+      "name": "Wisconsin Soldiers\u2019 Home",
       "type": "historic_site",
       "city": "Milwaukee",
       "verified": false,
@@ -7956,7 +7983,7 @@
       "osm": true
     },
     {
-      "name": "Hoﬀmann & Sons Co. Grocers",
+      "name": "Ho\ufb00mann & Sons Co. Grocers",
       "type": "historic_site",
       "city": "Milwaukee",
       "verified": false,
@@ -7991,7 +8018,7 @@
       "osm": true
     },
     {
-      "name": "WaterMark Ñ",
+      "name": "WaterMark \u00d1",
       "type": "arts_culture",
       "city": "West Milwaukee",
       "verified": false,
@@ -8397,7 +8424,7 @@
       "osm": true
     },
     {
-      "name": "University of Wisconsin–Milwaukee Libraries",
+      "name": "University of Wisconsin\u2013Milwaukee Libraries",
       "type": "library",
       "city": "Shorewood",
       "verified": false,
@@ -10182,7 +10209,7 @@
       "osm": true
     },
     {
-      "name": "\"The Answer to the Area…A) Persons B) Places C) Things D) All of the Above E) None of the Above\"",
+      "name": "\"The Answer to the Area\u2026A) Persons B) Places C) Things D) All of the Above E) None of the Above\"",
       "type": "arts_culture",
       "city": "Milwaukee",
       "verified": false,
@@ -11036,7 +11063,7 @@
       "osm": true
     },
     {
-      "name": "Ma Mère",
+      "name": "Ma M\u00e8re",
       "type": "arts_culture",
       "city": "Kenosha",
       "verified": false,
@@ -12254,7 +12281,7 @@
       "osm": true
     },
     {
-      "name": "Children’s Museum of Eau Claire",
+      "name": "Children\u2019s Museum of Eau Claire",
       "type": "museum",
       "city": "Eau Claire",
       "verified": false,
@@ -12366,7 +12393,7 @@
       "osm": true
     },
     {
-      "name": "Beasties™ Safari",
+      "name": "Beasties\u2122 Safari",
       "type": "arts_culture",
       "city": "Brookfield",
       "verified": false,
@@ -12702,7 +12729,7 @@
       "osm": true
     },
     {
-      "name": "Saint Juan Diego and Bishop Juan de Zumárraga",
+      "name": "Saint Juan Diego and Bishop Juan de Zum\u00e1rraga",
       "type": "arts_culture",
       "city": "Shelby",
       "verified": false,

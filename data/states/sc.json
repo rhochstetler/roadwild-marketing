@@ -1,6 +1,6 @@
 {
   "state": "SC",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-12-15",
   "sample": false,
   "spots": [
     {
@@ -737,6 +737,69 @@
       "type": "paid_camp",
       "town": "Clarks Hill, SC",
       "town_mi": 2.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Honey Hill Campground",
+      "type": "free_camp",
+      "town": "McClellanville, SC",
+      "town_mi": 8.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Long Bottom Ford Campground",
+      "type": "free_camp",
+      "town": "Longcreek, SC",
+      "town_mi": 8.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Grapevine Campground",
+      "type": "free_camp",
+      "town": "Longcreek, SC",
+      "town_mi": 5.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Sedalia Campground",
+      "type": "paid_camp",
+      "town": "Cross Anchor, SC",
+      "town_mi": 6.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Woods Ferry Campground",
+      "type": "paid_camp",
+      "town": "Lockhart, SC",
+      "town_mi": 6.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Collins Creek Campground",
+      "type": "paid_camp",
+      "town": "Whitmire, SC",
+      "town_mi": 5.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Rocky Branch Campground",
+      "type": "free_camp",
+      "town": "Jenkinsville, SC",
+      "town_mi": 8.9,
       "badge": "agency",
       "policy": null,
       "osm": false
@@ -2319,7 +2382,7 @@
       "osm": true
     },
     {
-      "name": "Sherman’s Artillery",
+      "name": "Sherman\u2019s Artillery",
       "type": "historic_site",
       "city": "Columbia",
       "verified": false,
@@ -4496,7 +4559,7 @@
       "osm": true
     },
     {
-      "name": "Old St. Michael’s Rectory",
+      "name": "Old St. Michael\u2019s Rectory",
       "type": "historic_site",
       "city": "Charleston",
       "verified": false,
@@ -4517,7 +4580,7 @@
       "osm": true
     },
     {
-      "name": "Reclaiming Charleston’s History",
+      "name": "Reclaiming Charleston\u2019s History",
       "type": "historic_site",
       "city": "Charleston",
       "verified": false,
@@ -4566,7 +4629,7 @@
       "osm": true
     },
     {
-      "name": "St. Andrew’s Parish Church",
+      "name": "St. Andrew\u2019s Parish Church",
       "type": "historic_site",
       "city": "North Charleston",
       "verified": false,
@@ -4664,7 +4727,7 @@
       "osm": true
     },
     {
-      "name": "Blake-Grimké House",
+      "name": "Blake-Grimk\u00e9 House",
       "type": "historic_site",
       "city": "Charleston",
       "verified": false,
@@ -4776,7 +4839,7 @@
       "osm": true
     },
     {
-      "name": "The Benjamin DuPré House",
+      "name": "The Benjamin DuPr\u00e9 House",
       "type": "historic_site",
       "city": "Charleston",
       "verified": false,
@@ -5665,7 +5728,7 @@
       "osm": true
     },
     {
-      "name": "Charleston’s Horn Work",
+      "name": "Charleston\u2019s Horn Work",
       "type": "historic_site",
       "city": "Charleston",
       "verified": false,
@@ -5791,7 +5854,7 @@
       "osm": true
     },
     {
-      "name": "Henry’s on the Market Marker",
+      "name": "Henry\u2019s on the Market Marker",
       "type": "historic_site",
       "city": "Charleston",
       "verified": false,
@@ -5875,7 +5938,7 @@
       "osm": true
     },
     {
-      "name": "Weston-Grimké Homesite Marker",
+      "name": "Weston-Grimk\u00e9 Homesite Marker",
       "type": "historic_site",
       "city": "Charleston",
       "verified": false,
@@ -5931,7 +5994,7 @@
       "osm": true
     },
     {
-      "name": "One North Adger’s Wharf",
+      "name": "One North Adger\u2019s Wharf",
       "type": "historic_site",
       "city": "Charleston",
       "verified": false,
@@ -7065,7 +7128,7 @@
       "osm": true
     },
     {
-      "name": "“Thunderbolt”",
+      "name": "\u201cThunderbolt\u201d",
       "type": "historic_site",
       "city": "Charleston",
       "verified": false,
@@ -7149,14 +7212,14 @@
       "osm": true
     },
     {
-      "name": "Louis G. Gregory Bahá'í Museum",
+      "name": "Louis G. Gregory Bah\u00e1'\u00ed Museum",
       "type": "museum",
       "city": "Charleston",
       "verified": false,
       "osm": true
     },
     {
-      "name": "The Societé Française",
+      "name": "The Societ\u00e9 Fran\u00e7aise",
       "type": "historic_site",
       "city": "Charleston",
       "verified": false,
@@ -7863,7 +7926,7 @@
       "osm": true
     },
     {
-      "name": "Ruke’s Fruits & Vegetables",
+      "name": "Ruke\u2019s Fruits & Vegetables",
       "type": "farmers_market",
       "city": "Mount Pleasant",
       "verified": false,
@@ -9200,7 +9263,7 @@
       "osm": true
     },
     {
-      "name": "Vélocité",
+      "name": "V\u00e9locit\u00e9",
       "type": "arts_culture",
       "city": "Greenville",
       "verified": false,

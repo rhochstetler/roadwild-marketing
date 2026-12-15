@@ -1,6 +1,6 @@
 {
   "state": "GA",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-12-15",
   "sample": false,
   "spots": [
     {
@@ -247,7 +247,7 @@
       "osm": true
     },
     {
-      "name": "Sarah’s creek $",
+      "name": "Sarah\u2019s creek $",
       "type": "unknown",
       "town": "Sky Valley, GA",
       "town_mi": 5.7,
@@ -1399,13 +1399,76 @@
       "osm": false
     },
     {
-      "name": "Rest Area — 19",
+      "name": "Rest Area \u2014 19",
       "type": "rest_stop",
       "town": "Macon-Bibb County, GA",
       "town_mi": 5.3,
       "badge": "policy",
       "policy": "allowed",
       "osm": true
+    },
+    {
+      "name": "Andrew's Cove Campground",
+      "type": "paid_camp",
+      "town": "Helen, GA",
+      "town_mi": 4.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Wildcat Campground #2",
+      "type": "paid_camp",
+      "town": "Helen, GA",
+      "town_mi": 10.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Oconee River Rec. Area",
+      "type": "paid_camp",
+      "town": "Maxeys, GA",
+      "town_mi": 7.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Lake Chatuge Campground",
+      "type": "free_camp",
+      "town": "Hiawassee, GA",
+      "town_mi": 2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Pocket Recreational Area",
+      "type": "paid_camp",
+      "town": "Resaca, GA",
+      "town_mi": 7.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Lake Russell Recreation Area",
+      "type": "paid_camp",
+      "town": "Mount Airy, GA",
+      "town_mi": 2.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Westfork Campground",
+      "type": "paid_camp",
+      "town": "Highlands, NC",
+      "town_mi": 7.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
     }
   ],
   "activities": [
@@ -2866,7 +2929,7 @@
       "osm": true
     },
     {
-      "name": "Persélidas Monumental",
+      "name": "Pers\u00e9lidas Monumental",
       "type": "arts_culture",
       "city": "Brookhaven",
       "verified": false,
@@ -3265,7 +3328,7 @@
       "osm": true
     },
     {
-      "name": "Madame C.J. Walker’s Beauty Shoppe and WERDStudio Museum",
+      "name": "Madame C.J. Walker\u2019s Beauty Shoppe and WERDStudio Museum",
       "type": "museum",
       "city": "Atlanta",
       "verified": false,
@@ -4231,7 +4294,7 @@
       "osm": true
     },
     {
-      "name": "Rhodes Hall - Le Rêve",
+      "name": "Rhodes Hall - Le R\u00eave",
       "type": "historic_site",
       "city": "Atlanta",
       "verified": false,
@@ -5967,7 +6030,7 @@
       "osm": true
     },
     {
-      "name": "Johnston–Felton–Hay House",
+      "name": "Johnston\u2013Felton\u2013Hay House",
       "type": "museum",
       "city": "Macon",
       "verified": false,
@@ -6212,7 +6275,7 @@
       "osm": true
     },
     {
-      "name": "Sorrel–Weed House",
+      "name": "Sorrel\u2013Weed House",
       "type": "museum",
       "city": "Savannah",
       "verified": false,
@@ -6597,7 +6660,7 @@
       "osm": true
     },
     {
-      "name": "Flannery O’Connor Home Museum",
+      "name": "Flannery O\u2019Connor Home Museum",
       "type": "museum",
       "city": "Savannah",
       "verified": false,
@@ -8858,7 +8921,7 @@
       "osm": true
     },
     {
-      "name": "Evan’s Farmers Market",
+      "name": "Evan\u2019s Farmers Market",
       "type": "farmers_market",
       "city": "Evans",
       "verified": false,
@@ -8949,7 +9012,7 @@
       "osm": true
     },
     {
-      "name": "Lowndes County Sherriff’s Office Memorial",
+      "name": "Lowndes County Sherriff\u2019s Office Memorial",
       "type": "historic_site",
       "city": "Valdosta",
       "verified": false,
@@ -9299,7 +9362,7 @@
       "osm": true
     },
     {
-      "name": "Long’s Produce",
+      "name": "Long\u2019s Produce",
       "type": "farmers_market",
       "city": "Blairsville",
       "verified": false,

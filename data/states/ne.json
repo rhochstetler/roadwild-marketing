@@ -1,6 +1,6 @@
 {
   "state": "NE",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-12-15",
   "sample": false,
   "spots": [
     {
@@ -263,6 +263,96 @@
       "badge": "listed_business",
       "policy": null,
       "osm": true
+    },
+    {
+      "name": "Red Cloud Campground",
+      "type": "paid_camp",
+      "town": "Chadron, NE",
+      "town_mi": 9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Whitetail Campground",
+      "type": "paid_camp",
+      "town": "Halsey, NE",
+      "town_mi": 7.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Bessey Recreation Complex",
+      "type": "paid_camp",
+      "town": "Halsey, NE",
+      "town_mi": 1.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Natick Horse Camp",
+      "type": "paid_camp",
+      "town": "Halsey, NE",
+      "town_mi": 7.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Toadstool Geological Park & Campground",
+      "type": "paid_camp",
+      "town": "Ardmore, SD",
+      "town_mi": 11.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Pawnee Dam-Site 14 Campground",
+      "type": "unknown",
+      "town": "Emerald, NE",
+      "town_mi": 2.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Cunningham Lake Dam Site 11 Campground",
+      "type": "unknown",
+      "town": "Omaha, NE",
+      "town_mi": 6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Bow Creek Primitive Camping",
+      "type": "unknown",
+      "town": "Wynot, NE",
+      "town_mi": 2.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Green Island Primitive Camping",
+      "type": "unknown",
+      "town": "Yankton, SD",
+      "town_mi": 1.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Goat Island Primitive Camping",
+      "type": "unknown",
+      "town": "Meckling, SD",
+      "town_mi": 5.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
     }
   ],
   "activities": [
@@ -1702,7 +1792,7 @@
       "osm": true
     },
     {
-      "name": "Veteranʻs Memorial",
+      "name": "Veteran\u02bbs Memorial",
       "type": "historic_site",
       "city": "Omaha",
       "verified": false,
@@ -2276,7 +2366,7 @@
       "osm": true
     },
     {
-      "name": "Buffalo Bill at the Trans-Mississippi & Internat’l Exposition & Indian Congress of 1898",
+      "name": "Buffalo Bill at the Trans-Mississippi & Internat\u2019l Exposition & Indian Congress of 1898",
       "type": "historic_site",
       "city": "Omaha",
       "verified": false,

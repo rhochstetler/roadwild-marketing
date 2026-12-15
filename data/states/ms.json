@@ -1,8 +1,35 @@
 {
   "state": "MS",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-12-15",
   "sample": false,
   "spots": [
+    {
+      "name": "Jeff Busby Campground, Milepost 193.1",
+      "type": "unknown",
+      "town": "Eupora, MS",
+      "town_mi": 8.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Rocky Springs Campground, Milepost 54.8",
+      "type": "unknown",
+      "town": "Hermanville, MS",
+      "town_mi": 9.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Davis Bayou Campground",
+      "type": "unknown",
+      "town": "Ocean Springs, MS",
+      "town_mi": 0.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
     {
       "name": "Sam's Town RV Park",
       "type": "rv_park",
@@ -458,6 +485,105 @@
       "type": "paid_camp",
       "town": "Cary, MS",
       "town_mi": 8.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Cypress Creek Landing Campground",
+      "type": "paid_camp",
+      "town": "Bond, MS",
+      "town_mi": 10.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Shockaloe Trail Bc 1",
+      "type": "paid_camp",
+      "town": "Forest, MS",
+      "town_mi": 5.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Shockaloe Trail Bc 2",
+      "type": "paid_camp",
+      "town": "Forest, MS",
+      "town_mi": 5.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Big Foot Horse Camp",
+      "type": "free_camp",
+      "town": "Saucier, MS",
+      "town_mi": 7.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Big Biloxi Recreation Area",
+      "type": "paid_camp",
+      "town": "Saucier, MS",
+      "town_mi": 3.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Long Leaf Horse Camp",
+      "type": "paid_camp",
+      "town": "Ovett, MS",
+      "town_mi": 5.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Puskus Lake Recreation Area",
+      "type": "paid_camp",
+      "town": "Bethlehem, MS",
+      "town_mi": 9.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Davis Lake Recreation Area",
+      "type": "paid_camp",
+      "town": "New Houlka, MS",
+      "town_mi": 4.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Turkey Fork Recreation Area",
+      "type": "paid_camp",
+      "town": "Richton, MS",
+      "town_mi": 14.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Marathon Lake Campground",
+      "type": "paid_camp",
+      "town": "Montrose, MS",
+      "town_mi": 8.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Clear Springs Recreation Area",
+      "type": "paid_camp",
+      "town": "Meadville, MS",
+      "town_mi": 6.2,
       "badge": "agency",
       "policy": null,
       "osm": false

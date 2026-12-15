@@ -1,6 +1,6 @@
 {
   "state": "KY",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-12-15",
   "sample": false,
   "spots": [
     {
@@ -38,6 +38,15 @@
       "badge": "agency",
       "policy": null,
       "osm": true
+    },
+    {
+      "name": "White Sulphur Horse Camp",
+      "type": "unknown",
+      "town": "Salt Lick, KY",
+      "town_mi": 3.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
     },
     {
       "name": "Gays Creek Campground",
@@ -665,6 +674,285 @@
       "type": "unknown",
       "town": "Stearns, KY",
       "town_mi": 2.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Smith Bay Campground",
+      "type": "paid_camp",
+      "town": "Grand Rivers, KY",
+      "town_mi": 8.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Table Rock Camping Area",
+      "type": "free_camp",
+      "town": "Stearns, KY",
+      "town_mi": 6.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Indian Creek Camping Area",
+      "type": "paid_camp",
+      "town": "Frenchburg, KY",
+      "town_mi": 7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Archaic Trailhead Parking Area",
+      "type": "free_camp",
+      "town": "Campton, KY",
+      "town_mi": 7.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Taylor Bay Campground",
+      "type": "paid_camp",
+      "town": "Cadiz, KY",
+      "town_mi": 11.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Jones Creek Campground",
+      "type": "free_camp",
+      "town": "Dexter, KY",
+      "town_mi": 14.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Trace Branch Camping Area",
+      "type": "free_camp",
+      "town": "Stearns, KY",
+      "town_mi": 6.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Sugar Bay Campground",
+      "type": "paid_camp",
+      "town": "Hardin, KY",
+      "town_mi": 11.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Koomer Ridge Recreation Area",
+      "type": "paid_camp",
+      "town": "Campton, KY",
+      "town_mi": 5.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Paragon Dispersed Camping Area",
+      "type": "free_camp",
+      "town": "Lakeview Heights, KY",
+      "town_mi": 9.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Twin Lakes Campground",
+      "type": "paid_camp",
+      "town": "Grand Rivers, KY",
+      "town_mi": 3.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Little Lick Campground",
+      "type": "free_camp",
+      "town": "Ferguson, KY",
+      "town_mi": 13,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Redd Hollow Campground",
+      "type": "paid_camp",
+      "town": "Dexter, KY",
+      "town_mi": 12.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Birmingham Ferry Campground",
+      "type": "paid_camp",
+      "town": "Grand Rivers, KY",
+      "town_mi": 6.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Holly Bay Recreation Area",
+      "type": "paid_camp",
+      "town": "North Corbin, KY",
+      "town_mi": 9.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Bacon Creek Primitive Horse Camp",
+      "type": "paid_camp",
+      "town": "Cadiz, KY",
+      "town_mi": 11.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Sandstone Parking Area",
+      "type": "free_camp",
+      "town": "Campton, KY",
+      "town_mi": 8.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Fort Ancient Parking Area",
+      "type": "free_camp",
+      "town": "Campton, KY",
+      "town_mi": 8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Pioneer Trailhead",
+      "type": "free_camp",
+      "town": "Campton, KY",
+      "town_mi": 9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Woodland Parking Area",
+      "type": "free_camp",
+      "town": "Campton, KY",
+      "town_mi": 8.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Cave Run Dam Tailwater",
+      "type": "paid_camp",
+      "town": "Farmers, KY",
+      "town_mi": 1.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "CADIZ",
+      "type": "paid_camp",
+      "town": "Cadiz, KY",
+      "town_mi": 1.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "BUCKHORN CAMPGROUND",
+      "type": "paid_camp",
+      "town": "Buckhorn, KY",
+      "town_mi": 0.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "FISHING CREEK CAMPGROUND",
+      "type": "paid_camp",
+      "town": "Somerset, KY",
+      "town_mi": 4.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "KENDALL CAMPGROUND",
+      "type": "paid_camp",
+      "town": "Jamestown, KY",
+      "town_mi": 9.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "OLD KUTTAWA",
+      "type": "paid_camp",
+      "town": "Kuttawa, KY",
+      "town_mi": 0.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "LAUREL BRANCH",
+      "type": "paid_camp",
+      "town": "Hardinsburg, KY",
+      "town_mi": 11.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "CAVE CREEK",
+      "type": "paid_camp",
+      "town": "Caneyville, KY",
+      "town_mi": 10.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "THE NARROWS",
+      "type": "paid_camp",
+      "town": "Glasgow, KY",
+      "town_mi": 10.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "TAILWATER",
+      "type": "paid_camp",
+      "town": "Scottsville, KY",
+      "town_mi": 10.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "FALL CREEK CAMPGROUND",
+      "type": "paid_camp",
+      "town": "Monticello, KY",
+      "town_mi": 6.6,
       "badge": "agency",
       "policy": null,
       "osm": false
@@ -1456,7 +1744,7 @@
       "osm": true
     },
     {
-      "name": "Man o’ War Memorial",
+      "name": "Man o\u2019 War Memorial",
       "type": "arts_culture",
       "city": "Lexington",
       "verified": false,
@@ -2471,14 +2759,14 @@
       "osm": true
     },
     {
-      "name": "Muhammad Ali’s grave",
+      "name": "Muhammad Ali\u2019s grave",
       "type": "historic_site",
       "city": "Seneca Gardens",
       "verified": false,
       "osm": true
     },
     {
-      "name": "Col. Harland Sander’s grave",
+      "name": "Col. Harland Sander\u2019s grave",
       "type": "historic_site",
       "city": "Seneca Gardens",
       "verified": false,
@@ -3381,7 +3669,7 @@
       "osm": true
     },
     {
-      "name": "Veteran’s Monument",
+      "name": "Veteran\u2019s Monument",
       "type": "historic_site",
       "city": "Covington",
       "verified": false,
@@ -3626,7 +3914,7 @@
       "osm": true
     },
     {
-      "name": "Ruth’s Coin Laundry",
+      "name": "Ruth\u2019s Coin Laundry",
       "type": "laundromat",
       "city": "Elsmere",
       "verified": false,

@@ -1,6 +1,6 @@
 {
   "state": "IN",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-12-15",
   "sample": false,
   "spots": [
     {
@@ -310,6 +310,15 @@
       "osm": false
     },
     {
+      "name": "Central Avenue Walk-in Sites",
+      "type": "unknown",
+      "town": "Town of Pines, IN",
+      "town_mi": 0.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
       "name": "Trading Post Outfitters",
       "type": "paid_camp",
       "town": "Mongo, IN",
@@ -409,7 +418,7 @@
       "osm": true
     },
     {
-      "name": "Yogi Bear’s Jellystone Park Camp Resort",
+      "name": "Yogi Bear\u2019s Jellystone Park Camp Resort",
       "type": "rv_park",
       "town": "Portage, IN",
       "town_mi": 1.5,
@@ -704,6 +713,87 @@
       "badge": "listed_business",
       "policy": null,
       "osm": true
+    },
+    {
+      "name": "Celina Northface Loop",
+      "type": "paid_camp",
+      "town": "Leopold, IN",
+      "town_mi": 6.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Hardin Ridge Pine Loop",
+      "type": "paid_camp",
+      "town": "Smithville-Sanders, IN",
+      "town_mi": 4.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Hardin Ridge White Oak Loop",
+      "type": "paid_camp",
+      "town": "Smithville-Sanders, IN",
+      "town_mi": 4.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Indian-Celina Lakes Recreation Area",
+      "type": "paid_camp",
+      "town": "Leopold, IN",
+      "town_mi": 6.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Celina Southslope Loop",
+      "type": "paid_camp",
+      "town": "Leopold, IN",
+      "town_mi": 6.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Tipsaw Jackpine Loop",
+      "type": "paid_camp",
+      "town": "Leopold, IN",
+      "town_mi": 3.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Tipsaw Catbrier Loop",
+      "type": "paid_camp",
+      "town": "Leopold, IN",
+      "town_mi": 3.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Tipsaw Dogwood Loop",
+      "type": "paid_camp",
+      "town": "Leopold, IN",
+      "town_mi": 3.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Tipsaw Lake Recreation Area",
+      "type": "paid_camp",
+      "town": "Leopold, IN",
+      "town_mi": 3.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
     }
   ],
   "activities": [
@@ -2024,7 +2114,7 @@
       "osm": true
     },
     {
-      "name": "La Hermana del Hombre Bóveda",
+      "name": "La Hermana del Hombre B\u00f3veda",
       "type": "arts_culture",
       "city": "Wynnedale",
       "verified": false,
@@ -2094,7 +2184,7 @@
       "osm": true
     },
     {
-      "name": "Care/Don’t Care",
+      "name": "Care/Don\u2019t Care",
       "type": "arts_culture",
       "city": "Indianapolis",
       "verified": false,
@@ -5573,7 +5663,7 @@
       "osm": true
     },
     {
-      "name": "Tadeusz Kościuszko",
+      "name": "Tadeusz Ko\u015bciuszko",
       "type": "arts_culture",
       "city": "East Chicago",
       "verified": false,
@@ -6462,7 +6552,7 @@
       "osm": true
     },
     {
-      "name": "Jackson–Monroe Terraces Historic District",
+      "name": "Jackson\u2013Monroe Terraces Historic District",
       "type": "historic_downtown",
       "city": "Gary",
       "verified": false,

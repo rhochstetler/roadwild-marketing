@@ -1,6 +1,6 @@
 {
   "state": "IL",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-12-15",
   "sample": false,
   "spots": [
     {
@@ -107,15 +107,6 @@
       "type": "paid_camp",
       "town": "Ava, IL",
       "town_mi": 4,
-      "badge": "listed_business",
-      "policy": null,
-      "osm": true
-    },
-    {
-      "name": "Pharaoh Campground",
-      "type": "paid_camp",
-      "town": "Equality, IL",
-      "town_mi": 9.5,
       "badge": "listed_business",
       "policy": null,
       "osm": true
@@ -1082,6 +1073,24 @@
       "badge": "agency",
       "policy": null,
       "osm": false
+    },
+    {
+      "name": "Lake of Egypt - Buck Ridge Campground",
+      "type": "free_camp",
+      "town": "Creal Springs, IL",
+      "town_mi": 3.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Pharoah Campground -Garden Of The Gods",
+      "type": "paid_camp",
+      "town": "Equality, IL",
+      "town_mi": 9.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
     }
   ],
   "activities": [
@@ -1576,7 +1585,7 @@
       "osm": true
     },
     {
-      "name": "Alchemy—Birds and Stone",
+      "name": "Alchemy\u2014Birds and Stone",
       "type": "arts_culture",
       "city": "Chicago",
       "verified": false,
@@ -1989,7 +1998,7 @@
       "osm": true
     },
     {
-      "name": "Dr. Jose Rizal (1861–1896)",
+      "name": "Dr. Jose Rizal (1861\u20131896)",
       "type": "historic_site",
       "city": "Chicago",
       "verified": false,
@@ -2185,7 +2194,7 @@
       "osm": true
     },
     {
-      "name": "Cruz Blanca Brewery & Taquería",
+      "name": "Cruz Blanca Brewery & Taquer\u00eda",
       "type": "brewery_distillery",
       "city": "Chicago",
       "verified": false,
@@ -2374,7 +2383,7 @@
       "osm": true
     },
     {
-      "name": "Gráinne",
+      "name": "Gr\u00e1inne",
       "type": "arts_culture",
       "city": "Chicago",
       "verified": false,
@@ -2843,7 +2852,7 @@
       "osm": true
     },
     {
-      "name": "Doctor José Rizal Monument",
+      "name": "Doctor Jos\u00e9 Rizal Monument",
       "type": "arts_culture",
       "city": "Chicago",
       "verified": false,
@@ -2864,7 +2873,7 @@
       "osm": true
     },
     {
-      "name": "Benito Juárez",
+      "name": "Benito Ju\u00e1rez",
       "type": "arts_culture",
       "city": "Chicago",
       "verified": false,
@@ -3396,7 +3405,7 @@
       "osm": true
     },
     {
-      "name": "‘Self-Portrait’",
+      "name": "\u2018Self-Portrait\u2019",
       "type": "arts_culture",
       "city": "Chicago",
       "verified": false,
@@ -3648,7 +3657,7 @@
       "osm": true
     },
     {
-      "name": "Adé H",
+      "name": "Ad\u00e9 H",
       "type": "historic_site",
       "city": "Chicago",
       "verified": false,
@@ -4117,7 +4126,7 @@
       "osm": true
     },
     {
-      "name": "José María Pino Suárez",
+      "name": "Jos\u00e9 Mar\u00eda Pino Su\u00e1rez",
       "type": "arts_culture",
       "city": "Chicago",
       "verified": false,
@@ -4131,14 +4140,14 @@
       "osm": true
     },
     {
-      "name": "Aquiles Serdán",
+      "name": "Aquiles Serd\u00e1n",
       "type": "arts_culture",
       "city": "Chicago",
       "verified": false,
       "osm": true
     },
     {
-      "name": "Cuauhtémoc",
+      "name": "Cuauht\u00e9moc",
       "type": "arts_culture",
       "city": "Chicago",
       "verified": false,
@@ -4152,7 +4161,7 @@
       "osm": true
     },
     {
-      "name": "José María Morelos y Pavón",
+      "name": "Jos\u00e9 Mar\u00eda Morelos y Pav\u00f3n",
       "type": "arts_culture",
       "city": "Chicago",
       "verified": false,
@@ -4166,7 +4175,7 @@
       "osm": true
     },
     {
-      "name": "Josefa Ortiz de Domínguez",
+      "name": "Josefa Ortiz de Dom\u00ednguez",
       "type": "arts_culture",
       "city": "Chicago",
       "verified": false,
@@ -4187,7 +4196,7 @@
       "osm": true
     },
     {
-      "name": "Julián Carrillo",
+      "name": "Juli\u00e1n Carrillo",
       "type": "arts_culture",
       "city": "Chicago",
       "verified": false,
@@ -4348,7 +4357,7 @@
       "osm": true
     },
     {
-      "name": "Álvaro Obregón",
+      "name": "\u00c1lvaro Obreg\u00f3n",
       "type": "arts_culture",
       "city": "Chicago",
       "verified": false,
@@ -5475,7 +5484,7 @@
       "osm": true
     },
     {
-      "name": "Andy Montañez",
+      "name": "Andy Monta\u00f1ez",
       "type": "historic_site",
       "city": "Chicago",
       "verified": false,
@@ -5489,7 +5498,7 @@
       "osm": true
     },
     {
-      "name": "Andres Jiménez",
+      "name": "Andres Jim\u00e9nez",
       "type": "historic_site",
       "city": "Chicago",
       "verified": false,
@@ -5503,7 +5512,7 @@
       "osm": true
     },
     {
-      "name": "Lucecita Benítez",
+      "name": "Lucecita Ben\u00edtez",
       "type": "historic_site",
       "city": "Chicago",
       "verified": false,
@@ -5629,7 +5638,7 @@
       "osm": true
     },
     {
-      "name": "Edgewater Mélange",
+      "name": "Edgewater M\u00e9lange",
       "type": "arts_culture",
       "city": "Chicago",
       "verified": false,
@@ -6028,7 +6037,7 @@
       "osm": true
     },
     {
-      "name": "Magoo – For Lord Buckley",
+      "name": "Magoo \u2013 For Lord Buckley",
       "type": "arts_culture",
       "city": "Chicago",
       "verified": false,
@@ -7302,7 +7311,7 @@
       "osm": true
     },
     {
-      "name": "Tomáš Garrigue Masaryk Memorial",
+      "name": "Tom\u00e1\u0161 Garrigue Masaryk Memorial",
       "type": "historic_site",
       "city": "Chicago",
       "verified": false,
@@ -7386,14 +7395,14 @@
       "osm": true
     },
     {
-      "name": "Tadeusz Kościuszko Monument",
+      "name": "Tadeusz Ko\u015bciuszko Monument",
       "type": "historic_site",
       "city": "Chicago",
       "verified": false,
       "osm": true
     },
     {
-      "name": "Karel Havlíček Monument",
+      "name": "Karel Havl\u00ed\u010dek Monument",
       "type": "historic_site",
       "city": "Chicago",
       "verified": false,
@@ -7673,7 +7682,7 @@
       "osm": true
     },
     {
-      "name": "Carl von Linné Monument",
+      "name": "Carl von Linn\u00e9 Monument",
       "type": "historic_site",
       "city": "Chicago",
       "verified": false,
@@ -8282,7 +8291,7 @@
       "osm": true
     },
     {
-      "name": "Lion “in an attitude of defiance”",
+      "name": "Lion \u201cin an attitude of defiance\u201d",
       "type": "arts_culture",
       "city": "Chicago",
       "verified": false,
@@ -11950,7 +11959,7 @@
       "osm": true
     },
     {
-      "name": "Peoria Public Library—North Branch",
+      "name": "Peoria Public Library\u2014North Branch",
       "type": "library",
       "city": "Norwood",
       "verified": false,
@@ -12132,7 +12141,7 @@
       "osm": true
     },
     {
-      "name": "ZümBier Brewery",
+      "name": "Z\u00fcmBier Brewery",
       "type": "brewery_distillery",
       "city": "Park City",
       "verified": false,
@@ -12979,7 +12988,7 @@
       "osm": true
     },
     {
-      "name": "Double Dutch – A Jump for Joy",
+      "name": "Double Dutch \u2013 A Jump for Joy",
       "type": "arts_culture",
       "city": "Champaign",
       "verified": false,
@@ -15156,7 +15165,7 @@
       "osm": true
     },
     {
-      "name": "Sistie’s Garden",
+      "name": "Sistie\u2019s Garden",
       "type": "historic_site",
       "city": "River Grove",
       "verified": false,
@@ -15702,7 +15711,7 @@
       "osm": true
     },
     {
-      "name": "Heaven’s Brigade and All Heroes",
+      "name": "Heaven\u2019s Brigade and All Heroes",
       "type": "historic_site",
       "city": "Glendale Heights",
       "verified": false,

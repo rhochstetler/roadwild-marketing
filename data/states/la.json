@@ -1,6 +1,6 @@
 {
   "state": "LA",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-12-15",
   "sample": false,
   "spots": [
     {
@@ -497,6 +497,96 @@
       "badge": "listed_business",
       "policy": null,
       "osm": true
+    },
+    {
+      "name": "Cane Camp",
+      "type": "paid_camp",
+      "town": "Provencal, LA",
+      "town_mi": 12.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Cloud Crossing Recreation Area",
+      "type": "paid_camp",
+      "town": "Goldonna, LA",
+      "town_mi": 5.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Fullerton Recreation Area",
+      "type": "paid_camp",
+      "town": "Pitkin, LA",
+      "town_mi": 6.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Loran Site Campground",
+      "type": "paid_camp",
+      "town": "Forest Hill, LA",
+      "town_mi": 4.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Corral Camp",
+      "type": "paid_camp",
+      "town": "Montgomery, LA",
+      "town_mi": 10.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Corney Lake Recreation Area",
+      "type": "paid_camp",
+      "town": "Lillie, LA",
+      "town_mi": 4.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Valentine Lake Recreation Area",
+      "type": "paid_camp",
+      "town": "Boyce, LA",
+      "town_mi": 10.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Stuart Lake Campground",
+      "type": "paid_camp",
+      "town": "Pollock, LA",
+      "town_mi": 1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Caney Lakes Beaver Dam Campground",
+      "type": "paid_camp",
+      "town": "Minden, LA",
+      "town_mi": 4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Kincaid Campground",
+      "type": "paid_camp",
+      "town": "Woodworth, LA",
+      "town_mi": 8.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
     }
   ],
   "activities": [
@@ -1299,7 +1389,7 @@
       "osm": true
     },
     {
-      "name": "South’s Defenders Memorial Monument",
+      "name": "South\u2019s Defenders Memorial Monument",
       "type": "historic_site",
       "city": "Lake Charles",
       "verified": false,
@@ -2286,7 +2376,7 @@
       "osm": true
     },
     {
-      "name": "Galería de arte",
+      "name": "Galer\u00eda de arte",
       "type": "arts_culture",
       "city": "New Orleans",
       "verified": false,
@@ -2762,7 +2852,7 @@
       "osm": true
     },
     {
-      "name": "Simón Bolívar",
+      "name": "Sim\u00f3n Bol\u00edvar",
       "type": "arts_culture",
       "city": "New Orleans",
       "verified": false,
@@ -2811,7 +2901,7 @@
       "osm": true
     },
     {
-      "name": "José Martí",
+      "name": "Jos\u00e9 Mart\u00ed",
       "type": "arts_culture",
       "city": "New Orleans",
       "verified": false,
@@ -2965,7 +3055,7 @@
       "osm": true
     },
     {
-      "name": "Le Musée de f.p.c.",
+      "name": "Le Mus\u00e9e de f.p.c.",
       "type": "museum",
       "city": "New Orleans",
       "verified": false,
@@ -3700,7 +3790,7 @@
       "osm": true
     },
     {
-      "name": "Cité des Arts",
+      "name": "Cit\u00e9 des Arts",
       "type": "arts_culture",
       "city": "Lafayette",
       "verified": false,
@@ -3833,7 +3923,7 @@
       "osm": true
     },
     {
-      "name": "Edith Garland Dupré Library",
+      "name": "Edith Garland Dupr\u00e9 Library",
       "type": "library",
       "city": "Lafayette",
       "verified": false,

@@ -1,6 +1,6 @@
 {
   "state": "ME",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-12-15",
   "sample": false,
   "spots": [
     {
@@ -551,6 +551,96 @@
       "badge": "listed_business",
       "policy": null,
       "osm": true
+    },
+    {
+      "name": "Crocker Pond",
+      "type": "paid_camp",
+      "town": "Bethel, ME",
+      "town_mi": 6.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Upper East Branch Campsite",
+      "type": "unknown",
+      "town": "Patten, ME",
+      "town_mi": 18.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Katahdin Brook Lean-to",
+      "type": "unknown",
+      "town": "Patten, ME",
+      "town_mi": 16.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Wassataquoik Lean-to",
+      "type": "unknown",
+      "town": "Patten, ME",
+      "town_mi": 14,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Big Seboeis Campsite",
+      "type": "unknown",
+      "town": "Patten, ME",
+      "town_mi": 10.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Big Spring Brook Campsite",
+      "type": "unknown",
+      "town": "Patten, ME",
+      "town_mi": 13.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Grand Pitch Lean-to",
+      "type": "unknown",
+      "town": "Patten, ME",
+      "town_mi": 15.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Big Spring Brook Hut",
+      "type": "unknown",
+      "town": "Patten, ME",
+      "town_mi": 16,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Haskell Hut",
+      "type": "unknown",
+      "town": "Patten, ME",
+      "town_mi": 16.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Lunksoos Mountain Lean-To",
+      "type": "unknown",
+      "town": "Patten, ME",
+      "town_mi": 12.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
     }
   ],
   "activities": [
@@ -2249,7 +2339,7 @@
       "osm": true
     },
     {
-      "name": "Après",
+      "name": "Apr\u00e8s",
       "type": "brewery_distillery",
       "city": "Portland",
       "verified": false,
@@ -3320,28 +3410,28 @@
       "osm": true
     },
     {
-      "name": "“One Country” Monument",
+      "name": "\u201cOne Country\u201d Monument",
       "type": "historic_site",
       "city": "Fairfield",
       "verified": false,
       "osm": true
     },
     {
-      "name": "Veterans’ Memorial Plaque",
+      "name": "Veterans\u2019 Memorial Plaque",
       "type": "historic_site",
       "city": "Fairfield",
       "verified": false,
       "osm": true
     },
     {
-      "name": "“Roll Of Honor”",
+      "name": "\u201cRoll Of Honor\u201d",
       "type": "historic_site",
       "city": "Fairfield",
       "verified": false,
       "osm": true
     },
     {
-      "name": "Veterans’ Memorial Bandstand (Plaque)",
+      "name": "Veterans\u2019 Memorial Bandstand (Plaque)",
       "type": "historic_site",
       "city": "Fairfield",
       "verified": false,

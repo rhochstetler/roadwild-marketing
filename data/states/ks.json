@@ -1,6 +1,6 @@
 {
   "state": "KS",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-12-15",
   "sample": false,
   "spots": [
     {
@@ -13,11 +13,38 @@
       "osm": true
     },
     {
+      "name": "Canning Creek Campground",
+      "type": "boondocking",
+      "town": "Council Grove, KS",
+      "town_mi": 3.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
       "name": "Cottonwood Point Campground",
       "type": "paid_camp",
       "town": "Eastshore, KS",
       "town_mi": 1.3,
-      "badge": "listed_business",
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Curtis Creek Park",
+      "type": "boondocking",
+      "town": "Milford, KS",
+      "town_mi": 6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Hillsboro Cove Campground",
+      "type": "boondocking",
+      "town": "Eastshore, KS",
+      "town_mi": 2.3,
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -26,7 +53,25 @@
       "type": "paid_camp",
       "town": "Ozawkie, KS",
       "town_mi": 3.7,
-      "badge": "listed_business",
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Lucas Park Campground",
+      "type": "boondocking",
+      "town": "Lucas, KS",
+      "town_mi": 7.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Michigan Valley Campground",
+      "type": "boondocking",
+      "town": "Vassar, KS",
+      "town_mi": 3.5,
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -35,7 +80,7 @@
       "type": "paid_camp",
       "town": "Dorrance, KS",
       "town_mi": 6,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -49,11 +94,29 @@
       "osm": true
     },
     {
+      "name": "Outlet Campground (Pomona Lake)",
+      "type": "boondocking",
+      "town": "Vassar, KS",
+      "town_mi": 2.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Richey Cove Campground",
+      "type": "boondocking",
+      "town": "Council Grove, KS",
+      "town_mi": 2.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
       "name": "Riverside Campground (KS)",
       "type": "paid_camp",
       "town": "Marquette, KS",
       "town_mi": 7.6,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -62,7 +125,7 @@
       "type": "paid_camp",
       "town": "New Strawn, KS",
       "town_mi": 2.2,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -80,7 +143,7 @@
       "type": "paid_camp",
       "town": "Perry, KS",
       "town_mi": 4.8,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -89,7 +152,16 @@
       "type": "paid_camp",
       "town": "Junction City, KS",
       "town_mi": 5,
-      "badge": "listed_business",
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Santa Fe Trail Campground",
+      "type": "boondocking",
+      "town": "Council Grove, KS",
+      "town_mi": 2.2,
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -98,7 +170,7 @@
       "type": "paid_camp",
       "town": "Perry, KS",
       "town_mi": 4.8,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -107,7 +179,7 @@
       "type": "paid_camp",
       "town": "Keats, KS",
       "town_mi": 6.8,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -116,7 +188,34 @@
       "type": "paid_camp",
       "town": "Marquette, KS",
       "town_mi": 9.8,
-      "badge": "listed_business",
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Wolf Creek Campground (KS)",
+      "type": "boondocking",
+      "town": "Vassar, KS",
+      "town_mi": 3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Outlet Campground (Melvern Lake)",
+      "type": "boondocking",
+      "town": "Olivet, KS",
+      "town_mi": 3.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Cherryvale Park",
+      "type": "unknown",
+      "town": "Mound Valley, KS",
+      "town_mi": 5.2,
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -125,7 +224,7 @@
       "type": "paid_camp",
       "town": "Fall River, KS",
       "town_mi": 4.8,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -134,7 +233,7 @@
       "type": "paid_camp",
       "town": "Sylvan Grove, KS",
       "town_mi": 6,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -143,7 +242,7 @@
       "type": "paid_camp",
       "town": "Keats, KS",
       "town_mi": 5.8,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -152,7 +251,7 @@
       "type": "paid_camp",
       "town": "Milford, KS",
       "town_mi": 1.5,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -164,6 +263,96 @@
       "badge": "listed_business",
       "policy": null,
       "osm": true
+    },
+    {
+      "name": "CARBOLYN PARK",
+      "type": "paid_camp",
+      "town": "Vassar, KS",
+      "town_mi": 4.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "DOWNSTREAM POINT",
+      "type": "paid_camp",
+      "town": "Mound Valley, KS",
+      "town_mi": 5.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "MOUND VALLEY",
+      "type": "paid_camp",
+      "town": "Mound Valley, KS",
+      "town_mi": 5.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "OVERLOOK (KS)",
+      "type": "paid_camp",
+      "town": "Mound Valley, KS",
+      "town_mi": 5.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "PERRY",
+      "type": "paid_camp",
+      "town": "Perry, KS",
+      "town_mi": 3.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "DAMSITE - FALL RIVER LAKE",
+      "type": "paid_camp",
+      "town": "Fall River, KS",
+      "town_mi": 3.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Kanza View",
+      "type": "paid_camp",
+      "town": "Council Grove, KS",
+      "town_mi": 1.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "NORTH OVERLOOK PARK (KS)",
+      "type": "paid_camp",
+      "town": "Fort Riley, KS",
+      "town_mi": 4.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "OUTLET PARK (KS)",
+      "type": "paid_camp",
+      "town": "Junction City, KS",
+      "town_mi": 4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "EAST ROLLING HILLS PARK (KS)",
+      "type": "paid_camp",
+      "town": "Junction City, KS",
+      "town_mi": 3.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
     }
   ],
   "activities": [
@@ -1435,7 +1624,7 @@
       "osm": true
     },
     {
-      "name": "Miller’s Wood Sports Complex",
+      "name": "Miller\u2019s Wood Sports Complex",
       "type": "historic_site",
       "city": "Overland Park",
       "verified": false,
@@ -2163,7 +2352,7 @@
       "osm": true
     },
     {
-      "name": "There’s No Place Like Home",
+      "name": "There\u2019s No Place Like Home",
       "type": "arts_culture",
       "city": "Topeka",
       "verified": false,
@@ -4123,7 +4312,7 @@
       "osm": true
     },
     {
-      "name": "National Teacher’s Hall of Fame",
+      "name": "National Teacher\u2019s Hall of Fame",
       "type": "museum",
       "city": "Emporia",
       "verified": false,

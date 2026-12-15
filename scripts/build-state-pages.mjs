@@ -1,5 +1,6 @@
 #!/usr/bin/env node
-// Build the public state pages: site/camping/<state>.html and site/camping/index.html.
+// Build the public state pages: site/camping/<state>.html and site/camping/index.html,
+// and the town pages: site/camping/<town>-<state>.html (see TOWN_MIN).
 //
 // INPUT is data/states/<code>.json in exactly the shape exportPublicSpots
 // returns (spots + activities for one state, already filtered by the public
@@ -15,7 +16,7 @@
 //
 //   node scripts/build-state-pages.mjs
 
-import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, unlinkSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -28,6 +29,23 @@ const SITE = 'https://roadwild.org';
 // (spec Q3). A sample-data page is ALWAYS noindex: it is a preview.
 const NOINDEX_BELOW = 10;
 const ROWS_BEFORE_FOLD = 25;
+
+// TOWN PAGES: /camping/<town>-<state>, e.g. /camping/moab-utah. Flat on
+// purpose: a /camping/utah/ folder beside /camping/utah.html is a file and a
+// directory with one name, and how a host resolves that pair is not a thing to
+// find out in production.
+//
+// A town gets a page when at least TOWN_MIN places name it as their nearest
+// town, within TOWN_RADIUS_MI (the same radius the state page's "Towns with
+// the most places nearby" uses). Below that a page is a thin list, and a few
+// hundred thin pages can cost the whole site standing with search engines.
+// Lowering this is a deliberate decision, not a tweak.
+//
+// A town page counts spots from EVERY state file, not only its own: a Utah
+// spot whose nearest town is "Bear River, WY" belongs on the Bear River page,
+// marked as being in Utah. Near a state line, that is the whole point.
+const TOWN_MIN = 8;
+const TOWN_RADIUS_MI = 25;
 
 const STATES = {
   AL: ['Alabama', 'South'], AK: ['Alaska', 'West'], AZ: ['Arizona', 'Southwest'], AR: ['Arkansas', 'South'],
@@ -287,7 +305,9 @@ function spotRows(spots, code) {
   return spots.map(s => `<li class="spot-row"><span class="spot-name">${esc(s.name)}</span><span class="spot-where">${esc(whereText(s, code))}</span>${badge(s.badge)}</li>`).join('\n');
 }
 
-function statePage(code, data, intro, built, allActs) {
+function statePage(code, data, intro, built, allActs, townPages) {
+  const myTowns = townPages.get(code) || new Map();
+  const townLink = t => myTowns.has(t) ? `<a href="/camping/${myTowns.get(t).slug}">${esc(t)}</a>` : esc(t);
   const [name] = STATES[code];
   const spots = data.spots || [];
   const acts = data.activities || [];
@@ -378,7 +398,7 @@ ${byGroup.map(g => `            <a class="glance-item" href="#${g.key}"><span cl
               <h2>How easy is it to park free overnight in ${esc(name)}?</h2>
               <p class="muted">Coming soon: nomads will rate how easy it is to find a free, tolerated place to sleep here. A score shows once at least five people have reported.</p>
             </div>
-            <a class="btn btn-ghost" href="/beta">Join the beta to add yours</a>
+            <a class="btn btn-ghost" href="/beta?ref=state-${slug(name)}-score">Join the beta to add yours</a>
           </div>
         </div>
       </section>
@@ -387,8 +407,16 @@ ${topTowns.length ? `
         <div class="wrap">
           <h2 class="h-sm">Towns with the most places nearby</h2>
           <ul class="town-list">
-${topTowns.map(([t, n]) => `            <li><span>${esc(t)}</span><span class="count">${fmt(n)}</span></li>`).join('\n')}
-          </ul>
+${topTowns.map(([t, n]) => `            <li><span>${townLink(t)}</span><span class="count">${fmt(n)}</span></li>`).join('\n')}
+          </ul>${(() => {
+            // Every other town page in this state, so each one is linked from
+            // somewhere a crawler and a person will find it.
+            const top = new Set(topTowns.map(([t]) => t));
+            const more = [...myTowns.entries()].filter(([t]) => !top.has(t))
+              .sort((a, b) => b[1].count - a[1].count || a[0].localeCompare(b[0]));
+            return more.length ? `
+          <p class="small mt-s">More towns: ${more.map(([t, v]) => `<a href="/camping/${v.slug}">${esc(t)}</a>`).join(' · ')}</p>` : '';
+          })()}
         </div>
       </section>
 ` : ''}
@@ -446,7 +474,7 @@ ${g.examples.map(a => `                <li>${esc(a.name)}${a.city ? ` <span clas
           <div class="cta-band">
             <h2>Get the details in the app</h2>
             <p>Maps, pins, photos, check-ins and reviews from nomads who stayed live in Road Wild. It's in private beta.</p>
-            <a class="btn btn-cta" href="/beta">Request beta access</a>
+            <a class="btn btn-cta" href="/beta?ref=state-${slug(name)}">Request beta access</a>
           </div>
         </div>
       </section>
@@ -457,6 +485,170 @@ ${neighbors.length ? `
         </div>
       </section>
 ` : ''}    </main>
+
+${footer(osm)}
+
+    <script src="/assets/site.js" defer></script>
+  </body>
+</html>
+`;
+}
+
+// "Near Moab" / "13 mi from Moab", plus the state when the spot is over a line.
+function townWhere(spot, homeCode) {
+  const mi = spot.town_mi;
+  const dist = mi == null ? 'Distance not known' : mi <= 1 ? 'Under a mile' : `${Math.round(mi)} mi`;
+  return spot.from === homeCode ? dist : `${dist}, in ${STATES[spot.from][0]}`;
+}
+
+function townPage(town, data, others, allActs) {
+  const { code, name, slug: tslug, spots } = town;
+  const [stateName] = STATES[code];
+  const statePath = `/camping/${slug(stateName)}`;
+  const path = `/camping/${tslug}`;
+  const total = spots.length;
+  const crossBorder = spots.filter(s => s.from !== code);
+  const osm = spots.some(s => s.osm);
+
+  const byGroup = GROUPS.map(g => ({
+    ...g,
+    spots: spots.filter(s => g.types.includes(s.type))
+      .sort((a, b) => badgeRank(a.badge) - badgeRank(b.badge)
+        || (a.town_mi ?? 99) - (b.town_mi ?? 99) || a.name.localeCompare(b.name)),
+  })).filter(g => g.spots.length);
+
+  // Things to do. An activity's `city` is the town whose search radius found
+  // it, with no state (see pickExamples). Take only this state's activities
+  // labelled with this town, and none at all if a neighbouring state also has
+  // activities under the same town name -- then the label is ambiguous and a
+  // wrong list is worse than no list.
+  const ambiguous = (NEIGHBORS[code] || '').split(' ').filter(Boolean)
+    .some(c => (allActs[c] || []).some(a => a.city === name));
+  const acts = ambiguous ? [] : (data.activities || []).filter(a => a.city === name);
+  const actGroups = acts.length < 3 ? [] : ACTIVITY_GROUPS.map(g => {
+    const list = acts.filter(a => g.types.includes(a.type));
+    const byType = g.types.map(t => [t, list.filter(a => a.type === t).length]).filter(([, n]) => n)
+      .sort((a, b) => b[1] - a[1]);
+    return { ...g, count: list.length, byType, examples: g.services ? [] : pickExamples(list, g.types, 8, new Set()) };
+  }).filter(g => g.count);
+
+  const rows = list => list.map(s => `<li class="spot-row"><span class="spot-name">${esc(s.name)}</span><span class="spot-where">${esc(townWhere(s, code))}</span>${badge(s.badge)}</li>`).join('\n');
+  const groupHtml = byGroup.map(g => {
+    const first = g.spots.slice(0, ROWS_BEFORE_FOLD), rest = g.spots.slice(ROWS_BEFORE_FOLD);
+    return `          <section class="spot-group" id="${g.key}" aria-labelledby="${g.key}-h">
+            <h3 id="${g.key}-h">${esc(g.title)} <span class="count">${fmt(g.spots.length)}</span></h3>
+            <ul class="spot-list">
+${rows(first)}
+            </ul>${rest.length ? `
+            <details class="spot-more">
+              <summary>Show all ${fmt(g.spots.length)}</summary>
+              <ul class="spot-list">
+${rows(rest)}
+              </ul>
+            </details>` : ''}
+          </section>`;
+  }).join('\n');
+
+  const title = `Camping near ${name}, ${stateName}: ${fmt(total)} places to stay — Road Wild`;
+  const description = `${fmt(total)} campgrounds, RV parks and backcountry camps around ${name}, ${stateName}, each with its distance from town and where our information comes from. Check locally before you stay.`;
+  const overLine = [...new Set(crossBorder.map(s => STATES[s.from][0]))].join(' and ');
+  const borderNote = crossBorder.length === 1
+    ? ` One of them is over the state line in ${overLine}. It's listed here because ${name} is still its nearest town.`
+    : crossBorder.length
+      ? ` ${fmt(crossBorder.length)} of them are over the state line in ${overLine}. They're listed here because ${name} is still their nearest town.`
+      : '';
+
+  return `<!doctype html>
+<html lang="en">
+${head({ title, description, path, noindex: data.sample === true, crumbs: [['Home', '/'], ['Camping', '/camping/'], [stateName, statePath], [name, path]] })}
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+${header()}
+    <main id="main">${data.sample ? `
+      <div class="preview-bar"><div class="wrap">${esc(data.sample_note)} This page is not indexed.</div></div>` : ''}
+      <section class="state-hero">
+        <div class="wrap">
+          <nav class="crumbs small" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/camping/">Camping</a> › <a href="${statePath}">${esc(stateName)}</a> › ${esc(name)}</nav>
+          <p class="eyebrow">Camping near a town</p>
+          <h1>Camping near ${esc(name)}, ${esc(stateName)}</h1>
+          <p class="lede">${fmt(total)} places to stay with ${esc(name)} as their nearest town, up to ${TOWN_RADIUS_MI} miles out, each with where our information comes from.${esc(borderNote)}</p>
+        </div>
+      </section>
+
+      <section class="section-tight">
+        <div class="wrap">
+          <div class="glance">
+${byGroup.map(g => `            <a class="glance-item" href="#${g.key}"><span class="glance-num">${fmt(g.spots.length)}</span><span class="glance-label">${esc(g.title)}</span></a>`).join('\n')}${actGroups.length ? `
+            <a class="glance-item" href="#things-to-do"><span class="glance-num">${fmt(acts.length)}</span><span class="glance-label">Things to do</span></a>` : ''}
+          </div>
+          <p class="small muted mt-s">Data as of ${esc(data.generated_at)}.</p>
+        </div>
+      </section>
+
+      <section>
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Places to stay near ${esc(name)}</h2>
+            <p class="lede">Strongest badge first, then closest to town. The badge says where our information comes from. A badge is not permission to stay overnight.</p>
+          </div>
+${groupHtml}
+          <div class="badge-key">
+            <h3 class="h-sm">What the badges mean</h3>
+            <ul>
+${Object.keys(BADGES).map(k => `              <li>${badge(k)} <span>${esc(BADGES[k].why)}</span></li>`).join('\n')}
+            </ul>
+          </div>
+        </div>
+      </section>
+${actGroups.length ? `
+      <section class="section-alt" id="things-to-do">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Things to do around ${esc(name)}</h2>
+            <p class="lede">${fmt(acts.length)} places on the Road Wild map near ${esc(name)}. A sample of each below; the app shows them all on the map.</p>
+          </div>
+          <div class="grid grid-2">
+${actGroups.map(g => `            <article class="card">
+              <h3>${esc(g.title)} <span class="count">${fmt(g.count)}</span></h3>
+              <p class="act-types small">${g.byType.slice(0, 6).map(([t, n]) => `${esc(TYPE_LABELS[t] || t)} ${fmt(n)}`).join(' · ')}</p>${g.examples.length ? `
+              <ul class="act-list">
+${g.examples.map(a => `                <li>${esc(a.name)}</li>`).join('\n')}
+              </ul>` : ''}
+            </article>`).join('\n')}
+          </div>
+        </div>
+      </section>
+` : ''}
+      <section>
+        <div class="wrap">
+          <div class="check-locally">
+            <h2 class="h-sm">Check locally</h2>
+            <p>
+              A listing is a lead, not a promise. These are places we know about, not places
+              we have confirmed you can sleep tonight. Rules, closures, seasons and fees change,
+              and forest roads and passes close for snow. Check signs and local rules before
+              you commit to a night somewhere, and tell us when something is wrong.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-alt">
+        <div class="wrap">
+          <div class="cta-band">
+            <h2>See these on the map</h2>
+            <p>Pins, road access, photos, check-ins and reviews from nomads who stayed live in Road Wild. It's in private beta.</p>
+            <a class="btn btn-cta" href="/beta?ref=town-${esc(tslug)}">Request beta access</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-tight">
+        <div class="wrap">
+          <p class="small"><a href="${statePath}">All camping in ${esc(stateName)}</a>${others.length ? ` · Other towns: ${others.map(o => `<a href="/camping/${o.slug}">${esc(o.name)}</a>`).join(' · ')}` : ''}</p>
+        </div>
+      </section>
+    </main>
 
 ${footer(osm)}
 
@@ -576,15 +768,61 @@ for (const f of files) {
 const built = new Set(Object.keys(loaded));
 const allActs = Object.fromEntries(Object.entries(loaded).map(([c, d]) => [c, d.activities || []]));
 mkdirSync(OUT, { recursive: true });
+
+// Towns, from every state's spots. Key is "Moab, UT" exactly as the export
+// writes it; a town page lives under the town's state, which must be built.
+const townSpots = new Map();
+for (const [from, data] of Object.entries(loaded)) {
+  for (const s of data.spots || []) {
+    const m = /^(.+), ([A-Z]{2})$/.exec(s.town || '');
+    if (!m || !built.has(m[2]) || (s.town_mi ?? 0) > TOWN_RADIUS_MI) continue;
+    if (!townSpots.has(s.town)) townSpots.set(s.town, { name: m[1], code: m[2], spots: [] });
+    townSpots.get(s.town).spots.push({ ...s, from });
+  }
+}
+const stateSlugs = new Set(Object.values(STATES).map(([n]) => slug(n)));
+const townPages = new Map();   // state code -> Map(town name -> { slug, count })
+const towns = [];
+const seenSlugs = new Set();
+for (const t of townSpots.values()) {
+  if (t.spots.length < TOWN_MIN) continue;
+  t.slug = `${slug(t.name)}-${slug(STATES[t.code][0])}`;
+  // "West, Virginia" would be /camping/west-virginia, which is a state page.
+  if (stateSlugs.has(t.slug) || seenSlugs.has(t.slug) || !slug(t.name)) {
+    console.warn(`skipped town page for ${t.name}, ${t.code}: slug ${t.slug} is taken`);
+    continue;
+  }
+  seenSlugs.add(t.slug);
+  towns.push(t);
+  if (!townPages.has(t.code)) townPages.set(t.code, new Map());
+  townPages.get(t.code).set(t.name, { slug: t.slug, count: t.spots.length });
+}
+
 const counts = {};
 let anySample = false;
 for (const [code, data] of Object.entries(loaded)) {
   counts[code] = (data.spots || []).length;
   anySample ||= data.sample === true;
   const file = join(OUT, `${slug(STATES[code][0])}.html`);
-  writeFileSync(file, statePage(code, data, intros[code], built, allActs));
+  writeFileSync(file, statePage(code, data, intros[code], built, allActs, townPages));
   console.log(`wrote ${file.replace(ROOT + '/', '')} (${counts[code]} spots)`);
 }
+
+// Town pages are regenerated whole, so a town that drops under TOWN_MIN does
+// not leave a stale page behind. Every town page carries this marker; files
+// without it in site/camping are hand-made and are never touched.
+const TOWN_MARK = '<meta name="rw-generated" content="town" />';
+for (const f of readdirSync(OUT)) {
+  if (f.endsWith('.html') && readFileSync(join(OUT, f), 'utf8').includes(TOWN_MARK)) unlinkSync(join(OUT, f));
+}
+for (const t of towns) {
+  const others = [...townPages.get(t.code).entries()].filter(([n]) => n !== t.name)
+    .sort((a, b) => b[1].count - a[1].count || a[0].localeCompare(b[0])).slice(0, 12)
+    .map(([n, v]) => ({ name: n, slug: v.slug }));
+  const html = townPage(t, loaded[t.code], others, allActs).replace('<meta charset="utf-8" />', `<meta charset="utf-8" />\n    ${TOWN_MARK}`);
+  writeFileSync(join(OUT, `${t.slug}.html`), html);
+}
+console.log(`wrote ${towns.length} town pages (towns with at least ${TOWN_MIN} places within ${TOWN_RADIUS_MI} mi)`);
 writeFileSync(join(OUT, 'index.html'), indexPage(built, counts, anySample));
 console.log(`wrote site/camping/index.html (${built.size} state${built.size === 1 ? '' : 's'})`);
 
@@ -600,8 +838,10 @@ const urls = anySample ? [] : ['/camping/', ...Object.entries(loaded)
   .filter(([, d]) => d.sample !== true && (d.spots || []).length >= NOINDEX_BELOW)
   .map(([c]) => `/camping/${slug(STATES[c][0])}`)
   .sort()];
+const stateUrls = new Set(urls);
+if (!anySample) urls.push(...towns.map(t => `/camping/${t.slug}`).sort());
 const block = [START, ...urls.map(u =>
-  `  <url><loc>${SITE}${u}</loc><changefreq>monthly</changefreq><priority>${u === '/camping/' ? '0.8' : '0.7'}</priority></url>`), END].join('\n');
+  `  <url><loc>${SITE}${u}</loc><changefreq>monthly</changefreq><priority>${u === '/camping/' ? '0.8' : stateUrls.has(u) ? '0.7' : '0.6'}</priority></url>`), END].join('\n');
 let xml = readFileSync(SITEMAP, 'utf8');
 const markers = new RegExp(`${START.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}[\\s\\S]*?${END}`);
 xml = markers.test(xml) ? xml.replace(markers, block) : xml.replace('</urlset>', `${block}\n</urlset>`);

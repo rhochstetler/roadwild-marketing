@@ -223,3 +223,15 @@ Each of these is load-bearing, not a style preference.
   the five landscape photos arrived carrying full GPS coordinates, the phone
   model and a capture timestamp. Strip, then verify the strip; do not assume.
 - **The spot count rounds down.**
+- **Town pages are generated, never hand-edited.** `scripts/build-state-pages.mjs`
+  writes `site/camping/<town>-<state>.html` (e.g. `/camping/moab-utah`) for every
+  town that at least `TOWN_MIN` (8) places name as their nearest town, within 25
+  miles. They are flat, not `/camping/utah/moab`, so no folder ever shares a name
+  with a state page. Each carries a `rw-generated` meta tag; the build deletes
+  every file with that tag and rewrites the set, so a town that drops under the
+  threshold does not leave a stale page. A town page includes spots from
+  neighbouring states when that town is their nearest one, and says so. Its
+  beta button links `/beta?ref=town-<slug>` (state pages: `ref=state-<slug>`,
+  and `ref=state-<slug>-score` on the Boondocking Score button), so a signup shows in
+  `BetaSignup.source`. Lowering `TOWN_MIN` adds hundreds of thin pages; treat
+  it as a decision, not a tweak.

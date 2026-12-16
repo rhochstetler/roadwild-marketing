@@ -61,6 +61,7 @@
   <url><loc>https://roadwild.org/camping/alpine-arizona</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/amanda-park-washington</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/anaconda-deer-lodge-county-montana</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://roadwild.org/camping/anatone-washington</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/anchorage-alaska</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/angoon-alaska</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/ashford-washington</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -117,6 +118,7 @@
   <url><loc>https://roadwild.org/camping/dinosaur-colorado</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/donnelly-idaho</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/dubois-wyoming</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://roadwild.org/camping/dunes-city-oregon</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/dutch-john-utah</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/elk-city-idaho</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/encampment-wyoming</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -140,8 +142,10 @@
   <url><loc>https://roadwild.org/camping/grand-lake-colorado</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/grand-marais-michigan</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/grand-marais-minnesota</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://roadwild.org/camping/granite-oregon</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/grass-valley-oregon</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/grayling-michigan</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://roadwild.org/camping/greenhorn-oregon</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/greenwater-washington</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/greer-arizona</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/gunnison-colorado</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -186,6 +190,7 @@
   <url><loc>https://roadwild.org/camping/marienville-pennsylvania</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/midland-texas</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/mio-michigan</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://roadwild.org/camping/mitchell-oregon</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/moab-utah</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/montura-florida</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/moro-oregon</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -228,6 +233,7 @@
   <url><loc>https://roadwild.org/camping/riggins-idaho</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/rockport-colony-montana</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/rocky-point-oregon</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://roadwild.org/camping/ruch-oregon</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/ryan-park-wyoming</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/salmon-idaho</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/samak-utah</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -245,6 +251,7 @@
   <url><loc>https://roadwild.org/camping/smiths-ferry-idaho</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/snoqualmie-pass-washington</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/sparta-north-carolina</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://roadwild.org/camping/sportsmans-park-oregon</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/springdale-utah</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/squaw-valley-california</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/st-ignace-michigan</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -267,6 +274,8 @@
   <url><loc>https://roadwild.org/camping/twin-lakes-california</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/twin-lakes-colorado</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/twisp-washington</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://roadwild.org/camping/ukiah-oregon</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://roadwild.org/camping/unity-oregon</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/valdez-alaska</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/walden-colorado</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://roadwild.org/camping/wallowa-lake-oregon</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>

@@ -1,8 +1,17 @@
 {
   "state": "OR",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-12-16",
   "sample": false,
   "spots": [
+    {
+      "name": "Harr Point Campground",
+      "type": "boondocking",
+      "town": "Ruch, OR",
+      "town_mi": 14.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
     {
       "name": "Foster Bar Campground",
       "type": "paid_camp",
@@ -62,7 +71,7 @@
       "type": "paid_camp",
       "town": "Heppner, OR",
       "town_mi": 0.9,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -71,7 +80,7 @@
       "type": "paid_camp",
       "town": "Anatone, WA",
       "town_mi": 20.3,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -98,7 +107,7 @@
       "type": "paid_camp",
       "town": "Camp Sherman, OR",
       "town_mi": 2.3,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -107,7 +116,7 @@
       "type": "paid_camp",
       "town": "Spray, OR",
       "town_mi": 7.1,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -143,7 +152,7 @@
       "type": "paid_camp",
       "town": "Crescent Lake, OR",
       "town_mi": 2,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -152,7 +161,16 @@
       "type": "paid_camp",
       "town": "Butte Falls, OR",
       "town_mi": 13,
-      "badge": "listed_business",
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Idlewild",
+      "type": "unknown",
+      "town": "Burns, OR",
+      "town_mi": 15,
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -161,7 +179,7 @@
       "type": "paid_camp",
       "town": "Unity, OR",
       "town_mi": 8.4,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -170,7 +188,7 @@
       "type": "paid_camp",
       "town": "Rocky Point, OR",
       "town_mi": 7.1,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -197,7 +215,7 @@
       "type": "paid_camp",
       "town": "Sportsmans Park, OR",
       "town_mi": 0.5,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -206,7 +224,7 @@
       "type": "paid_camp",
       "town": "Dayville, OR",
       "town_mi": 21,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -269,7 +287,7 @@
       "type": "paid_camp",
       "town": "Rhododendron, OR",
       "town_mi": 16.9,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -287,7 +305,7 @@
       "type": "paid_camp",
       "town": "Idanha, OR",
       "town_mi": 16.3,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -364,15 +382,6 @@
       "osm": true
     },
     {
-      "name": "Timber Butte Cabin",
-      "type": "paid_camp",
-      "town": "Lowell, OR",
-      "town_mi": 10.5,
-      "badge": "listed_business",
-      "policy": null,
-      "osm": true
-    },
-    {
       "name": "Big Bend Campground (John Day River)",
       "type": "paid_camp",
       "town": "Spray, OR",
@@ -386,7 +395,7 @@
       "type": "paid_camp",
       "town": "Culver, OR",
       "town_mi": 4,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -395,7 +404,7 @@
       "type": "paid_camp",
       "town": "Detroit, OR",
       "town_mi": 6.2,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -404,7 +413,7 @@
       "type": "paid_camp",
       "town": "Prospect, OR",
       "town_mi": 8.8,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -449,7 +458,7 @@
       "type": "paid_camp",
       "town": "Black Butte Ranch, OR",
       "town_mi": 16.9,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -458,7 +467,16 @@
       "type": "paid_camp",
       "town": "Camp Sherman, OR",
       "town_mi": 14.6,
-      "badge": "listed_business",
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Walton Lake",
+      "type": "unknown",
+      "town": "Mitchell, OR",
+      "town_mi": 13.3,
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -476,7 +494,7 @@
       "type": "paid_camp",
       "town": "Oakridge, OR",
       "town_mi": 24.8,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -499,11 +517,20 @@
       "osm": false
     },
     {
+      "name": "Canal Creek",
+      "type": "unknown",
+      "town": "Waldport, OR",
+      "town_mi": 7.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
       "name": "Jack Creek Campground",
       "type": "paid_camp",
       "town": "Camp Sherman, OR",
       "town_mi": 4.6,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -512,7 +539,7 @@
       "type": "paid_camp",
       "town": "Glide, OR",
       "town_mi": 9.1,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -521,7 +548,7 @@
       "type": "paid_camp",
       "town": "Mitchell, OR",
       "town_mi": 18.5,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -530,7 +557,7 @@
       "type": "paid_camp",
       "town": "Paisley, OR",
       "town_mi": 19,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -575,7 +602,7 @@
       "type": "paid_camp",
       "town": "Lakeview, OR",
       "town_mi": 10.7,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -607,11 +634,20 @@
       "osm": true
     },
     {
+      "name": "Tillicum Beach",
+      "type": "unknown",
+      "town": "San Marine, OR",
+      "town_mi": 0.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
       "name": "Smiling River Campground",
       "type": "paid_camp",
       "town": "Camp Sherman, OR",
       "town_mi": 3.1,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -620,7 +656,7 @@
       "type": "paid_camp",
       "town": "Westfir, OR",
       "town_mi": 5.8,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -661,6 +697,15 @@
       "osm": false
     },
     {
+      "name": "Hard Rock Campground",
+      "type": "boondocking",
+      "town": "Oakridge, OR",
+      "town_mi": 24.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
       "name": "Riverside Campground (Deschutes NF)",
       "type": "paid_camp",
       "town": "Camp Sherman, OR",
@@ -692,7 +737,16 @@
       "type": "paid_camp",
       "town": "Granite, OR",
       "town_mi": 4,
-      "badge": "listed_business",
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "River Edge",
+      "type": "unknown",
+      "town": "Alsea, OR",
+      "town_mi": 8,
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -710,7 +764,7 @@
       "type": "paid_camp",
       "town": "Summerville, OR",
       "town_mi": 10,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -728,7 +782,7 @@
       "type": "paid_camp",
       "town": "Oakridge, OR",
       "town_mi": 23,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -737,7 +791,7 @@
       "type": "paid_camp",
       "town": "Camp Sherman, OR",
       "town_mi": 9.1,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -746,7 +800,7 @@
       "type": "paid_camp",
       "town": "Three Rivers, OR",
       "town_mi": 15,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -755,7 +809,7 @@
       "type": "paid_camp",
       "town": "Mitchell, OR",
       "town_mi": 15,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -791,7 +845,7 @@
       "type": "paid_camp",
       "town": "Port Orford, OR",
       "town_mi": 6.3,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -812,6 +866,15 @@
       "badge": "listed_business",
       "policy": null,
       "osm": true
+    },
+    {
+      "name": "Slide Creek",
+      "type": "unknown",
+      "town": "Oakridge, OR",
+      "town_mi": 25.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
     },
     {
       "name": "Trapper Creek Campground",
@@ -872,7 +935,7 @@
       "type": "paid_camp",
       "town": "Three Rivers, OR",
       "town_mi": 18.7,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -1048,11 +1111,20 @@
       "osm": false
     },
     {
+      "name": "Clackamas Lake",
+      "type": "unknown",
+      "town": "Government Camp, OR",
+      "town_mi": 14.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
       "name": "Graham Corral Horse Campground",
       "type": "paid_camp",
       "town": "Coburg, OR",
       "town_mi": 0.4,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -1061,7 +1133,7 @@
       "type": "paid_camp",
       "town": "Three Rivers, OR",
       "town_mi": 20,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -1106,16 +1178,7 @@
       "type": "paid_camp",
       "town": "Sisters, OR",
       "town_mi": 11.6,
-      "badge": "listed_business",
-      "policy": null,
-      "osm": false
-    },
-    {
-      "name": "Elk Lake Campground (Cascade Lakes)",
-      "type": "paid_camp",
-      "town": "Sunriver, OR",
-      "town_mi": 19.7,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -1142,7 +1205,7 @@
       "type": "paid_camp",
       "town": "Granite, OR",
       "town_mi": 10.2,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -1151,7 +1214,7 @@
       "type": "paid_camp",
       "town": "Heppner, OR",
       "town_mi": 19.2,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -1160,7 +1223,7 @@
       "type": "paid_camp",
       "town": "Oakridge, OR",
       "town_mi": 22.1,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -1169,7 +1232,7 @@
       "type": "paid_camp",
       "town": "Sumpter, OR",
       "town_mi": 8.8,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -1196,7 +1259,7 @@
       "type": "paid_camp",
       "town": "Government Camp, OR",
       "town_mi": 13.6,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -1219,6 +1282,15 @@
       "osm": true
     },
     {
+      "name": "Riverside (Mt. Hood NF)",
+      "type": "unknown",
+      "town": "Mount Hood Villages, OR",
+      "town_mi": 18.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
       "name": "Sutton Campground",
       "type": "paid_camp",
       "town": "Heceta Beach, OR",
@@ -1226,6 +1298,24 @@
       "badge": "listed_business",
       "policy": null,
       "osm": true
+    },
+    {
+      "name": "Scout Lake",
+      "type": "unknown",
+      "town": "Black Butte Ranch, OR",
+      "town_mi": 5.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Packard Creek",
+      "type": "unknown",
+      "town": "Oakridge, OR",
+      "town_mi": 3.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
     },
     {
       "name": "Bear Springs Campground",
@@ -1259,7 +1349,7 @@
       "type": "paid_camp",
       "town": "Black Butte Ranch, OR",
       "town_mi": 23.1,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -1295,7 +1385,7 @@
       "type": "paid_camp",
       "town": "Ruch, OR",
       "town_mi": 8.5,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -1516,15 +1606,6 @@
       "osm": false
     },
     {
-      "name": "Horse Creek Campground (Oregon Coast)",
-      "type": "paid_camp",
-      "town": "Heceta Beach, OR",
-      "town_mi": 5.9,
-      "badge": "agency",
-      "policy": null,
-      "osm": true
-    },
-    {
       "name": "Dolly Varden Campground",
       "type": "paid_camp",
       "town": "Lowell, OR",
@@ -1601,7 +1682,7 @@
       "type": "paid_camp",
       "town": "Parkdale, OR",
       "town_mi": 10.9,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -2875,6 +2956,15 @@
       "osm": true
     },
     {
+      "name": "Lower Buck Creek Forest Camp",
+      "type": "free_camp",
+      "town": "Silver Lake, OR",
+      "town_mi": 10.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
       "name": "Silver Creek Marsh Campground",
       "type": "paid_camp",
       "town": "Silver Lake, OR",
@@ -3766,7 +3856,7 @@
       "osm": true
     },
     {
-      "name": "7½ Mile Camp",
+      "name": "7\u00bd Mile Camp",
       "type": "unknown",
       "town": "Cascade Locks, OR",
       "town_mi": 7,
@@ -5089,7 +5179,7 @@
       "osm": true
     },
     {
-      "name": "Umpqua Golf Resort – RV Resort",
+      "name": "Umpqua Golf Resort \u2013 RV Resort",
       "type": "rv_park",
       "town": "Sutherlin, OR",
       "town_mi": 1.2,
@@ -5525,15 +5615,6 @@
       "type": "paid_camp",
       "town": "Powers, OR",
       "town_mi": 13.4,
-      "badge": "agency",
-      "policy": null,
-      "osm": true
-    },
-    {
-      "name": "SNOW CAMP LOOKOUT",
-      "type": "paid_camp",
-      "town": "Pistol River, OR",
-      "town_mi": 12.6,
       "badge": "agency",
       "policy": null,
       "osm": true
@@ -6299,15 +6380,6 @@
       "type": "paid_camp",
       "town": "Idanha, OR",
       "town_mi": 16.4,
-      "badge": "listed_business",
-      "policy": null,
-      "osm": true
-    },
-    {
-      "name": "Camp Ten Campground",
-      "type": "paid_camp",
-      "town": "Idanha, OR",
-      "town_mi": 16,
       "badge": "listed_business",
       "policy": null,
       "osm": true
@@ -7114,7 +7186,7 @@
       "osm": true
     },
     {
-      "name": "Casey’s Riverside RV Park",
+      "name": "Casey\u2019s Riverside RV Park",
       "type": "rv_park",
       "town": "Westfir, OR",
       "town_mi": 1.2,
@@ -7888,6 +7960,15 @@
       "osm": false
     },
     {
+      "name": "Cave Creek Campground",
+      "type": "unknown",
+      "town": "Williams, OR",
+      "town_mi": 10.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
       "name": "Tipsu Tyee Campground",
       "type": "free_camp",
       "town": "Ruch, OR",
@@ -7910,6 +7991,1284 @@
       "type": "paid_camp",
       "town": "Williams, OR",
       "town_mi": 15,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Big Pool Campground",
+      "type": "paid_camp",
+      "town": "Idanha, OR",
+      "town_mi": 15.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Drift Fence Campground",
+      "type": "free_camp",
+      "town": "Ukiah, OR",
+      "town_mi": 5.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Deer Creek Guard Station",
+      "type": "paid_camp",
+      "town": "Seneca, OR",
+      "town_mi": 17.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Flag Point Lookout",
+      "type": "paid_camp",
+      "town": "Sportsmans Park, OR",
+      "town_mi": 7.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Hilltop Hideaway Cabin (Fremont Powerhouse)",
+      "type": "paid_camp",
+      "town": "Greenhorn, OR",
+      "town_mi": 16,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "White River Station Campground",
+      "type": "paid_camp",
+      "town": "Sportsmans Park, OR",
+      "town_mi": 9.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Joaquin Miller Horse Camp",
+      "type": "paid_camp",
+      "town": "Burns, OR",
+      "town_mi": 17,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Crane Crossing Campground",
+      "type": "free_camp",
+      "town": "Unity, OR",
+      "town_mi": 22.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Myrtle Grove Campground",
+      "type": "free_camp",
+      "town": "Powers, OR",
+      "town_mi": 7.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Oregon Mine Campground",
+      "type": "free_camp",
+      "town": "Mount Vernon, OR",
+      "town_mi": 13.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Wildhorse Meadow Dispersed Camping",
+      "type": "free_camp",
+      "town": "Nesika Beach, OR",
+      "town_mi": 12.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Fish Lake Remount Depot - Commissary Cabin",
+      "type": "paid_camp",
+      "town": "Black Butte Ranch, OR",
+      "town_mi": 16.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Timber Butte Lookout",
+      "type": "paid_camp",
+      "town": "Lowell, OR",
+      "town_mi": 10.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Two Color Guard Station",
+      "type": "paid_camp",
+      "town": "Halfway, OR",
+      "town_mi": 19.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Turkey Flat Forest Camp",
+      "type": "paid_camp",
+      "town": "Wallowa Lake, OR",
+      "town_mi": 8.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Game Lake Dispersed Camping",
+      "type": "free_camp",
+      "town": "Nesika Beach, OR",
+      "town_mi": 16.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Canyon Forest Camp",
+      "type": "paid_camp",
+      "town": "Enterprise, OR",
+      "town_mi": 8.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Tip Top Campground",
+      "type": "paid_camp",
+      "town": "Burns, OR",
+      "town_mi": 35.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Rock Springs Campground",
+      "type": "paid_camp",
+      "town": "Seneca, OR",
+      "town_mi": 10.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Irondyke Forest Camp",
+      "type": "paid_camp",
+      "town": "Wallowa Lake, OR",
+      "town_mi": 8.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Three C Rock Campground",
+      "type": "paid_camp",
+      "town": "Days Creek, OR",
+      "town_mi": 20.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Triangle Lake Horse Camp",
+      "type": "paid_camp",
+      "town": "Idanha, OR",
+      "town_mi": 18.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Bingham Springs Campground",
+      "type": "free_camp",
+      "town": "Mitchell, OR",
+      "town_mi": 18.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Little Cowhorn Lookout",
+      "type": "free_camp",
+      "town": "Lowell, OR",
+      "town_mi": 16.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Head O' Boulder Forest Camp",
+      "type": "free_camp",
+      "town": "Greenhorn, OR",
+      "town_mi": 10.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Lower Camp Creek Forest Camp",
+      "type": "paid_camp",
+      "town": "Greenhorn, OR",
+      "town_mi": 15.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Frog Heaven Forest Camp",
+      "type": "free_camp",
+      "town": "Ukiah, OR",
+      "town_mi": 17,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "South Fork Camps",
+      "type": "paid_camp",
+      "town": "Brookings, OR",
+      "town_mi": 11.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Laird Lake Campground",
+      "type": "free_camp",
+      "town": "Powers, OR",
+      "town_mi": 14.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Clear Lake Butte Lookout",
+      "type": "paid_camp",
+      "town": "Government Camp, OR",
+      "town_mi": 10.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Gibson Prairie Horse Camp",
+      "type": "paid_camp",
+      "town": "Mount Hood, OR",
+      "town_mi": 3.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "North Fork Catherine Creek Campground",
+      "type": "free_camp",
+      "town": "Union, OR",
+      "town_mi": 12.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Wetmore Campground",
+      "type": "paid_camp",
+      "town": "Unity, OR",
+      "town_mi": 7.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Trail Bridge Campground",
+      "type": "paid_camp",
+      "town": "Black Butte Ranch, OR",
+      "town_mi": 19.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Fairview Campground",
+      "type": "free_camp",
+      "town": "Spray, OR",
+      "town_mi": 9.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Bedrock Campground",
+      "type": "paid_camp",
+      "town": "Lowell, OR",
+      "town_mi": 12.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Grande Ronde Lake Campground",
+      "type": "paid_camp",
+      "town": "Granite, OR",
+      "town_mi": 14.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Maiden Peak Ski Cabin",
+      "type": "free_camp",
+      "town": "Crescent Lake, OR",
+      "town_mi": 9.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Packard Creek Campground",
+      "type": "paid_camp",
+      "town": "Oakridge, OR",
+      "town_mi": 5.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Shellrock Creek Campground",
+      "type": "paid_camp",
+      "town": "Rhododendron, OR",
+      "town_mi": 15.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Oregon Campground",
+      "type": "paid_camp",
+      "town": "Unity, OR",
+      "town_mi": 10,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Sunshine Guard Station",
+      "type": "paid_camp",
+      "town": "Greenhorn, OR",
+      "town_mi": 10.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Boundary Springs Campground",
+      "type": "free_camp",
+      "town": "Crescent, OR",
+      "town_mi": 5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Annie Creek Snow Park",
+      "type": "free_camp",
+      "town": "Fort Klamath, OR",
+      "town_mi": 5.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Harris Trailhead / Horse Camp",
+      "type": "free_camp",
+      "town": "Silver Lake, OR",
+      "town_mi": 18.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Wright Creek Campground",
+      "type": "free_camp",
+      "town": "Glide, OR",
+      "town_mi": 13.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Hauser Sand Camping",
+      "type": "paid_camp",
+      "town": "Saunders Lake, OR",
+      "town_mi": 2.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Lobster Creek Campground & Lobster Bar",
+      "type": "paid_camp",
+      "town": "Nesika Beach, OR",
+      "town_mi": 5.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Driftwood Campground",
+      "type": "paid_camp",
+      "town": "Ukiah, OR",
+      "town_mi": 8.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Black Lake Campground",
+      "type": "paid_camp",
+      "town": "Cascade Locks, OR",
+      "town_mi": 6.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Corral Springs Campground",
+      "type": "free_camp",
+      "town": "Chemult, OR",
+      "town_mi": 3.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Packers Cabin",
+      "type": "paid_camp",
+      "town": "Pistol River, OR",
+      "town_mi": 16.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Lake of the Woods Cabin",
+      "type": "paid_camp",
+      "town": "Nesika Beach, OR",
+      "town_mi": 15.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Sru Lake Campground",
+      "type": "free_camp",
+      "town": "Powers, OR",
+      "town_mi": 11.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Mud Springs Horse Camp",
+      "type": "free_camp",
+      "town": "Dayville, OR",
+      "town_mi": 13.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Gold Dredge Campground",
+      "type": "paid_camp",
+      "town": "Ukiah, OR",
+      "town_mi": 10.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Grassy Flats Dispersed Campsites",
+      "type": "free_camp",
+      "town": "Powers, OR",
+      "town_mi": 24.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Underhill Campground",
+      "type": "paid_camp",
+      "town": "Parkdale, OR",
+      "town_mi": 11.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Scotts Camp Campground",
+      "type": "free_camp",
+      "town": "Mitchell, OR",
+      "town_mi": 10.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Redwood Bar",
+      "type": "paid_camp",
+      "town": "Harbor, OR",
+      "town_mi": 10,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Bull Prairie Campground",
+      "type": "paid_camp",
+      "town": "Spray, OR",
+      "town_mi": 11.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Elk Lake Campground",
+      "type": "paid_camp",
+      "town": "Three Rivers, OR",
+      "town_mi": 19.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "North Twin Lake Campground",
+      "type": "paid_camp",
+      "town": "La Pine, OR",
+      "town_mi": 14.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Elk Creek Campground",
+      "type": "free_camp",
+      "town": "Unity, OR",
+      "town_mi": 17.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Buckhorn Campground",
+      "type": "free_camp",
+      "town": "White Bird, ID",
+      "town_mi": 25.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Doe Point Campground",
+      "type": "paid_camp",
+      "town": "Rocky Point, OR",
+      "town_mi": 4.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Bear Camp Shelter",
+      "type": "free_camp",
+      "town": "Oakridge, OR",
+      "town_mi": 24.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "North Davis Creek Campground",
+      "type": "paid_camp",
+      "town": "Crescent Lake, OR",
+      "town_mi": 12.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Hemlock Butte Ski Cabin",
+      "type": "paid_camp",
+      "town": "Beaver Marsh, OR",
+      "town_mi": 19.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "McBride Campground",
+      "type": "paid_camp",
+      "town": "Halfway, OR",
+      "town_mi": 6.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Biggs Springs Campground",
+      "type": "free_camp",
+      "town": "Mitchell, OR",
+      "town_mi": 21.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Holbrook Reservoir Campground",
+      "type": "free_camp",
+      "town": "Bly, OR",
+      "town_mi": 13.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Hart-Tish Recreation Complex",
+      "type": "paid_camp",
+      "town": "Ruch, OR",
+      "town_mi": 13.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Rock Creek Campground",
+      "type": "paid_camp",
+      "town": "La Pine, OR",
+      "town_mi": 18.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Stump Lake",
+      "type": "free_camp",
+      "town": "Chemult, OR",
+      "town_mi": 25.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Salters Cabin Horse Camp",
+      "type": "free_camp",
+      "town": "Dayville, OR",
+      "town_mi": 20.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Chewaucan Crossing Campground/Trailhead",
+      "type": "free_camp",
+      "town": "Paisley, OR",
+      "town_mi": 6.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Big Pine Campground",
+      "type": "paid_camp",
+      "town": "Selma, OR",
+      "town_mi": 12.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Divide Well Campground",
+      "type": "free_camp",
+      "town": "Ukiah, OR",
+      "town_mi": 10.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "House Rock Campground",
+      "type": "paid_camp",
+      "town": "Cascadia, OR",
+      "town_mi": 12.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Frazier Campground",
+      "type": "free_camp",
+      "town": "Dayville, OR",
+      "town_mi": 17.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Harralson Horse Camp",
+      "type": "paid_camp",
+      "town": "Cottage Grove, OR",
+      "town_mi": 3.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Pine Creek Trailhead",
+      "type": "free_camp",
+      "town": "Canyon City, OR",
+      "town_mi": 7.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "South Twin Lake Campground",
+      "type": "paid_camp",
+      "town": "La Pine, OR",
+      "town_mi": 14.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Snow Camp Lookout",
+      "type": "paid_camp",
+      "town": "Pistol River, OR",
+      "town_mi": 12.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Illahee Gazebo",
+      "type": "free_camp",
+      "town": "Glide, OR",
+      "town_mi": 24.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Reservoir Campground",
+      "type": "paid_camp",
+      "town": "Gilchrist, OR",
+      "town_mi": 13.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "South Jetty Sand Camping",
+      "type": "paid_camp",
+      "town": "Florence, OR",
+      "town_mi": 2.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Cottonwood Campground",
+      "type": "free_camp",
+      "town": "Dayville, OR",
+      "town_mi": 16.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Murders Creek Guard Station",
+      "type": "paid_camp",
+      "town": "Mount Vernon, OR",
+      "town_mi": 13.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Scott Creek Campground",
+      "type": "free_camp",
+      "town": "Fort Klamath, OR",
+      "town_mi": 13,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Horseglades Campground",
+      "type": "free_camp",
+      "town": "Beatty, OR",
+      "town_mi": 14.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Big Lake West Campground",
+      "type": "paid_camp",
+      "town": "Black Butte Ranch, OR",
+      "town_mi": 10.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Stockdale Pond",
+      "type": "free_camp",
+      "town": "Crescent Lake, OR",
+      "town_mi": 31.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Vee Lake Trailhead/Campground",
+      "type": "free_camp",
+      "town": "Plush, OR",
+      "town_mi": 13.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Dougherty Campground",
+      "type": "paid_camp",
+      "town": "Anatone, WA",
+      "town_mi": 20.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Camp Ten (Olallie Lake) Campground",
+      "type": "paid_camp",
+      "town": "Idanha, OR",
+      "town_mi": 16.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Big Creek Meadows Trailhead",
+      "type": "free_camp",
+      "town": "Granite, OR",
+      "town_mi": 16.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Humbug Campground",
+      "type": "paid_camp",
+      "town": "Detroit, OR",
+      "town_mi": 1.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Siltcoos Sand Camping",
+      "type": "paid_camp",
+      "town": "Dunes City, OR",
+      "town_mi": 3.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Devils Lake Campground",
+      "type": "paid_camp",
+      "town": "Seventh Mountain, OR",
+      "town_mi": 19.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Falls Campground",
+      "type": "paid_camp",
+      "town": "Burns, OR",
+      "town_mi": 25.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Buck Spring Campground",
+      "type": "paid_camp",
+      "town": "Hines, OR",
+      "town_mi": 35.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Penland Lake Campground",
+      "type": "paid_camp",
+      "town": "Ukiah, OR",
+      "town_mi": 18.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Bear Wallow Creek Campground",
+      "type": "paid_camp",
+      "town": "Ukiah, OR",
+      "town_mi": 9.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Yellowjacket Campground",
+      "type": "paid_camp",
+      "town": "Burns, OR",
+      "town_mi": 22.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "McCubbins Overflow Campground",
+      "type": "paid_camp",
+      "town": "Pine Grove, OR",
+      "town_mi": 7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Butler Bar Campground",
+      "type": "free_camp",
+      "town": "Port Orford, OR",
+      "town_mi": 11.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Emigrant Campground",
+      "type": "paid_camp",
+      "town": "Burns, OR",
+      "town_mi": 26.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Delintment Lake Campground",
+      "type": "paid_camp",
+      "town": "Burns, OR",
+      "town_mi": 35.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Rye Spur Horse Camp",
+      "type": "free_camp",
+      "town": "Rocky Point, OR",
+      "town_mi": 5.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Lane Creek Campground",
+      "type": "paid_camp",
+      "town": "Ukiah, OR",
+      "town_mi": 9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Alsea River Guard Station",
+      "type": "free_camp",
+      "town": "Alsea, OR",
+      "town_mi": 1.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Spool Cart Campground",
+      "type": "paid_camp",
+      "town": "La Grande, OR",
+      "town_mi": 17.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Dixie Campground",
+      "type": "paid_camp",
+      "town": "Prairie City, OR",
+      "town_mi": 7.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "McCoy Snowmobile Area",
+      "type": "free_camp",
+      "town": "Idanha, OR",
+      "town_mi": 6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Fourmile Lake Campground",
+      "type": "paid_camp",
+      "town": "Rocky Point, OR",
+      "town_mi": 6.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "North Fork Malheur Campground",
+      "type": "free_camp",
+      "town": "Unity, OR",
+      "town_mi": 19.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Lakes End Campground",
+      "type": "free_camp",
+      "town": "Black Butte Ranch, OR",
+      "town_mi": 18.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Winom Creek Campground and Trailhead",
+      "type": "paid_camp",
+      "town": "Ukiah, OR",
+      "town_mi": 16.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Oriental Campground and Trailhead",
+      "type": "paid_camp",
+      "town": "Ukiah, OR",
+      "town_mi": 15,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Spring Drive RV Campground",
+      "type": "paid_camp",
+      "town": "Sportsmans Park, OR",
+      "town_mi": 0.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Horseshoe Lake (Olallie) Campground",
+      "type": "paid_camp",
+      "town": "Idanha, OR",
+      "town_mi": 15.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Miller Bar",
+      "type": "paid_camp",
+      "town": "Harbor, OR",
+      "town_mi": 7.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Stone Creek",
+      "type": "paid_camp",
+      "town": "Government Camp, OR",
+      "town_mi": 13.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Horse Creek Horse Camp",
+      "type": "paid_camp",
+      "town": "Heceta Beach, OR",
+      "town_mi": 5.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Cloud Cap Saddle Campground",
+      "type": "paid_camp",
+      "town": "Parkdale, OR",
+      "town_mi": 7.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Welch Creek Campground and Trailhead",
+      "type": "paid_camp",
+      "town": "Greenhorn, OR",
+      "town_mi": 18.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Target Meadows Campground",
+      "type": "paid_camp",
+      "town": "Weston, OR",
+      "town_mi": 16.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Umpqua Sand Camping",
+      "type": "paid_camp",
+      "town": "Winchester Bay, OR",
+      "town_mi": 2.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Camas Creek Camping Area",
+      "type": "free_camp",
+      "town": "Glide, OR",
+      "town_mi": 31.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Umapine Campground",
+      "type": "paid_camp",
+      "town": "Ukiah, OR",
+      "town_mi": 18.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Fish Lake Campground",
+      "type": "paid_camp",
+      "town": "Rocky Point, OR",
+      "town_mi": 10.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "North Fork John Day Campground",
+      "type": "paid_camp",
+      "town": "Granite, OR",
+      "town_mi": 7.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Nook Bar Camping and Day Use Area",
+      "type": "paid_camp",
+      "town": "Harbor, OR",
+      "town_mi": 9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Walla Walla Forest Camp",
+      "type": "paid_camp",
+      "town": "Joseph, OR",
+      "town_mi": 8.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Boulder Park Campground",
+      "type": "paid_camp",
+      "town": "Wallowa Lake, OR",
+      "town_mi": 18.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Fairview Peak Lookout",
+      "type": "paid_camp",
+      "town": "Westfir, OR",
+      "town_mi": 14,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Buckhead Mountain Camping Area",
+      "type": "free_camp",
+      "town": "Prospect, OR",
+      "town_mi": 23.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Bird Track Springs Campground",
+      "type": "paid_camp",
+      "town": "La Grande, OR",
+      "town_mi": 10.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Frazier Campground and Trailhead",
+      "type": "paid_camp",
+      "town": "Ukiah, OR",
+      "town_mi": 14.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Fish Lake Remount Depot - Hall House Cabin",
+      "type": "paid_camp",
+      "town": "Black Butte Ranch, OR",
+      "town_mi": 17,
       "badge": "agency",
       "policy": null,
       "osm": false
@@ -9618,7 +10977,7 @@
       "osm": true
     },
     {
-      "name": "Soldier’s Memorial",
+      "name": "Soldier\u2019s Memorial",
       "type": "historic_site",
       "city": "Eugene",
       "verified": false,
@@ -10290,7 +11649,7 @@
       "osm": true
     },
     {
-      "name": "McMenamins High Street Brewery & Café",
+      "name": "McMenamins High Street Brewery & Caf\u00e9",
       "type": "brewery_distillery",
       "city": "Eugene",
       "verified": false,
@@ -11123,7 +12482,7 @@
       "osm": true
     },
     {
-      "name": "Eliot E-Mat Café",
+      "name": "Eliot E-Mat Caf\u00e9",
       "type": "laundromat",
       "city": "Portland",
       "verified": false,
@@ -11746,7 +13105,7 @@
       "osm": true
     },
     {
-      "name": "Yâ-Wa",
+      "name": "Y\u00e2-Wa",
       "type": "arts_culture",
       "city": "Portland",
       "verified": false,
@@ -11893,7 +13252,7 @@
       "osm": true
     },
     {
-      "name": "Hōlon",
+      "name": "H\u014dlon",
       "type": "arts_culture",
       "city": "Portland",
       "verified": false,
@@ -13706,7 +15065,7 @@
       "osm": true
     },
     {
-      "name": "Living Häus Beer Co",
+      "name": "Living H\u00e4us Beer Co",
       "type": "brewery_distillery",
       "city": "Portland",
       "verified": false,
@@ -14553,7 +15912,7 @@
       "osm": true
     },
     {
-      "name": "Arte, Música y Amigos",
+      "name": "Arte, M\u00fasica y Amigos",
       "type": "arts_culture",
       "city": "Portland",
       "verified": false,
@@ -14665,7 +16024,7 @@
       "osm": true
     },
     {
-      "name": "Sparky’s Brewing Co",
+      "name": "Sparky\u2019s Brewing Co",
       "type": "brewery_distillery",
       "city": "Salem",
       "verified": false,
@@ -15134,7 +16493,7 @@
       "osm": true
     },
     {
-      "name": "Cória Estates",
+      "name": "C\u00f3ria Estates",
       "type": "brewery_distillery",
       "city": "Turner",
       "verified": false,
@@ -15316,7 +16675,7 @@
       "osm": true
     },
     {
-      "name": "La Pulga Fantástica",
+      "name": "La Pulga Fant\u00e1stica",
       "type": "farmers_market",
       "city": "Fairview",
       "verified": false,
@@ -16268,7 +17627,7 @@
       "osm": true
     },
     {
-      "name": "Sollín",
+      "name": "Soll\u00edn",
       "type": "arts_culture",
       "city": "Hillsboro",
       "verified": false,
@@ -16359,7 +17718,7 @@
       "osm": true
     },
     {
-      "name": "Mētztli",
+      "name": "M\u0113tztli",
       "type": "arts_culture",
       "city": "Hillsboro",
       "verified": false,
@@ -16653,7 +18012,7 @@
       "osm": true
     },
     {
-      "name": "Laura’s Laundromat",
+      "name": "Laura\u2019s Laundromat",
       "type": "laundromat",
       "city": "Hillsboro",
       "verified": false,

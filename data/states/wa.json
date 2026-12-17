@@ -1,8 +1,17 @@
 {
   "state": "WA",
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-12-17",
   "sample": false,
   "spots": [
+    {
+      "name": "Swan Lake Kitchen",
+      "type": "unknown",
+      "town": "Republic, WA",
+      "town_mi": 10.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
     {
       "name": "Beaver Campground",
       "type": "paid_camp",
@@ -49,20 +58,20 @@
       "osm": true
     },
     {
-      "name": "Godman Campground / Trailhead",
-      "type": "paid_camp",
-      "town": "Dayton, WA",
-      "town_mi": 17.5,
-      "badge": "listed_business",
-      "policy": null,
-      "osm": true
-    },
-    {
       "name": "Moss Creek Campground",
       "type": "paid_camp",
       "town": "Hood River, OR",
       "town_mi": 8.2,
-      "badge": "listed_business",
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Lucerne Campground",
+      "type": "boondocking",
+      "town": "Twisp, WA",
+      "town_mi": 24.3,
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -188,7 +197,7 @@
       "type": "paid_camp",
       "town": "Pataha, WA",
       "town_mi": 18.7,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -233,7 +242,7 @@
       "type": "paid_camp",
       "town": "Tampico, WA",
       "town_mi": 19.1,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -245,6 +254,15 @@
       "badge": "listed_business",
       "policy": null,
       "osm": true
+    },
+    {
+      "name": "East Sullivan",
+      "type": "unknown",
+      "town": "Metaline Falls, WA",
+      "town_mi": 4.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
     },
     {
       "name": "Collins Campground",
@@ -287,7 +305,7 @@
       "type": "paid_camp",
       "town": "Cliffdell, WA",
       "town_mi": 13.2,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -305,7 +323,7 @@
       "type": "paid_camp",
       "town": "Neilton, WA",
       "town_mi": 12.8,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -373,11 +391,20 @@
       "osm": true
     },
     {
+      "name": "Panhandle",
+      "type": "unknown",
+      "town": "Cusick, WA",
+      "town_mi": 12.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
       "name": "Denny Creek Campground",
       "type": "paid_camp",
       "town": "Snoqualmie Pass, WA",
       "town_mi": 1.6,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -413,7 +440,7 @@
       "type": "paid_camp",
       "town": "Index, WA",
       "town_mi": 8.9,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -422,7 +449,7 @@
       "type": "paid_camp",
       "town": "Carson, WA",
       "town_mi": 15.8,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -638,7 +665,7 @@
       "type": "paid_camp",
       "town": "Ione, WA",
       "town_mi": 1.3,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -701,7 +728,7 @@
       "type": "paid_camp",
       "town": "Manson, WA",
       "town_mi": 24.4,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -728,15 +755,6 @@
       "type": "paid_camp",
       "town": "Cliffdell, WA",
       "town_mi": 6.7,
-      "badge": "listed_business",
-      "policy": null,
-      "osm": true
-    },
-    {
-      "name": "Nineteenmile Campground",
-      "type": "paid_camp",
-      "town": "Leavenworth, WA",
-      "town_mi": 30.3,
       "badge": "listed_business",
       "policy": null,
       "osm": true
@@ -809,7 +827,7 @@
       "type": "paid_camp",
       "town": "Packwood, WA",
       "town_mi": 14.7,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -922,6 +940,15 @@
       "osm": true
     },
     {
+      "name": "Sulphur Creek Campground",
+      "type": "boondocking",
+      "town": "Darrington, WA",
+      "town_mi": 19,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
       "name": "Fort Casey Campground",
       "type": "paid_camp",
       "town": "Coupeville, WA",
@@ -935,7 +962,7 @@
       "type": "paid_camp",
       "town": "Pine Grove, WA",
       "town_mi": 10.3,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -1206,15 +1233,6 @@
       "town": "Snoqualmie Pass, WA",
       "town_mi": 5.6,
       "badge": "listed_business",
-      "policy": null,
-      "osm": true
-    },
-    {
-      "name": "Hoh Rainforest Campground",
-      "type": "paid_camp",
-      "town": "Forks, WA",
-      "town_mi": 22.1,
-      "badge": "agency",
       "policy": null,
       "osm": true
     },
@@ -9562,6 +9580,15 @@
       "osm": true
     },
     {
+      "name": "Newhalem Creek Campground",
+      "type": "unknown",
+      "town": "Marblemount, WA",
+      "town_mi": 12.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
       "name": "Mayfield Lake Park Campground",
       "type": "paid_camp",
       "town": "Mossyrock, WA",
@@ -9787,15 +9814,6 @@
       "osm": true
     },
     {
-      "name": "Camp Four Campground",
-      "type": "paid_camp",
-      "town": "Winthrop, WA",
-      "town_mi": 17,
-      "badge": "listed_business",
-      "policy": null,
-      "osm": true
-    },
-    {
       "name": "Chewuch Campground",
       "type": "paid_camp",
       "town": "Winthrop, WA",
@@ -9809,15 +9827,6 @@
       "type": "paid_camp",
       "town": "Twisp, WA",
       "town_mi": 11.9,
-      "badge": "listed_business",
-      "policy": null,
-      "osm": true
-    },
-    {
-      "name": "De Roux Horse Campground",
-      "type": "paid_camp",
-      "town": "Ronald, WA",
-      "town_mi": 13.5,
       "badge": "listed_business",
       "policy": null,
       "osm": true
@@ -9854,7 +9863,7 @@
       "type": "paid_camp",
       "town": "Methow, WA",
       "town_mi": 10.1,
-      "badge": "listed_business",
+      "badge": "agency",
       "policy": null,
       "osm": false
     },
@@ -10298,6 +10307,600 @@
       "badge": "policy",
       "policy": "prohibited",
       "osm": true
+    },
+    {
+      "name": "Jungle Hill Horse Campground",
+      "type": "free_camp",
+      "town": "Torboy, WA",
+      "town_mi": 10.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Goose Lake Campground",
+      "type": "paid_camp",
+      "town": "Trout Lake, WA",
+      "town_mi": 11.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Sherman Overlook",
+      "type": "paid_camp",
+      "town": "Torboy, WA",
+      "town_mi": 10.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Green River Horse Camp",
+      "type": "free_camp",
+      "town": "Morton, WA",
+      "town_mi": 17.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Godman Guard Station",
+      "type": "paid_camp",
+      "town": "Dayton, WA",
+      "town_mi": 17.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "No Name Lake Campground",
+      "type": "free_camp",
+      "town": "Cusick, WA",
+      "town_mi": 7.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Green Mountain Lookout",
+      "type": "free_camp",
+      "town": "Darrington, WA",
+      "town_mi": 17.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Elbow Lake Campground",
+      "type": "free_camp",
+      "town": "Northport, WA",
+      "town_mi": 9.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Government Meadows Horse Camp",
+      "type": "free_camp",
+      "town": "Greenwater, WA",
+      "town_mi": 11.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Three Fingers Lookout",
+      "type": "free_camp",
+      "town": "Verlot, WA",
+      "town_mi": 5.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Mystic Lake Campground",
+      "type": "free_camp",
+      "town": "Cusick, WA",
+      "town_mi": 6.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Teanaway Guard Station",
+      "type": "paid_camp",
+      "town": "Ronald, WA",
+      "town_mi": 12.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Cooks Lake Campground",
+      "type": "free_camp",
+      "town": "Cusick, WA",
+      "town_mi": 5.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Lost Meadow Campground",
+      "type": "paid_camp",
+      "town": "Easton, WA",
+      "town_mi": 12.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Louella Cabin",
+      "type": "paid_camp",
+      "town": "Bell Hill, WA",
+      "town_mi": 4.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Kelly Butte Lookout",
+      "type": "free_camp",
+      "town": "Greenwater, WA",
+      "town_mi": 6.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Summit Lake Campground",
+      "type": "free_camp",
+      "town": "Laurier, WA",
+      "town_mi": 5.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Bridge Creek Camping Area",
+      "type": "free_camp",
+      "town": "Marblemount, WA",
+      "town_mi": 3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Taneum Guard Station",
+      "type": "paid_camp",
+      "town": "South Cle Elum, WA",
+      "town_mi": 7.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Government Mineral Springs Guard Station",
+      "type": "paid_camp",
+      "town": "Carson, WA",
+      "town_mi": 12.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Burley Mountain Lookout",
+      "type": "free_camp",
+      "town": "Packwood, WA",
+      "town_mi": 16.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Pierre Lake Campground",
+      "type": "paid_camp",
+      "town": "Orient, WA",
+      "town_mi": 4.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Texas Pond",
+      "type": "free_camp",
+      "town": "Rockport, WA",
+      "town_mi": 7.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Lake Ellen West Campground",
+      "type": "paid_camp",
+      "town": "Inchelium, WA",
+      "town_mi": 9.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Winchester Lookout",
+      "type": "free_camp",
+      "town": "Glacier, WA",
+      "town_mi": 13.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Lyman Lake Dispersed Camping",
+      "type": "free_camp",
+      "town": "Republic, WA",
+      "town_mi": 15.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Nason Creek",
+      "type": "paid_camp",
+      "town": "Leavenworth, WA",
+      "town_mi": 14.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Lena Lake Campground",
+      "type": "free_camp",
+      "town": "Brinnon, WA",
+      "town_mi": 11.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Longmire Meadow Campground",
+      "type": "paid_camp",
+      "town": "Cliffdell, WA",
+      "town_mi": 8.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Hidden Lake Lookout",
+      "type": "free_camp",
+      "town": "Marblemount, WA",
+      "town_mi": 11.2,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Interrorem Cabin",
+      "type": "paid_camp",
+      "town": "Brinnon, WA",
+      "town_mi": 3.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "French Creek",
+      "type": "free_camp",
+      "town": "Swede Heaven, WA",
+      "town_mi": 3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Big Meadow Lake Campground",
+      "type": "paid_camp",
+      "town": "Ione, WA",
+      "town_mi": 6.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Goose Egg Dispersed Camping (Tieton River)",
+      "type": "free_camp",
+      "town": "Nile, WA",
+      "town_mi": 13.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Sullivan Creek Dispersed Sites",
+      "type": "free_camp",
+      "town": "Metaline Falls, WA",
+      "town_mi": 6.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Antilon Lake Campground",
+      "type": "paid_camp",
+      "town": "Manson, WA",
+      "town_mi": 7.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Mill Pond Campground",
+      "type": "paid_camp",
+      "town": "Metaline Falls, WA",
+      "town_mi": 3.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "De Roux Campground and Trailhead",
+      "type": "paid_camp",
+      "town": "Ronald, WA",
+      "town_mi": 13.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Lambert Creek Horse Camp",
+      "type": "free_camp",
+      "town": "Malo, WA",
+      "town_mi": 6.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Ferry Lake Campground",
+      "type": "paid_camp",
+      "town": "Republic, WA",
+      "town_mi": 9.4,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Camp 4 Campground",
+      "type": "paid_camp",
+      "town": "Winthrop, WA",
+      "town_mi": 17,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Teal Spring Campground",
+      "type": "free_camp",
+      "town": "Pataha, WA",
+      "town_mi": 19.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Perry Creek",
+      "type": "free_camp",
+      "town": "Verlot, WA",
+      "town_mi": 12,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Heybrook Lookout",
+      "type": "paid_camp",
+      "town": "Index, WA",
+      "town_mi": 1.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Beth Lake Campground",
+      "type": "paid_camp",
+      "town": "Curlew Lake, WA",
+      "town_mi": 16.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Crescent Lake Campground",
+      "type": "paid_camp",
+      "town": "Metaline Falls, WA",
+      "town_mi": 9.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Lower Bake Oven Campground",
+      "type": "paid_camp",
+      "town": "Tampico, WA",
+      "town_mi": 16.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Wenatchee Guard Station",
+      "type": "paid_camp",
+      "town": "Anatone, WA",
+      "town_mi": 11.9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Godman Campground and Trailhead",
+      "type": "free_camp",
+      "town": "Dayton, WA",
+      "town_mi": 17.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Early Winters Campground",
+      "type": "paid_camp",
+      "town": "Winthrop, WA",
+      "town_mi": 15,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Ten Mile Campground",
+      "type": "paid_camp",
+      "town": "Republic, WA",
+      "town_mi": 9,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "American Ridge Lodge",
+      "type": "paid_camp",
+      "town": "Cliffdell, WA",
+      "town_mi": 7.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "19 Mile Campground",
+      "type": "paid_camp",
+      "town": "Leavenworth, WA",
+      "town_mi": 30.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Park Butte Lookout",
+      "type": "free_camp",
+      "town": "Glacier, WA",
+      "town_mi": 12.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Lake Creek Campground",
+      "type": "free_camp",
+      "town": "Skykomish, WA",
+      "town_mi": 19.6,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Davis Lake Campground",
+      "type": "paid_camp",
+      "town": "Boyds, WA",
+      "town_mi": 4.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Buck Creek Horse Camp",
+      "type": "free_camp",
+      "town": "Greenwater, WA",
+      "town_mi": 9.5,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Clearwater Big House",
+      "type": "paid_camp",
+      "town": "Pataha, WA",
+      "town_mi": 18.8,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Lake Leo Campground",
+      "type": "paid_camp",
+      "town": "Ione, WA",
+      "town_mi": 7.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "North Mountain Lookout",
+      "type": "paid_camp",
+      "town": "Darrington, WA",
+      "town_mi": 4.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Gotchen Guard Station Rental",
+      "type": "paid_camp",
+      "town": "Trout Lake, WA",
+      "town_mi": 6.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Suiattle Guard Station",
+      "type": "paid_camp",
+      "town": "Darrington, WA",
+      "town_mi": 13.3,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Bridge Camp",
+      "type": "free_camp",
+      "town": "Glacier, WA",
+      "town_mi": 4.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Lookout Mountain Lookout",
+      "type": "free_camp",
+      "town": "Marblemount, WA",
+      "town_mi": 5.1,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Evergreen Mountain Lookout",
+      "type": "paid_camp",
+      "town": "Skykomish, WA",
+      "town_mi": 9.7,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
+    },
+    {
+      "name": "Hoh Campground",
+      "type": "unknown",
+      "town": "Forks, WA",
+      "town_mi": 22,
+      "badge": "agency",
+      "policy": null,
+      "osm": false
     }
   ],
   "activities": [
@@ -15517,7 +16120,7 @@
       "osm": true
     },
     {
-      "name": "Perre’s Ventaglio III",
+      "name": "Perre\u2019s Ventaglio III",
       "type": "arts_culture",
       "city": "Seattle",
       "verified": false,
@@ -16014,7 +16617,7 @@
       "osm": true
     },
     {
-      "name": "Owl’s Glare",
+      "name": "Owl\u2019s Glare",
       "type": "arts_culture",
       "city": "Bellevue",
       "verified": false,
@@ -16175,7 +16778,7 @@
       "osm": true
     },
     {
-      "name": "Två Enhörning",
+      "name": "Tv\u00e5 Enh\u00f6rning",
       "type": "arts_culture",
       "city": "Seattle",
       "verified": false,
@@ -16336,7 +16939,7 @@
       "osm": true
     },
     {
-      "name": "Trần Hưng Đạo",
+      "name": "Tr\u1ea7n H\u01b0ng \u0110\u1ea1o",
       "type": "arts_culture",
       "city": "White Center",
       "verified": false,
@@ -16588,7 +17191,7 @@
       "osm": true
     },
     {
-      "name": "WWII Memorial – Interrupted Journey",
+      "name": "WWII Memorial \u2013 Interrupted Journey",
       "type": "historic_site",
       "city": "Seattle",
       "verified": false,
@@ -16665,7 +17268,7 @@
       "osm": true
     },
     {
-      "name": "Edgar Martínez",
+      "name": "Edgar Mart\u00ednez",
       "type": "arts_culture",
       "city": "Seattle",
       "verified": false,
@@ -16700,7 +17303,7 @@
       "osm": true
     },
     {
-      "name": "Förfäder",
+      "name": "F\u00f6rf\u00e4der",
       "type": "arts_culture",
       "city": "Seattle",
       "verified": false,
@@ -17722,7 +18325,7 @@
       "osm": true
     },
     {
-      "name": "Seattle Doesn’t Settle",
+      "name": "Seattle Doesn\u2019t Settle",
       "type": "arts_culture",
       "city": "Seattle",
       "verified": false,
@@ -17995,7 +18598,7 @@
       "osm": true
     },
     {
-      "name": "skʷatač dxʷʔal x̌ʷəlč",
+      "name": "sk\u02b7ata\u010d dx\u02b7\u0294al x\u030c\u02b7\u0259l\u010d",
       "type": "arts_culture",
       "city": "Hunts Point",
       "verified": false,
@@ -18086,14 +18689,14 @@
       "osm": true
     },
     {
-      "name": "Mimi’s Zero Waste Market",
+      "name": "Mimi\u2019s Zero Waste Market",
       "type": "farmers_market",
       "city": "Seattle",
       "verified": false,
       "osm": true
     },
     {
-      "name": "Världskrydda",
+      "name": "V\u00e4rldskrydda",
       "type": "arts_culture",
       "city": "Seattle",
       "verified": false,
@@ -19080,7 +19683,7 @@
       "osm": true
     },
     {
-      "name": "Métier Brewing Company",
+      "name": "M\u00e9tier Brewing Company",
       "type": "brewery_distillery",
       "city": "Seattle",
       "verified": false,
@@ -19640,7 +20243,7 @@
       "osm": true
     },
     {
-      "name": "Al’s Cube",
+      "name": "Al\u2019s Cube",
       "type": "arts_culture",
       "city": "Spokane",
       "verified": false,
@@ -20641,7 +21244,7 @@
       "osm": true
     },
     {
-      "name": "Fisherman’s Daughter",
+      "name": "Fisherman\u2019s Daughter",
       "type": "arts_culture",
       "city": "Tacoma",
       "verified": false,
@@ -21166,7 +21769,7 @@
       "osm": true
     },
     {
-      "name": "Bahá'ulláh & The Báb Commemorative Plaque",
+      "name": "Bah\u00e1'ull\u00e1h & The B\u00e1b Commemorative Plaque",
       "type": "historic_site",
       "city": "Lakewood",
       "verified": false,
@@ -23154,7 +23757,7 @@
       "osm": true
     },
     {
-      "name": "Fleur Soirée",
+      "name": "Fleur Soir\u00e9e",
       "type": "farmers_market",
       "city": "Kirkland",
       "verified": false,
@@ -24682,7 +25285,7 @@
     {
       "name": "Boom City",
       "type": "farmers_market",
-      "city": "Quil Ceda Village / qʷəl'sidəʔ ʔalʔaltəd",
+      "city": "Quil Ceda Village / q\u02b7\u0259l'sid\u0259\u0294 \u0294al\u0294alt\u0259d",
       "verified": false,
       "osm": true
     },
@@ -24801,7 +25404,7 @@
     {
       "name": "Red Curtain Foundation for the Arts",
       "type": "arts_culture",
-      "city": "Quil Ceda Village / qʷəl'sidəʔ ʔalʔaltəd",
+      "city": "Quil Ceda Village / q\u02b7\u0259l'sid\u0259\u0294 \u0294al\u0294alt\u0259d",
       "verified": false,
       "osm": true
     },
@@ -24871,7 +25474,7 @@
     {
       "name": "Tulalip Amphitheatre",
       "type": "arts_culture",
-      "city": "Quil Ceda Village / qʷəl'sidəʔ ʔalʔaltəd",
+      "city": "Quil Ceda Village / q\u02b7\u0259l'sid\u0259\u0294 \u0294al\u0294alt\u0259d",
       "verified": false,
       "osm": true
     },
@@ -25765,7 +26368,7 @@
       "osm": true
     },
     {
-      "name": "JD’s Laundry and Cleaners",
+      "name": "JD\u2019s Laundry and Cleaners",
       "type": "laundromat",
       "city": "Mount Vernon",
       "verified": false,

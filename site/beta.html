@@ -33,10 +33,12 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/assets/styles.css" />
 
-    <!-- NO ANALYTICS. NO COOKIES. NO PIXEL. NO TAG MANAGER. The privacy policy
-         says so in plain words, so adding one makes a published document false.
-         The only attribution is the ?ref= string in Robyn's own links, carried
-         into BetaSignup.source by assets/site.js. -->
+    <!-- ONE MEASUREMENT SCRIPT: Cloudflare Web Analytics, the beacon at the end
+         of <body>. It sets no cookie and stores nothing in the browser, and the
+         privacy page names it. NOTHING ELSE -- no other analytics, cookie, pixel
+         or tag manager -- unless the privacy page changes in the same commit.
+         Signup attribution is still the ?ref= string in Robyn's own links,
+         carried into BetaSignup.source by assets/site.js. -->
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -194,7 +196,7 @@
                 <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>A lot of the map has never been laid eyes on.</strong> Most pins came from public land records. They're real places, but nobody has confirmed you can sleep at all of them. Telling us which are wrong is the most useful thing a tester does.</span></li>
                 <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Invites go out in batches, not instantly.</strong> The beta is small on purpose. This is a request, and it may be a while.</span></li>
                 <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Some of it isn't built yet.</strong> Where that's true, the <a href="/pricing">pricing page</a> says so rather than implying otherwise.</span></li>
-                <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>We ask for an email address and nothing else.</strong> No tracking script, no cookie, no pixel. If you never get an invite you'll simply never hear from us again — and you can reply to any email to come off the list.</span></li>
+                <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>We ask for an email address and nothing else.</strong> No cookie, no pixel; the only script besides this form counts page views without identifying you. If you never get an invite you'll simply never hear from us again — and you can reply to any email to come off the list.</span></li>
               </ul>
             </div>
             <figure>
@@ -247,5 +249,6 @@
     </footer>
 
     <script src="/assets/site.js" defer></script>
+    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "caa7584d992a409b8fd7166b7dda0d2d"}'></script><!-- End Cloudflare Web Analytics -->
   </body>
 </html>

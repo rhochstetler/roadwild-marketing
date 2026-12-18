@@ -27,10 +27,12 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/assets/styles.css" />
 
-    <!-- NO ANALYTICS. NO COOKIES. NO PIXEL. NO TAG MANAGER. The privacy policy
-         says so in plain words, so adding one makes a published document false.
-         The only attribution is the ?ref= string in Robyn's own links, carried
-         into BetaSignup.source by assets/site.js. -->
+    <!-- ONE MEASUREMENT SCRIPT: Cloudflare Web Analytics, the beacon at the end
+         of <body>. It sets no cookie and stores nothing in the browser, and the
+         privacy page names it. NOTHING ELSE -- no other analytics, cookie, pixel
+         or tag manager -- unless the privacy page changes in the same commit.
+         Signup attribution is still the ?ref= string in Robyn's own links,
+         carried into BetaSignup.source by assets/site.js. -->
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -173,5 +175,6 @@
     </footer>
 
     <script src="/assets/site.js" defer></script>
+    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "caa7584d992a409b8fd7166b7dda0d2d"}'></script><!-- End Cloudflare Web Analytics -->
   </body>
 </html>

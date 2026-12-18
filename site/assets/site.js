@@ -1,10 +1,10 @@
-/* The waitlist form, and nothing else. This is the only script on the site.
+/* The waitlist form, and nothing else.
  *
  * NOT IN HERE, DELIBERATELY: analytics, cookies, a pixel, a tag manager, a
- * consent banner. The privacy policy says in plain words that there are none,
- * so adding one makes a published document false. The only attribution is the
- * ?ref= string typed into Robyn's own links, read below and carried into
- * BetaSignup.source.
+ * consent banner. Page views are counted by the Cloudflare Web Analytics
+ * beacon, a separate tag on each page that sets no cookie; the privacy page
+ * names it. Signup attribution is the ?ref= string typed into Robyn's own
+ * links, read below and carried into BetaSignup.source.
  */
 
 (function () {

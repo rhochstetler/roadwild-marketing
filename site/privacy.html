@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Privacy — Road Wild</title>
-    <meta name="description" content="What roadwild.org collects: an email address if you ask for a beta invite, and nothing else. No analytics, no cookies, no advertising pixel." />
+    <meta name="description" content="What roadwild.org collects: an email address if you ask for a beta invite, and cookie-free page-view counts. No cookies, no advertising pixel." />
     <link rel="canonical" href="https://roadwild.org/privacy" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <!-- Second and last hardcoded colour in this repo, after favicon.svg: a
@@ -18,7 +18,7 @@
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Road Wild" />
     <meta property="og:title" content="Privacy — Road Wild" />
-    <meta property="og:description" content="What roadwild.org collects: an email address if you ask for a beta invite, and nothing else. No analytics, no cookies, no advertising pixel." />
+    <meta property="og:description" content="What roadwild.org collects: an email address if you ask for a beta invite, and cookie-free page-view counts. No cookies, no advertising pixel." />
     <meta property="og:url" content="https://roadwild.org/privacy" />
     <meta name="twitter:card" content="summary" />
 
@@ -27,10 +27,12 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/assets/styles.css" />
 
-    <!-- NO ANALYTICS. NO COOKIES. NO PIXEL. NO TAG MANAGER. The privacy policy
-         says so in plain words, so adding one makes a published document false.
-         The only attribution is the ?ref= string in Robyn's own links, carried
-         into BetaSignup.source by assets/site.js. -->
+    <!-- ONE MEASUREMENT SCRIPT: Cloudflare Web Analytics, the beacon at the end
+         of <body>. It sets no cookie and stores nothing in the browser, and the
+         privacy page names it. NOTHING ELSE -- no other analytics, cookie, pixel
+         or tag manager -- unless the privacy page changes in the same commit.
+         Signup attribution is still the ?ref= string in Robyn's own links,
+         carried into BetaSignup.source by assets/site.js. -->
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -76,23 +78,35 @@
         <div class="narrow legal">
           <p class="eyebrow">Privacy</p>
           <h1>What this site collects</h1>
-          <p class="updated muted mt-l">Applies to roadwild.org — this website. Last updated 9 September 2026.</p>
+          <p class="updated muted mt-l">Applies to roadwild.org — this website. Last updated 18 December 2026.</p>
           <p class="lede mt-l">
             Short version: if you ask for a beta invite, we keep your email address so we can
-            send you one. That's the only thing this website collects, and there is no tracking
-            of any kind on it.
+            send you one. Apart from that we count page views with a tool that sets no cookies,
+            and nothing on this site identifies you or follows you around the web.
           </p>
 
-          <h2>There is no analytics on this site</h2>
+          <h2>How we count visits</h2>
           <p>
-            No analytics platform, no cookies, no advertising pixel, no tag manager, no session
-            recording, no A/B testing tool, no embedded social widgets. This site sets nothing
-            in your browser and reports your visit to nobody.
+            We use Cloudflare Web Analytics to see how many people visit, which pages they read,
+            and which sites or links sent them here. It sets no cookies and stores nothing in
+            your browser. To count a visit, your browser sends Cloudflare the address of the
+            page, the page that linked you to it, and the details every browser sends with a
+            request, such as browser and device type. Like any server you connect to,
+            Cloudflare also sees your IP address. We see only totals (page views, referring
+            sites, countries, browsers), never a list of individual visitors. What Cloudflare
+            does with that request is covered by
+            <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>.
           </p>
           <p>
-            The one exception to "reports nothing" is that pages load their typefaces from
-            Google Fonts, so Google's font servers see the request. No cookie is set by it. It's
-            there so this site's type matches the app's exactly.
+            That is the only measurement on this site. No cookies, no advertising pixel, no tag
+            manager, no session recording, no A/B testing tool, no embedded social widgets. A
+            content blocker that blocks analytics will block this too, and the site works the
+            same either way.
+          </p>
+          <p>
+            Pages also load their typefaces from Google Fonts, so Google's font servers see the
+            request. No cookie is set by it. It's there so this site's type matches the app's
+            exactly.
           </p>
 
           <h2>If you fill in the waitlist form</h2>
@@ -128,6 +142,7 @@
             <li><strong>Netlify</strong> hosts this marketing site, and like any web host processes the requests needed to serve you a page.</li>
             <li><strong>Base44</strong> hosts the Road Wild app at app.roadwild.org, including the function that receives this form and the database the waitlist is stored in.</li>
             <li><strong>Google Fonts</strong> serves the two typefaces, as described above.</li>
+            <li><strong>Cloudflare</strong> counts page views, as described above.</li>
           </ul>
 
           <h2>The app is a separate document</h2>
@@ -179,5 +194,6 @@
     </footer>
 
     <script src="/assets/site.js" defer></script>
+    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "caa7584d992a409b8fd7166b7dda0d2d"}'></script><!-- End Cloudflare Web Analytics -->
   </body>
 </html>

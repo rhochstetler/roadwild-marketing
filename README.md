@@ -44,7 +44,7 @@ site/                      what gets published.
   assets/styles.css        layout and type. Every colour is var(--something).
                            The .m-* block still paints the drawn map illustration.
   assets/brand.css         GENERATED + GITIGNORED. Never commit, never hand-edit.
-  assets/site.js           the waitlist form. The only script on the site.
+  assets/site.js           the waitlist form. The only script of ours; the other is the Cloudflare beacon.
   photos/                  Amanda and Robyn's own photographs. NOT under assets/ --
                            see the cache note in netlify.toml. og-*.jpg are the
                            1200x630 social cards, cropped from the page's own photo.
@@ -198,10 +198,15 @@ Each of these is load-bearing, not a style preference.
 - **No testimonials, and none invented.** There are no beta testers yet. The
   "what you're actually signing up for" section stands in until real people have
   said real things — delete it then, not before.
-- **No analytics, no cookies, no pixel, no tag manager.** The only attribution is
-  the `?ref=` string typed into Robyn's own links, carried into
-  `BetaSignup.source`. The privacy policy says this plainly; adding a script
-  makes it false. The CSP in `netlify.toml` has no `'unsafe-inline'` for
+- **One measurement script, no cookies, no pixel, no tag manager.** Page views
+  are counted by Cloudflare Web Analytics: Cloudflare's beacon snippet before
+  `</body>` on every page (hand-written pages and the generator alike), which
+  sets no cookie. Its token is public by design, so it is committed. The privacy
+  page names it and says exactly what it sends; anything beyond it -- another
+  analytics tool, a cookie, a pixel -- needs the privacy page changed in the same
+  commit, or a published document becomes false. Signup attribution is still the
+  `?ref=` string typed into Robyn's own links, carried into `BetaSignup.source`.
+  Google Search Console is verified through DNS and adds nothing to the site. The CSP in `netlify.toml` has no `'unsafe-inline'` for
   scripts or styles, which is also why there is no `style=""` attribute
   anywhere — use a class.
 - **A page gets a photo and an `og:image` together, never one without the

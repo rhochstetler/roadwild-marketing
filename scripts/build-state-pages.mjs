@@ -291,7 +291,7 @@ function head({ title, description, path, noindex, crumbs }) {
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/assets/styles.css" />
-    <!-- NO ANALYTICS. NO COOKIES. NO PIXEL. Same promise as every page on this site. -->
+    <!-- One measurement script, the Cloudflare beacon before </body>. No cookies, no pixel. Same rule as every page on this site. -->
     <script type="application/ld+json">${JSON.stringify(ld)}</script>
   </head>`;
 }
@@ -489,6 +489,7 @@ ${neighbors.length ? `
 ${footer(osm)}
 
     <script src="/assets/site.js" defer></script>
+    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "caa7584d992a409b8fd7166b7dda0d2d"}'></script><!-- End Cloudflare Web Analytics -->
   </body>
 </html>
 `;
@@ -653,6 +654,7 @@ ${g.examples.map(a => `                <li>${esc(a.name)}</li>`).join('\n')}
 ${footer(osm)}
 
     <script src="/assets/site.js" defer></script>
+    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "caa7584d992a409b8fd7166b7dda0d2d"}'></script><!-- End Cloudflare Web Analytics -->
   </body>
 </html>
 `;
@@ -697,6 +699,7 @@ ${regions}
 ${footer(false)}
 
     <script src="/assets/site.js" defer></script>
+    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "caa7584d992a409b8fd7166b7dda0d2d"}'></script><!-- End Cloudflare Web Analytics -->
   </body>
 </html>
 `;

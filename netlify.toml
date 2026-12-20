@@ -226,11 +226,13 @@
     # No geolocation, camera or microphone: this site is text. The app asks for
     # location; this page has no business doing so.
     Permissions-Policy = "geolocation=(), camera=(), microphone=(), interest-cohort=()"
-    # NO 'unsafe-inline' FOR SCRIPTS. It is not needed -- the one script on this
-    # site is site/assets/site.js -- and leaving it out is what makes this header
-    # worth having. connect-src names the app explicitly because that is where
-    # the waitlist form posts; nothing else may be contacted from this page.
-    Content-Security-Policy = "default-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; object-src 'none'; img-src 'self' data:; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; connect-src 'self' https://app.roadwild.org"
+    # NO 'unsafe-inline' FOR SCRIPTS. It is not needed -- the scripts on this
+    # site are site/assets/site.js and the Cloudflare Web Analytics beacon --
+    # and leaving it out is what makes this header worth having. connect-src
+    # names the app because the waitlist form posts there, and
+    # cloudflareinsights.com because the beacon reports page views there;
+    # nothing else may be contacted from this page.
+    Content-Security-Policy = "default-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; object-src 'none'; img-src 'self' data:; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; connect-src 'self' https://app.roadwild.org https://cloudflareinsights.com"
 
 [[headers]]
   for = "/assets/*"

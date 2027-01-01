@@ -1,6 +1,6 @@
 {
   "state": "AZ",
-  "generated_at": "2026-12-15",
+  "generated_at": "2027-01-01",
   "sample": false,
   "spots": [
     {
@@ -2000,6 +2000,78 @@
       "badge": "agency",
       "policy": null,
       "osm": false
+    },
+    {
+      "name": "La Posa Long Term Visitor Area",
+      "type": "paid_camp",
+      "town": "Quartzsite, AZ",
+      "town_mi": 1.1,
+      "badge": "policy",
+      "policy": "allowed",
+      "osm": false
+    },
+    {
+      "name": "Dome Rock BLM Camping Area",
+      "type": "blm",
+      "town": "Quartzsite, AZ",
+      "town_mi": 5.0,
+      "badge": "policy",
+      "policy": "allowed",
+      "osm": true
+    },
+    {
+      "name": "Hi Jolly BLM Camping Area (Mile Marker 112)",
+      "type": "blm",
+      "town": "Quartzsite, AZ",
+      "town_mi": 2.8,
+      "badge": "policy",
+      "policy": "allowed",
+      "osm": true
+    },
+    {
+      "name": "Plomosa Road BLM Camping Area",
+      "type": "blm",
+      "town": "Quartzsite, AZ",
+      "town_mi": 6.0,
+      "badge": "policy",
+      "policy": "allowed",
+      "osm": true
+    },
+    {
+      "name": "Scaddan Wash BLM Camping Area",
+      "type": "blm",
+      "town": "Quartzsite, AZ",
+      "town_mi": 2.7,
+      "badge": "policy",
+      "policy": "allowed",
+      "osm": true
+    },
+    {
+      "name": "Roadrunner BLM Camping Area (Mile Marker 99)",
+      "type": "blm",
+      "town": "La Paz Valley, AZ",
+      "town_mi": 2.2,
+      "badge": "policy",
+      "policy": "allowed",
+      "osm": true
+    },
+    {
+      "name": "Crystal Hill, Kofa National Wildlife Refuge",
+      "type": "free_camp",
+      "town": "La Paz Valley, AZ",
+      "town_mi": 7.5,
+      "badge": "policy",
+      "policy": "allowed",
+      "osm": true
+    },
+    {
+      "name": "Palm Canyon Road, Kofa National Wildlife Refuge",
+      "type": "free_camp",
+      "town": "La Paz Valley, AZ",
+      "town_mi": 15.0,
+      "badge": "policy",
+      "policy": "allowed",
+      "osm": true
     }
   ],
   "activities": [
